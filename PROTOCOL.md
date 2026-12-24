@@ -1,0 +1,102 @@
+# Protocol
+
+Fixed on 24 December 2026, before the shadow test was run and before any stock price was loaded. Tables below are never edited. A change is a new dated line at the end, with the reason.
+
+## Rules for every project
+
+1. **Measurement before money.** A project must pass a check against known facts before any price is loaded for it.
+2. **One main test per price question.** Every other choice goes in a side table. Each run that touches prices adds a row to `trials.csv`, failures included.
+3. **Only what was known at the time.** A prediction for a date uses only images and figures available before it.
+4. **A simple guess next to every model,** such as last year's value.
+5. **Controls.** Every test is repeated where nothing should happen.
+6. **Events on the same day count once.** Results are clustered by date and by company.
+7. **What the test could detect is shown before the result.**
+8. **Failures stay in.** Bankrupt and delisted companies stay in the sample. Negative results are published.
+9. **Predictions are about physical or official numbers,** published in the ledger before the figure comes out and never edited.
+10. **Licensed data stays private.** It is never published and never loaded into an AI tool.
+11. Research only. Nothing here is traded, and nothing here is investment advice.
+
+## A. Heat ladder: what industrial heat can free satellites see?
+
+Already known when this was fixed: the public Climate TRACE summary of Gary Works in 2020, press reports on the Dearborn and Cleveland furnaces in 2025, and Algoma's blast furnace closure in January 2026.
+
+| ID | Claim | Pass | Odds |
+|---|---|---|---|
+| HA1 | Positive control | At Gary No. 6 and No. 8, share of clear scenes with hot pixels is 10% or less inside the reported idle window and 50% or more in the three months before and after | 80% |
+| HA2 | Furnace state can be read from SWIR | State agreement of 85% or better per furnace-month at 8 or more of about 12 furnaces, 2017 to 2023, with placebo false-alarm rate of 5% or less | 70% |
+| HA3 | The ladder is ordered | Median hit rate falls from rung 1 to rung 5 in the stated order (Spearman 0.8 or higher across the five rungs) | 65% |
+| HA4 | Cement kilns are partly visible | Hot pixels in 30% or more of clear scenes at half or more of at least 8 operating kilns | 45% |
+| HA5 | Enclosed heat is invisible in SWIR | Glass furnaces and aluminium smelters: under 5% hot scenes at 80% or more of sites | 70% |
+| HA6 | Fab operating heat is below the limit | TSMC Arizona night plant-minus-surroundings change after Q4 2024 is under 1 °C or inside the placebo spread. The detection limit is reported either way | 70% |
+| HA7 | Ordinary factories are invisible | No anomaly beyond the roof effect; false-positive rate of 5% or less | 85% |
+| HA8 | The satellite is not later than disclosure | Median lead of detection over first disclosure is zero days or more for unplanned idlings and restarts, with at least 8 events | 30% |
+| HA9 | Steel prices move on the announcement, in the fixed direction | Primary spec: mean sign-adjusted CAR[0,+1] of HRC futures on unplanned-event announcement dates is positive | Right sign 55%; significant at 5%: 10% |
+| HA10 | Nothing moves on the detection date | Same test on detection dates is not significant, and the idling firm's absolute CAR on detection dates is not larger than on placebo dates | 85% |
+| HA11 | (cut line) Furnace-days help the output nowcast | In weeks with a state change, MAPE at least 10% lower (relative) than persistence for AISI regional output, 2024 to 2026 | 40% |
+
+## B. Reservoir levels from shadows
+
+Already known when this was fixed: the lake levels themselves, which are public every day; that clear winter images exist every year (dates and sun angles were listed); and that reviewers disagreed on whether a shadow on dark water can be seen at all. No image of the test places had been looked at.
+
+| ID | Claim | Pass | Odds |
+|---|---|---|---|
+| HB1 | The edge is visible (spike gate) | Shaded-to-sunlit difference at least 5 times along-edge noise in B3 or B2, in 2 or more of 3 scenes, and the level change has the right sign in every pair | 50% |
+| HB2 | Enough usable scenes | After the screen, a usable edge on water in half or more of clear fixed-window scenes at Powell | 50% |
+| HB3 | Level change is accurate at fixed geometry | RMSE of level change of 2.0 m or better against the Powell gauge, with at least 15 scenes. Also reported as a share of the level range | 35% |
+| HB4 | Shadows beat the shoreline method on steep segments | Lower RMSE than shoreline-plus-DEM on the same dates at the screened Powell segments | 40% |
+| HB5 | The error bars are honest | Between 55% and 80% of residuals inside ±1σ, and 90% or more inside ±2σ | 40% |
+| HB6 | Pixel size is the limit | Landsat 30 m RMSE at least 1.5 times the Sentinel-2 RMSE at Powell with the same DEM | 50% |
+| HB7 | Winter overshoot is real at Hetch Hetchy | The predicted edge misses the water in half or more of December and January scenes | 70% |
+| HB8 | The radar waterline works on usable segments | Umbra waterline RMSE of 2.0 m or better against the gauge on collects with at least one usable segment, at least 15 collects | 35% |
+| HB9 | Head matters to generation (sanity check, gauge data) | Glen Canyon MWh per acre-foot rises with elevation, significant at 5% | 90% |
+| HB10 | The satellite level keeps most of the money information | Satellite level retains 80% or more of the gauge's explained variance in MWh per acre-foot (only if HB3 is scored) | 40% |
+| HB11 | Less hydro, higher power price net of gas | Negative coefficient in the one regression of section 9 | Right sign 55%; significant at 5%: 15% |
+| HB12 | No information beyond the gauge | Adding the satellite level to a gauge model does not improve out-of-sample error | 90% |
+| HB13 | Hydro-heavy utility stocks do not react | The optional stock check is not significant at 5% | 85% |
+
+HB11's regression is the monthly Palo Verde power price, less a gas-based cost, on how far Lower Colorado hydropower is above or below normal, 2015 to 2026.
+
+### The shadow test (decides HB1)
+
+Place: Padre Bay and Gunsight Butte, Lake Powell. Code: `projects/B_reservoir_shadows/01_spike.py`.
+
+1. **Images.** Sentinel-2 L1C, one orbit (84), 5 December to 8 January, tile cloud under 20%, at least 95% clear over land. The three images are the ones with the highest lake level, the lowest, and the one closest to halfway. Levels come from the US Bureau of Reclamation's daily record.
+2. **Where the shadow should fall.** One-metre lidar averaged to 5 m gives each water pixel a "shadow ceiling" S: the height the lake would have to be at for the shadow edge to sit exactly there. Ground below the highest lake level casts nothing.
+3. **Water.** Only pixels that were water near the record low of 15 September 2026, that the long-term water map calls water at least 95% of the time, and that lie 20 m or more from shore.
+4. **Places to measure.** Strips 100 m wide along the sun direction, with water from 40 m below the lowest level to 40 m above the highest in all three images. The ten largest, at least 300 m apart. Chosen from terrain and the water mask only.
+5. **Contrast.** In each strip, sunlit water (S between 5 and 35 m below the lake level) minus shaded water (5 to 35 m above). Noise is the standard error across strips.
+6. **Level.** The edge is found by fitting a ramp to brightness against S over the whole range, in the green band, without using the gauge.
+7. **Pass:** in at least 2 of the 3 images the contrast in green or blue is at least 5 times the noise, **and** the change in level has the right direction for all three pairs. Anything else is a fail.
+8. **Controls, reported but not part of the pass rule.** The same comparison wholly inside sunlit water, and at the same places in a summer image, when no shadow reaches them. Both should be near zero.
+
+## C. The parking-lot trade, ten years later
+
+Already known when this was fixed: the 2020 collapse and recovery, which retailers went bankrupt, the published result of Katona and others, reviewers' expected outcome, Kohl's jump on 24 November 2026, and a sensor pilot on 40 Costco warehouses run the same day (`docs/feasibility/README.md`).
+
+| ID | Claim | Pass | Odds |
+|---|---|---|---|
+| HC1 | Free radar sees lot fill (gate) | GC1 passes as defined in section 8 | 80% (was 65% before the pilot; the precision and April 2020 parts are still open) |
+| HC2 | The index agrees with finer imagery | Correlation of 0.5 or higher with NAIP car counts at the lot-average level, about 30 lots | 50% |
+| HC3 | It tracks Costco's monthly traffic | Leg 1(b) positive and significant at 5%, and still positive with 2020 to 2021 removed | 20% (was 45%; the pilot says one retailer is too noisy) |
+| HC4 | It tracks comps across retailers | Leg 1(a) positive and significant at 5% | 40% |
+| HC5 | Nothing is left on earnings day | Leg 2 not significant at 5% and its absolute rank correlation below 0.07 | 80% |
+| HC6 | It is priced before earnings | Leg 3 positive | Right sign 55%; significant at 5%: 15% |
+| HC7 | Small lots do not work | Dollar-store lots fail controls (a) to (d) that big-box lots pass | 70% |
+| HC8 | Placebos are clean | Shifted-index and random-date tests are not significant | 90% |
+| HC9 | It knows more than analysts | Leg 1c positive | Right sign 55%; significant at 5%: 20% |
+
+Tests named in the table. **Leg 1(a):** across retailers, the change in the lot index each quarter against reported sales growth. **Leg 1(b):** Costco's monthly index against its reported US traffic. **Leg 1c:** the index against the sales surprise relative to analyst forecasts quoted in the press. **Leg 2:** the index against the stock's move on results day and the day after. **Leg 3:** the index against the stock's move from the start of the quarter to two days before results. Retailers are ranked against each other within a quarter, and lots are compared only with other lots in the same satellite pass.
+
+GC1 is the sensor check: a clear drop in April 2020 at chains that closed, emptying at stores that shut for good, noise small enough to compare two retailers, and either closing time or the holiday peak.
+
+## Ledger
+
+| ID | Claim | Pass | Odds |
+|---|---|---|---|
+| HL1 | The ledger reaches a useful size | 30 or more resolved rows by 23 May 2027 | 70% |
+| HL2 | The predictions are calibrated | 80% intervals cover between 65% and 95% of resolved interval rows; Brier score on binary rows below 0.25 | 55% |
+| HL3 | Satellite rows beat their baselines | Among rows that used imagery, `q50` has a smaller absolute error than the row's baseline in more than half | 45% |
+
+## Changes
+
+None yet.

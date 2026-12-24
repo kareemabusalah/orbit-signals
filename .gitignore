@@ -1,0 +1,27 @@
+# downloads and caches
+condaenv.*.requirements.txt
+data/
+!docs/feasibility/data/
+**/outputs/cache/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# secrets
+.env
+*.key
+*.pem
+*credentials*.json
+
+# the prediction log is its own branch, checked out in this folder
+/ledger/
+
+# working notes that stay on this machine
+PLAN.md
+HANDOFF.md
+CLAUDE.md
+.mcp.json
+.claude/
+docs/reviews/
+docs/archive/
+docs/NOVELTY_REVIEW.md

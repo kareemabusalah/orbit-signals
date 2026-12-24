@@ -1,0 +1,44 @@
+name: orbit
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      # satellite data
+      - earthengine-api
+      - geemap
+      - pystac-client
+      - planetary-computer
+      - odc-stac
+      - rioxarray
+      - earthaccess
+      - dataretrieval
+      # maps and rasters
+      - geopandas
+      - rasterio
+      - pyogrio
+      - shapely
+      - pyproj
+      - exactextract
+      - pvlib
+      # numbers
+      - numpy
+      - pandas
+      - scipy
+      - scikit-learn
+      - scikit-image
+      - statsmodels
+      - linearmodels
+      - arch
+      - ruptures
+      - lifelines
+      # company data and prices
+      - edgartools
+      - pandas-datareader
+      - wrds
+      - yfinance
+      # working tools
+      - matplotlib
+      - pytest
+      - jupyter
