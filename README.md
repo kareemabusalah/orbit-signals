@@ -4,7 +4,7 @@ What can free satellite data see, and does it tell markets anything before the o
 
 | Project | Question | Status |
 |---|---|---|
-| **Heat ladder** | Which industrial sites show their heat from orbit, from blast furnaces down to ordinary factories? Do furnace shutdowns show up before companies announce them? | First check done, missed its pass mark by one image |
+| **Heat ladder** | Which industrial sites show their heat from orbit, from blast furnaces down to ordinary factories? Do furnace shutdowns show up before companies announce them? | First check done: missed its pass mark by one image, sample too small to settle it. Many-plant study planned |
 | **Reservoir shadows** | Can the shadow a canyon wall casts on a lake give the water level? | Shadow test passed, accuracy work next |
 | **Parking lots, ten years later** | Funds have counted cars at stores since about 2011. Is anything left in that signal, and when does it reach the price? | Sensor pilot done |
 

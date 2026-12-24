@@ -13,7 +13,7 @@ Run once on 24 Dec 2026 with the rules locked in `PROTOCOL.md`. Numbers come fro
 | No. 6 | 9 (7 hot) | 6 (0 hot) | 13 (6 hot) |
 | No. 8 | 7 (7 hot) | 10 (0 hot) | 13 (8 hot) |
 
-**HA1 FAILED.** Both furnaces must pass.
+**HA1 missed its pass mark (FAILED).** Both furnaces must pass. The sample is too small to say that the method does not work: 6 of 13 is compatible with a true rate anywhere from 23% to 71% (95% interval), and a furnace that really showed heat 60% of the time would miss the mark about one time in four. Allowing windows of 5 to 13 images was a weakness of the test. A larger study over many furnaces is planned.
 
 - **No. 8 passed:** 7 of 7 hot before, 0 of 10 during the idle window, 8 of 13 after.
 - **No. 6 failed on one mark:** 6 of 13 hot after the restart, where 7 were needed. Before was 7 of 9 and idle was 0 of 6, both inside the marks.
