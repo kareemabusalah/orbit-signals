@@ -68,3 +68,9 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/B_reservoir_shadows/outputs/levels_loo.csv | `f3086adc62fd49c446d4315b747a844bd82d9177ba44c91bb95c59cb3bbc17b6` |
 | projects/B_reservoir_shadows/outputs/alignment.csv | `5cec026c41759bd96181dbc894f2b5816bceeafda936077adb4fb3469a3a946f` |
 | projects/B_reservoir_shadows/outputs/snow.csv | `456dbf6c045927032fea57aa4935298be21412bfe54f1a8675d39900d44c691d` |
+
+24 December 2026, 17:26 UTC, marks for the oil tank test at Cushing (HE1), before any tank photo or radar image was opened:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `04a385d7baf268ff14b3664ee58720c049b5c73822fca2c8c5e5f46098b48bb2` |
