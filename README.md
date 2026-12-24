@@ -59,3 +59,12 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/B_reservoir_shadows/03b_snow.py | `c5919f61221f9c7539099ca5c960ddd8e16ff3eb60a581c08648a763e7639ccb` |
 | projects/B_reservoir_shadows/04_levels.py | `da20666fe9598eb7dde90c306628b36ecc8caa9379a1552204591f7aed405bec` |
 | projects/B_reservoir_shadows/05_score.py | `ff27ed1da4d7c9485436437db0dcb632d38efb5b7cfbf577ba3123feaf501ce6` |
+
+24 December 2026, 16:47 UTC, winter lake levels from shadows, before any was compared with the gauge:
+
+| File | SHA-256 |
+|---|---|
+| projects/B_reservoir_shadows/outputs/levels.csv | `5e0cbf62ebe9a83dbf552dbe8ba69a2232fc875d0a5e47d10f077989ead33977` |
+| projects/B_reservoir_shadows/outputs/levels_loo.csv | `f3086adc62fd49c446d4315b747a844bd82d9177ba44c91bb95c59cb3bbc17b6` |
+| projects/B_reservoir_shadows/outputs/alignment.csv | `5cec026c41759bd96181dbc894f2b5816bceeafda936077adb4fb3469a3a946f` |
+| projects/B_reservoir_shadows/outputs/snow.csv | `456dbf6c045927032fea57aa4935298be21412bfe54f1a8675d39900d44c691d` |
