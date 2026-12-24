@@ -1,0 +1,132 @@
+{
+ "verification": {
+  "scene": "20200101T164709_20200101T165013_T16TDM",
+  "mine": 8,
+  "earth_engine": 8,
+  "equal": true
+ },
+ "furnaces": {
+  "6": {
+   "windows": {
+    "before": [
+     9,
+     7
+    ],
+    "idle": [
+     6,
+     0
+    ],
+    "after": [
+     13,
+     6
+    ]
+   },
+   "share": {
+    "before": 0.7777777777777778,
+    "idle": 0.0,
+    "after": 0.46153846153846156
+   },
+   "result": "fail"
+  },
+  "8": {
+   "windows": {
+    "before": [
+     7,
+     7
+    ],
+    "idle": [
+     10,
+     0
+    ],
+    "after": [
+     13,
+     8
+    ]
+   },
+   "share": {
+    "before": 1.0,
+    "idle": 0.0,
+    "after": 0.6153846153846154
+   },
+   "result": "pass"
+  }
+ },
+ "controls": {
+  "No.14 in No.6 windows": {
+   "before": [
+    9,
+    1
+   ],
+   "idle": [
+    6,
+    0
+   ],
+   "after": [
+    13,
+    1
+   ]
+  },
+  "No.4 in No.6 windows": {
+   "before": [
+    9,
+    4
+   ],
+   "idle": [
+    6,
+    0
+   ],
+   "after": [
+    13,
+    0
+   ]
+  },
+  "No.14 in No.8 windows": {
+   "before": [
+    7,
+    3
+   ],
+   "idle": [
+    10,
+    1
+   ],
+   "after": [
+    13,
+    1
+   ]
+  },
+  "No.4 in No.8 windows": {
+   "before": [
+    7,
+    6
+   ],
+   "idle": [
+    10,
+    0
+   ],
+   "after": [
+    13,
+    0
+   ]
+  },
+  "roof_hot_share": 0.0,
+  "shuffle_share_No.6": 0.0017,
+  "shuffle_share_No.8": 0.0
+ },
+ "exploratory": {
+  "S2_only_No.6": "not scored",
+  "first7_left_out_No.6": "fail",
+  "furnace_clear_No.6": {
+   "before": 0.8839261101351844,
+   "idle": 0.9743589758872986,
+   "after": 1.0
+  },
+  "S2_only_No.8": "pass",
+  "first7_left_out_No.8": "pass",
+  "furnace_clear_No.8": {
+   "before": 0.9904761910438538,
+   "idle": 0.9733333349227905,
+   "after": 1.0
+  }
+ },
+ "HA1": "fail"
+}
