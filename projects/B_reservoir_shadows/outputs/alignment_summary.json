@@ -1,11 +1,11 @@
 {
- "half_m": 0.07592898700198998,
- "cross_m": 13.37688073547284,
- "s_align_m": 9.458883079176536,
- "accepted_share": 1.0,
+ "half_m": 0.061526667830145355,
+ "cross_m": 0.1479821027652334,
+ "s_align_m": 0.10463914835954108,
+ "accepted_share": 0.9033816425120773,
  "rows": 215,
  "rows_use": 207,
- "accepted": 207,
- "cross_rows": 202,
- "gate": false
+ "accepted": 187,
+ "cross_rows": 182,
+ "gate": true
 }

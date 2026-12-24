@@ -1,0 +1,11 @@
+{
+ "half_m": 0.07592898700198998,
+ "cross_m": 13.37688073547284,
+ "s_align_m": 9.458883079176536,
+ "accepted_share": 1.0,
+ "rows": 215,
+ "rows_use": 207,
+ "accepted": 207,
+ "cross_rows": 202,
+ "gate": false
+}
