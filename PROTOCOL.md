@@ -99,4 +99,4 @@ GC1 is the sensor check: a clear drop in April 2020 at chains that closed, empty
 
 ## Changes
 
-None yet.
+- 24 December 2026: fixed a crash in the shadow code on maps smaller than the longest shadow. The self-check on made-up data found it before any image was read. No rule changed.

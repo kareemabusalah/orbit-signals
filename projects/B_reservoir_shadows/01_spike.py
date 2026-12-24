@@ -91,6 +91,8 @@ def shadow_ceiling(dem, cell, elevation, azimuth):
         s = step * cell
         dc, dr = round(s * ux / cell), round(-s * uy / cell)      # where the terrain sits, relative to p
         r0, r1, c0, c1 = max(0, -dr), min(rows, rows - dr), max(0, -dc), min(cols, cols - dc)
+        if r1 <= r0 or c1 <= c0:                          # walked off the map
+            break
         view = best[r0:r1, c0:c1]
         np.maximum(view, dem[r0 + dr:r1 + dr, c0 + dc:c1 + dc] - s * t, out=view)
     return best
