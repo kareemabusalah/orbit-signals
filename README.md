@@ -88,3 +88,10 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/F_clouds_oil/03_price_test.py | `253a8f26eb368aa1f45c45ae3ccca4613ef91c60b821db60aefd470368900106` |
 | projects/F_clouds_oil/outputs/cloud_weekly.csv | `8c0ca5531e6bddddc037e1b62536971ffd0eef9b3a30ac5daddf177885efab43` |
 | projects/F_clouds_oil/outputs/airport_check.csv | `db3d00d5d8432437bbd14a4a8c109ab3b4a371ee86346c3ec58d41ac9b936fbb` |
+
+24 December 2026, 19:22 UTC, cloud test result (does not pass):
+
+| File | SHA-256 |
+|---|---|
+| projects/F_clouds_oil/outputs/hf1.csv | `e6a13579e42f006d127afcd3acaf06188eb1a78a9b911911a37323ce2ef17ef0` |
+| trials.csv | `3bf0c6003004572be36a925c74e8989505740e95d9116f565089a012dc43ec48` |
