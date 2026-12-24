@@ -50,3 +50,12 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/A_heat_ladder/01_gary_check.py | `b7731552ab756031ea825fece25048f27897ed4f62030adda424fb592ca99f91` |
 | projects/A_heat_ladder/gary_windows.csv | `2ef86f8e427f440ffce53b090af86b6b7a6ec7c8e7afcd869945841466886ccc` |
 | sites/gary_outlines.gpkg | `b3d4dc39e6b164a9cc6ec07aaaad1dae66f7f9545718eacc22e74608f002395f` |
+
+24 December 2026, 15:47 UTC, snow rule for the winter lake series, after the alignment gate stopped the run and before any winter lake level was read:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `bf3b46e03a825a666d337dc53721522703c13bf12b1d9230dd59e2e9a920585f` |
+| projects/B_reservoir_shadows/03b_snow.py | `c5919f61221f9c7539099ca5c960ddd8e16ff3eb60a581c08648a763e7639ccb` |
+| projects/B_reservoir_shadows/04_levels.py | `da20666fe9598eb7dde90c306628b36ecc8caa9379a1552204591f7aed405bec` |
+| projects/B_reservoir_shadows/05_score.py | `ff27ed1da4d7c9485436437db0dcb632d38efb5b7cfbf577ba3123feaf501ce6` |
