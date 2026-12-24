@@ -114,3 +114,16 @@ GC1 is the sensor check: a clear drop in April 2020 at chains that closed, empty
   - **Controls.** Summer images at the same places, each wall left out in turn, shuffled dates, and two simple guesses.
   - **HB6, if run.** Landsat 8 and 9 green band at 30 m, path 37 row 34, same days of year, land at least 95% clear. Same places, lidar, alignment, edge fit and usable rule. A pixel must lie wholly on strip water, and a strip needs 1 pixel in every 10 m of shadow height. Not scored with fewer than 10 usable Landsat scenes. Its error is compared with the 40-scene result.
   - **HB4** is not scored in this run.
+- 24 December 2026, 13:24 UTC, before any short-wave infrared image of Gary Works was opened. Rules for HA1. No hypothesis or pass mark changed.
+  - **Dates.** Two independent passes over filings and press. An exact date in a company filing or statement is used alone. Otherwise every source counts and its wording is turned into a range. The idle window runs from the day after the latest idle date to the day before the earliest restart date. "Before" is the three months ending the day before the earliest idle date, without the days up to the furnace's own previous restart. "After" is the three months from the day after the latest restart date.
+
+    | Furnace | Before | Idle | After | Clear images |
+    |---|---|---|---|---|
+    | No. 6 | 30 Jan to 29 Apr 2020 | 1 May to 30 Jun | 1 Aug to 31 Oct | 9, 6, 13 |
+    | No. 8 | 1 Jan to 29 Feb 2020 | 1 May to 31 Jul | 2 Aug to 1 Nov | 7, 10, 13 |
+  - **Known in advance.** With 6 clear images while No. 6 was idle, the 10% mark allows no hot image. No. 8 may have one. The company release for the 1 August restart does not name No. 8; the press does.
+  - **Images.** Sentinel-2 and Landsat 8 together, one per date. An image is clear if 80% of the land around the plant is clear. The furnaces are not part of that test, because steam can pass for cloud.
+  - **Hot.** Either index of Marchese et al. (2019), on radiance, above zero in one or more pixels of the outline grown by 20 m. Pixels nearer to a slag pit or other hot area than to a furnace are left out.
+  - **Score.** Idle share 10% or less, and before and after shares each 50% or more, at both No. 6 and No. 8. A window with fewer than 5 clear images is not scored.
+  - **Controls.** No. 14, ten ordinary roofs, shuffled dates.
+  - **Outlines** were drawn from public-domain aerial photos and checked by eye. Which furnace is which rests on one official source, a state emissions inventory with coordinates. Two were wanted; no second was found.
