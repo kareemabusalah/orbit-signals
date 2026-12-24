@@ -1,10 +1,10 @@
-# Lake Powell from shadows: ten winters, 24 December 2026
+# Lake Powell from shadows: eleven winters, 24 December 2026
 
 **Question.** Can the shadow of a canyon wall on the water tell how much a lake has risen or fallen, without looking at the gauge?
 
 **Answer.** Yes, at Lake Powell in winter. The change in level between two images was off by **0.98 m** (root mean square) over a range of 30 m. The mark set beforehand was 2.0 m. All three tests passed, after one rule had to be added on the way (below).
 
-![Ten winters of shadow levels](outputs/series.png)
+![Eleven winters of shadow levels](outputs/series.png)
 
 ## Score
 
