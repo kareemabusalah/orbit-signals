@@ -35,6 +35,14 @@ All three changes have the right direction. The rule asked for a contrast of 5 i
 - Places were chosen where a tall wall stands over wide water. Most shorelines are not like that.
 - The gauge and the lidar may use different height references. That could add up to about 1 m to every level here and has not been checked yet. It does not affect the changes.
 
+**Corrections, 24 December 2026.** Found while planning the full winter series. The pass and its rule do not change. The text above is left as first published.
+
+- **Walls.** By a 500 m rule the ten places sit on 4 walls, not about five. They are less independent than assumed, so the 9 to 15 times ratios are probably too high.
+- **Height reference.** Checked now ([notes](notes_datums.md)): the gauge uses NGVD29 and the lidar NAVD88, which is 0.89 m higher here. With that included, the three errors are about -3.6, +2.7 and -3.1 m. The changes stay the same.
+- **Clear images.** 43 winter images qualify, not the 42 listed for the test. The gauge file had ended a day before the last one.
+- **Blur.** The widest blur the search allowed was 25 m, and two of the three images reached it. The real blur may be wider.
+- **Cloud** was checked at Padre Bay only, though some places are more than 20 km away. The three images turned out at least 99% clear at all of them.
+
 **What changed on the way,** all before any test image was opened: a crash fix, lidar downloaded in smaller tiles, and the search widened from one bay to the whole image tile because the bay held only 2 usable places. The log is in `PROTOCOL.md`.
 
 Run `01_spike.py`, then `02_spike_figure.py`.
