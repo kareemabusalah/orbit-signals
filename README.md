@@ -80,3 +80,11 @@ Same day, after widening the search area because the first bay held too few plac
 | File | SHA-256 |
 |---|---|
 | PROTOCOL.md | `438b3d1716257761081d350e51e8d37bf36ec1bf0b1345f75dc7f7aa990b8b7e` |
+
+24 December 2026, 19:14 UTC, cloud test (project F), before any oil price was loaded:
+
+| File | SHA-256 |
+|---|---|
+| projects/F_clouds_oil/03_price_test.py | `253a8f26eb368aa1f45c45ae3ccca4613ef91c60b821db60aefd470368900106` |
+| projects/F_clouds_oil/outputs/cloud_weekly.csv | `8c0ca5531e6bddddc037e1b62536971ffd0eef9b3a30ac5daddf177885efab43` |
+| projects/F_clouds_oil/outputs/airport_check.csv | `db3d00d5d8432437bbd14a4a8c109ab3b4a371ee86346c3ec58d41ac9b936fbb` |
