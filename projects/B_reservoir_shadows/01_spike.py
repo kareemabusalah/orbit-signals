@@ -1,15 +1,17 @@
 """Shadow test: can the shadow a canyon wall casts on Lake Powell be read in free Sentinel-2 images?
 
-The rules are in PROTOCOL.md ("Shadow test"). They were fixed before any water pixel was read.
+The rules are in PROTOCOL.md ("The shadow test"). They were fixed before any test image was opened.
 
 How it works. Every water pixel p has a "shadow ceiling" S(p): the height of the shadow plane above
-it, found by walking from p toward the sun over the terrain and taking the highest value of
-terrain height minus distance x tan(sun elevation). If the lake surface is below S(p), p is in
-shadow; if it is above, p is sunlit. So the edge of the shadow on the water sits where S(p) equals
-the lake level, and finding that edge in the image gives the level.
+it, found by walking from p toward the sun over the terrain and taking the highest value of terrain
+height minus distance x tan(sun elevation). If the lake surface is below S(p), p is in shadow; if it
+is above, p is sunlit. So the edge of the shadow on the water sits where S(p) equals the lake level,
+and finding that edge in the image gives the level.
 
-A self-check on made-up data runs first. Caches elevation and image chips in outputs/cache. Delete a file there to fetch it again.
-Run: python projects/B_reservoir_shadows/01_spike.py
+A self-check on made-up data runs first. Downloads are cached in outputs/cache.
+
+    python projects/B_reservoir_shadows/01_spike.py terrain    picks the places, opens no test image
+    python projects/B_reservoir_shadows/01_spike.py            runs the test
 """
 import csv
 import datetime as dt
@@ -18,31 +20,36 @@ import json
 import math
 import sys
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import ee
 import numpy as np
 import pvlib
 import rasterio
+from pyproj import Transformer
 from scipy import ndimage
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1]))
 import common  # noqa: E402
 
-CACHE, OUT = HERE / "outputs/cache", HERE / "outputs"
+OUT = HERE / "outputs"
+CACHE = OUT / "cache"
 CACHE.mkdir(parents=True, exist_ok=True)
 
-# Padre Bay and Gunsight Butte. UTM zone 12N, on the Sentinel-2 10 m grid.
-CRS, X0, Y1, NX, NY = "EPSG:32612", 465000, 4107000, 2000, 1500
-LAT, LON = 37.04, -111.28
-FT = 0.3048
-ORBIT, BANDS = 84, ["B2", "B3", "B4", "B8", "B11"]
+CRS, TILE, ORBIT = "EPSG:32612", "12SVG", 84
+X_WEST, Y_NORTH, SIDE = 409760, 4200200, 10000    # 10 km squares that fill the image tile
+MIN_LAKE_KM2 = 2
+CLEAR_BOX = [465000, 4092000, 485000, 4107000]    # Padre Bay: where cloud over land is checked
+BANDS = ["B2", "B3", "B4", "B8", "B11"]
 WINDOW = ((12, 5), (1, 8))
+FT = 0.3048
 RAY_M = 1600                     # longest shadow followed
-MARGIN = 40                      # metres of S kept beyond the highest and lowest gauge level
+MARGIN = 40                      # metres of S kept beyond the highest and lowest lake level
 GUARD, ZONE = 5, 35              # shaded zone S - z in (5, 35) m, sunlit zone in (-35, -5) m
-WIDTH, SPACING, N_TRANSECTS = 100, 300, 10
+WIDTH, SPACING, N_STRIPS = 100, 300, 10
+TO_LONLAT = Transformer.from_crs(CRS, "EPSG:4326", always_xy=True)
 
 
 def gauge():
@@ -50,36 +57,46 @@ def gauge():
     f = CACHE / "powell_gauge.csv"
     if not f.exists():
         urllib.request.urlretrieve("https://www.usbr.gov/uc/water/hydrodata/reservoir_data/919/csv/49.csv", f)
-    return {dt.date.fromisoformat(r["datetime"][:10]): float(r["pool elevation"]) * FT
-            for r in csv.DictReader(open(f)) if r["pool elevation"]}
+    with open(f) as fh:
+        return {dt.date.fromisoformat(r["datetime"][:10]): float(r["pool elevation"]) * FT
+                for r in csv.DictReader(fh) if r["pool elevation"]}
 
 
-def fetch(image, name, scale, nodata=None):
-    """Earth Engine image over the study box as an array (bands, rows, cols), cached as GeoTIFF."""
-    f = CACHE / f"{name}.tif"
+def fetch(image, name, x0, y1, size, scale):
+    """Earth Engine image over a square as an array (bands, rows, cols), cached as GeoTIFF."""
+    f = CACHE / f"{name}_{x0}_{y1}.tif"
     if not f.exists():
-        k = 10 // scale
-        parts = []
-        for r in range(0, NY, 500):                       # three strips keep each request small
-            grid = {"dimensions": {"width": NX * k, "height": 500 * k}, "crsCode": CRS,
-                    "affineTransform": {"scaleX": scale, "shearX": 0, "translateX": X0,
-                                        "shearY": 0, "scaleY": -scale, "translateY": Y1 - r * 10}}
+        n = size // scale
+        step = n if scale == 10 else 500                  # small tiles for lidar: Earth Engine limits each request
+        corners = [(r, c) for r in range(0, n, step) for c in range(0, n, step)]
+
+        def one(rc):
+            r, c = rc
+            h, w = min(step, n - r), min(step, n - c)
+            grid = {"dimensions": {"width": w, "height": h}, "crsCode": CRS,
+                    "affineTransform": {"scaleX": scale, "shearX": 0, "translateX": x0 + c * scale,
+                                        "shearY": 0, "scaleY": -scale, "translateY": y1 - r * scale}}
             raw = ee.data.computePixels({"expression": image, "fileFormat": "GEO_TIFF", "grid": grid})
             with rasterio.open(io.BytesIO(raw)) as src:
-                parts.append(src.read())
-        a = np.concatenate(parts, axis=1)
-        with rasterio.open(f, "w", driver="GTiff", height=a.shape[1], width=a.shape[2], count=a.shape[0], dtype=a.dtype,
-                           crs=CRS, transform=rasterio.transform.from_origin(X0, Y1, scale, scale), compress="deflate") as d:
+                return src.read()
+
+        with ThreadPoolExecutor(12) as ex:
+            parts = list(ex.map(one, corners))
+        a = np.zeros((parts[0].shape[0], n, n), "float32")
+        for (r, c), p in zip(corners, parts):
+            a[:, r:r + p.shape[1], c:c + p.shape[2]] = p
+        with rasterio.open(f, "w", driver="GTiff", height=n, width=n, count=len(a), dtype="float32", crs=CRS,
+                           transform=rasterio.transform.from_origin(x0, y1, scale, scale), compress="deflate") as d:
             d.write(a)
     with rasterio.open(f) as src:
-        return src.read().astype("float32")
+        return src.read()
 
 
-def sun(when):
-    """Apparent sun elevation and grid azimuth (degrees) at the site."""
-    p = pvlib.solarposition.get_solarposition(when, LAT, LON, altitude=1100).iloc[0]
-    convergence = (LON + 111) * math.sin(math.radians(LAT))
-    return float(p.apparent_elevation), float(p.azimuth) - convergence
+def sun(when, x, y):
+    """Apparent sun elevation and grid azimuth in degrees."""
+    lon, lat = TO_LONLAT.transform(x, y)
+    p = pvlib.solarposition.get_solarposition(when, lat, lon, altitude=1100).iloc[0]
+    return float(p.apparent_elevation), float(p.azimuth) - (lon + 111) * math.sin(math.radians(lat))
 
 
 def shadow_ceiling(dem, cell, elevation, azimuth):
@@ -94,29 +111,29 @@ def shadow_ceiling(dem, cell, elevation, azimuth):
         if r1 <= r0 or c1 <= c0:                          # walked off the map
             break
         view = best[r0:r1, c0:c1]
-        np.maximum(view, dem[r0 + dr:r1 + dr, c0 + dc:c1 + dc] - s * t, out=view)
+        np.maximum(view, dem[r0 + dr:r1 + dr, c0 + dc:c1 + dc] - np.float32(s * t), out=view)
     return best
 
 
 def scenes(level):
-    """All clear scenes in the window, then the ones at the highest, lowest and most central level."""
+    """The clear winter scenes at the highest, most central and lowest lake level."""
     f = CACHE / "scenes.json"
     if not f.exists():
         land = ee.Image("JRC/GSW1_4/GlobalSurfaceWater").select("occurrence").unmask(0).lt(1)
-        box = ee.Geometry.Rectangle([X0, Y1 - NY * 10, X0 + NX * 10, Y1], CRS, False)
+        box = ee.Geometry.Rectangle(CLEAR_BOX, CRS, False)
         col = (ee.ImageCollection("COPERNICUS/S2_HARMONIZED").filterBounds(box)
                .filter(ee.Filter.eq("SENSING_ORBIT_NUMBER", ORBIT)).filter(ee.Filter.lt("CLOUDY_PIXEL_PERCENTAGE", 20))
                .filter(ee.Filter.Or(ee.Filter.dayOfYear(335, 367), ee.Filter.dayOfYear(1, 12))))
         cs = ee.ImageCollection("GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED")
 
         def clear(im):                                    # share of clear LAND: the mask can flag shaded water
-            q = im.linkCollection(cs, ["cs_cdf"]).select("cs_cdf")
-            v = q.gte(0.6).updateMask(land).reduceRegion(ee.Reducer.mean(), box, 100, maxPixels=1e9).get("cs_cdf")
-            n = q.updateMask(land).reduceRegion(ee.Reducer.count(), box, 100, maxPixels=1e9).get("cs_cdf")
+            q = im.linkCollection(cs, ["cs_cdf"]).select("cs_cdf").updateMask(land)
+            v = q.gte(0.6).reduceRegion(ee.Reducer.mean(), box, 100, maxPixels=1e9).get("cs_cdf")
+            n = q.reduceRegion(ee.Reducer.count(), box, 100, maxPixels=1e9).get("cs_cdf")
             return ee.Feature(None, {"id": im.id(), "t": im.date().millis(), "tile": im.get("MGRS_TILE"), "clear": v, "n": n})
 
-        json.dump([x["properties"] for x in col.map(clear).getInfo()["features"]], open(f, "w"))
-    rows = [r for r in json.load(open(f)) if r.get("clear") is not None]
+        f.write_text(json.dumps([x["properties"] for x in col.map(clear).getInfo()["features"]]))
+    rows = [r for r in json.loads(f.read_text()) if r.get("clear") is not None]
     full = max(r["n"] for r in rows)
     best = {}
     for r in rows:                                        # one tile per date, the one that covers the box
@@ -136,64 +153,114 @@ def summer_scene(level, z):
     """The clear June to mid-July scene whose lake level is closest to z. No shadow reaches the test zones then."""
     f = CACHE / "summer.json"
     if not f.exists():
-        col = (ee.ImageCollection("COPERNICUS/S2_HARMONIZED").filterBounds(ee.Geometry.Point([LON, LAT]))
-               .filter(ee.Filter.eq("SENSING_ORBIT_NUMBER", ORBIT)).filter(ee.Filter.eq("MGRS_TILE", "12SVG"))
+        x, y = (CLEAR_BOX[0] + CLEAR_BOX[2]) / 2, (CLEAR_BOX[1] + CLEAR_BOX[3]) / 2
+        col = (ee.ImageCollection("COPERNICUS/S2_HARMONIZED").filterBounds(ee.Geometry.Point(TO_LONLAT.transform(x, y)))
+               .filter(ee.Filter.eq("SENSING_ORBIT_NUMBER", ORBIT)).filter(ee.Filter.eq("MGRS_TILE", TILE))
                .filter(ee.Filter.dayOfYear(152, 197)).filter(ee.Filter.lt("CLOUDY_PIXEL_PERCENTAGE", 2)))
-        json.dump({"id": col.aggregate_array("system:index").getInfo(), "t": col.aggregate_array("system:time_start").getInfo()}, open(f, "w"))
-    j = json.load(open(f))
+        f.write_text(json.dumps({"id": col.aggregate_array("system:index").getInfo(), "t": col.aggregate_array("system:time_start").getInfo()}))
+    j = json.loads(f.read_text())
     days = [(i, dt.datetime.fromtimestamp(t / 1000, dt.timezone.utc)) for i, t in zip(j["id"], j["t"])]
     i, d = min((x for x in days if x[1].date() in level), key=lambda x: abs(level[x[1].date()] - z))
     return {"id": i, "when": d, "z": level[d.date()]}
 
 
-def image(r):
-    return fetch(ee.Image("COPERNICUS/S2_HARMONIZED/" + r["id"]).select(BANDS).toFloat().divide(10000), r["id"], 10)
+def lake_squares():
+    """North-west corners of the 10 km squares of the tile that hold enough permanent lake."""
+    f = CACHE / "squares.json"
+    if not f.exists():
+        lake = ee.Image("JRC/GSW1_4/GlobalSurfaceWater").select("occurrence").gte(95).multiply(ee.Image.pixelArea()).unmask(0)
+        fc = ee.FeatureCollection([ee.Feature(ee.Geometry.Rectangle([x, y - SIDE, x + SIDE, y], CRS, False), {"x": x, "y": y})
+                                   for x in range(X_WEST, X_WEST + 10 * SIDE, SIDE) for y in range(Y_NORTH, Y_NORTH - 11 * SIDE, -SIDE)])
+        got = lake.reduceRegions(fc, ee.Reducer.sum(), 60).getInfo()["features"]
+        f.write_text(json.dumps([(g["properties"]["x"], g["properties"]["y"], g["properties"]["sum"] / 1e6) for g in got]))
+    return [(x, y) for x, y, km2 in json.loads(f.read_text()) if km2 >= MIN_LAKE_KM2]
 
 
-def always_water(level, low_ground):
-    """Water near the lowest level on record (so in every other scene too), away from shore.
+def strips_in(square, three, level, lo, hi):
+    """Qualifying strips in one square, from terrain and the water mask alone. Opens no test image."""
+    x0, y1 = square
+    n, halo = SIDE // 10, RAY_M // 10
+    inner = (slice(halo, halo + n), slice(halo, halo + n))
 
-    Shaded rock can pass a water index, so the long-term water map and the lidar must agree.
-    """
+    def to10(a, how):
+        return how(a.reshape(n + 2 * halo, 2, n + 2 * halo, 2), axis=(1, 3))[inner]
+
+    lidar = (ee.ImageCollection("USGS/3DEP/1m").select("elevation").mosaic().setDefaultProjection(CRS, None, 1).toFloat()
+             .reduceResolution(ee.Reducer.mean(), maxPixels=100).reproject(CRS, None, 5).unmask(-9999))
+    dem = fetch(lidar, "dem_5m", x0 - RAY_M, y1 + RAY_M, SIDE + 2 * RAY_M, 5)[0]
+    hole = dem < 0
+    low = (dem < three[0]["z"] + 1) & ~hole               # lake surface and drawdown zone: casts nothing
+    dem[low | hole] = -9999
+
+    # Water near the lowest level on record is water in every test image too. Shaded rock can pass a
+    # water index, so the long-term water map and the lidar must agree, and shores are trimmed by 20 m.
     d0 = min((d for d in level if d.year >= 2016), key=lambda d: level[d])
-    col = (ee.ImageCollection("COPERNICUS/S2_HARMONIZED").filterBounds(ee.Geometry.Point([LON, LAT]))
-           .filterDate((d0 - dt.timedelta(20)).isoformat(), (d0 + dt.timedelta(20)).isoformat())
-           .filter(ee.Filter.lt("CLOUDY_PIXEL_PERCENTAGE", 5)).select(BANDS))
-    im = fetch(col.median().toFloat().divide(10000), f"lowwater_{d0}", 10)
-    ndwi = (im[1] - im[4]) / (im[1] + im[4])
-    occurrence = fetch(ee.Image("JRC/GSW1_4/GlobalSurfaceWater").select("occurrence").unmask(0).toFloat(), "jrc_occurrence", 10)[0]
-    return ndimage.binary_erosion((ndwi > 0.2) & (occurrence >= 95) & low_ground, iterations=2), d0
+    near = (ee.ImageCollection("COPERNICUS/S2_HARMONIZED").filter(ee.Filter.eq("MGRS_TILE", TILE))
+            .filterDate((d0 - dt.timedelta(20)).isoformat(), (d0 + dt.timedelta(20)).isoformat())
+            .filter(ee.Filter.lt("CLOUDY_PIXEL_PERCENTAGE", 5)).select(BANDS).median().toFloat().divide(10000))
+    im = fetch(near, f"lowwater_{d0}", x0, y1, SIDE, 10)
+    occurrence = fetch(ee.Image("JRC/GSW1_4/GlobalSurfaceWater").select("occurrence").unmask(0).toFloat(), "occurrence", x0, y1, SIDE, 10)[0]
+    with np.errstate(invalid="ignore", divide="ignore"):
+        wet = (im[1] - im[4]) / (im[1] + im[4]) > 0.2
+    water = ndimage.binary_erosion(wet & (occurrence >= 95) & to10(low, np.all), iterations=2)
+
+    S = []
+    for r in three:
+        e, a = sun(r["when"], x0 + SIDE / 2, y1 - SIDE / 2)
+        S.append(to10(shadow_ceiling(dem, 5, e, a), np.mean))
+        if hole.any():                                    # a cliff could be missing where the ray crosses a hole
+            water &= to10(shadow_ceiling(np.where(hole, 1e6, -9999).astype("float32"), 5, e, a), np.max) < 0
+
+    a = math.radians(a)
+    yy, xx = np.mgrid[0:n, 0:n] * 10.0
+    strip = np.floor((xx * math.cos(a) + yy * math.sin(a)) / WIDTH).astype(int)      # position along the wall
+    lab, _ = ndimage.label(water & (S[0] > lo - 15) & (S[0] < hi + 15))
+    key = lab.astype(np.int64) * 100000 + strip
+    at = np.flatnonzero(lab)
+    at = at[np.argsort(key.flat[at], kind="stable")]
+    bins = np.arange(lo, hi + 1, 10)
+    found = []
+    for i in np.split(at, np.flatnonzero(np.diff(key.flat[at])) + 1):
+        # water at every height from lo to hi, in every scene, with no gaps
+        if len(i) >= 60 and min(np.histogram(s.flat[i], bins)[0].min() for s in S) >= 3:
+            y, x = np.unravel_index(i, lab.shape)
+            found.append(dict(square=square, at=i, S=[s.flat[i] for s in S], x=x0 + x.mean() * 10, y=y1 - y.mean() * 10))
+    return found
 
 
-def profile(b, S, sel, edges):
-    """Mean brightness in bins of S."""
-    i = np.digitize(S[sel], edges) - 1
-    ok = (i >= 0) & (i < len(edges) - 1)
-    n = np.bincount(i[ok], minlength=len(edges) - 1)
-    return np.bincount(i[ok], b[sel][ok], len(edges) - 1) / np.where(n, n, np.nan), n
+def choose_strips(three, level):
+    lo, hi = three[-1]["z"] - MARGIN, three[0]["z"] + MARGIN
+    squares = lake_squares()
+    found = []
+    for q in squares:
+        got = strips_in(q, three, level, lo, hi)
+        found += got
+        print(f"   square {q[0]} E, {q[1]} N: {len(got)} strips", flush=True)
+    found.sort(key=lambda t: -len(t["at"]))
+    chosen = []
+    for t in found:
+        if len(chosen) < N_STRIPS and all(math.hypot(t["x"] - u["x"], t["y"] - u["y"]) >= SPACING for u in chosen):
+            chosen.append(t)
+    print(f"{len(squares)} squares with lake; {len(found)} strips qualify on terrain and water alone; {len(chosen)} used:")
+    for t in chosen:
+        lon, lat = TO_LONLAT.transform(t["x"], t["y"])
+        print(f"   {len(t['at']) / 100:.1f} ha at {lat:.4f}, {lon:.4f}")
+    return chosen, len(found), lo, hi
 
 
-def fit_edge(b, n, mid):
-    """Least-squares ramp from sunlit to shaded. Searches the whole range; knows nothing of the gauge."""
-    ok = n > 0
-    best = (np.inf,)
-    for z in np.arange(mid[ok].min() + 10, mid[ok].max() - 10, 0.25):
-        for w in (2, 5, 10, 15, 20, 25):
-            x = np.clip((mid[ok] - z) / w + 0.5, 0, 1)
-            A = np.c_[np.ones_like(x), x]
-            c, *_ = np.linalg.lstsq(A * np.sqrt(n[ok])[:, None], b[ok] * np.sqrt(n[ok]), rcond=None)
-            e = float((n[ok] * (b[ok] - A @ c) ** 2).sum())
-            if e < best[0] and c[1] < 0:                  # shaded water must be darker
-                best = (e, z, w, c[0], c[1])
-    return best
+def brightness(scene, strips):
+    """Per strip: array (band, pixel) of top-of-atmosphere reflectance."""
+    im = ee.Image("COPERNICUS/S2_HARMONIZED/" + scene["id"]).select(BANDS).toFloat().divide(10000)
+    maps = {q: fetch(im, scene["id"], *q, SIDE, 10).reshape(len(BANDS), -1) for q in {t["square"] for t in strips}}
+    return [maps[t["square"]][:, t["at"]] for t in strips]
 
 
-def contrast(b, S, masks):
-    """Sunlit minus shaded brightness per transect, its noise after averaging, and the same test inside sunlit water."""
+def contrast(values, offsets):
+    """Sunlit minus shaded brightness per strip, its noise after averaging, and the same test inside sunlit water."""
     real, fake = [], []
     half = (GUARD + ZONE) / 2
-    for m in masks:
-        zone = [b[m & (S > a) & (S < c)] for a, c in ((GUARD, ZONE), (-ZONE, -GUARD), (-half, -GUARD), (-ZONE, -half))]
+    for b, d in zip(values, offsets):
+        zone = [b[(d > p) & (d < q)] for p, q in ((GUARD, ZONE), (-ZONE, -GUARD), (-half, -GUARD), (-ZONE, -half))]
         if min(map(len, zone)) >= 5:
             dark, lit, near, far = (z.mean() for z in zone)
             real.append(lit - dark)
@@ -203,6 +270,29 @@ def contrast(b, S, masks):
         noise = np.std(d, ddof=1) / math.sqrt(len(d))
         return dict(difference=float(np.mean(d)), noise=float(noise), ratio=float(np.mean(d) / noise), n=len(d))
     return summary(real), summary(fake)
+
+
+def profile(b, S, edges):
+    """Mean brightness in bins of S, and the pixel count."""
+    i = np.digitize(S, edges) - 1
+    ok = (i >= 0) & (i < len(edges) - 1)
+    n = np.bincount(i[ok], minlength=len(edges) - 1)
+    return np.bincount(i[ok], b[ok], len(edges) - 1) / np.where(n, n, np.nan), n
+
+
+def fit_edge(b, n, mid):
+    """Least-squares ramp from sunlit to shaded. Searches the whole range and knows nothing of the gauge."""
+    ok = n > 0
+    best = None
+    for z in np.arange(mid[ok].min() + 10, mid[ok].max() - 10, 0.25):
+        for w in (2, 5, 10, 15, 20, 25):
+            x = np.clip((mid[ok] - z) / w + 0.5, 0, 1)
+            A = np.c_[np.ones_like(x), x]
+            c, *_ = np.linalg.lstsq(A * np.sqrt(n[ok])[:, None], b[ok] * np.sqrt(n[ok]), rcond=None)
+            e = float((n[ok] * (b[ok] - A @ c) ** 2).sum())
+            if c[1] < 0 and (best is None or e < best["error"]):      # shaded water must be darker
+                best = dict(error=e, z=float(z), ramp=float(w), step=float(c[1]))
+    return best
 
 
 def check():
@@ -217,108 +307,69 @@ def check():
     for truth in (120.0, 150.0):                          # shaded water 0.004 darker, noise 0.002 per pixel
         b = 0.05 - 0.004 * (S > truth) + rng.normal(0, 0.002, S.shape)
         edges = np.arange(90, 191, 2.0)
-        prof, n = profile(b, S, (S > 90) & (S < 190), edges)
-        found = fit_edge(prof, n, (edges[:-1] + edges[1:]) / 2)[1]
+        keep = (S > 90) & (S < 190)
+        found = fit_edge(*profile(b[keep], S[keep], edges), (edges[:-1] + edges[1:]) / 2)["z"]
         assert abs(found - truth) < 3, (found, truth)
     print("self-check passed: shadow direction, length and edge finding are right on made-up data")
 
 
 def main():
+    check()
     common.start()
     level = gauge()
     three, n_clear = scenes(level)
     print(f"{n_clear} clear winter scenes. The three the rule picks:")
     for r in three:
-        r["e"], r["a"] = sun(r["when"])
-        print(f"  {r['when']:%Y-%m-%d %H:%M}  gauge {r['z']:.2f} m ({r['z'] / FT:.1f} ft)  sun {r['e']:.2f} up, {r['a']:.1f} round  clear land {r['clear']:.0%}")
-
-    zlo, zhi = three[-1]["z"], three[0]["z"]
-    dem = fetch(ee.ImageCollection("USGS/3DEP/1m").select("elevation").mosaic().setDefaultProjection(CRS, None, 1).toFloat()
-                .reduceResolution(ee.Reducer.mean(), maxPixels=100).reproject(CRS, None, 5).unmask(-9999), "dem_5m", 5)[0]
-    gaps = (dem < 0).mean()
-    low = dem < zhi + 1                                   # lake surface and drawdown zone: casts nothing
-    dem = np.where(low, -9999, dem).astype("float32")
-    water, d0 = always_water(level, low.reshape(NY, 2, NX, 2).all((1, 3)))
-    print(f"always-water mask from {d0} ({level[d0] / FT:.1f} ft): {water.sum() / 1e4:.1f} km2;  gaps in the lidar: {gaps:.1%}")
-    for r in three:
-        S = shadow_ceiling(dem, 5, r["e"], r["a"])
-        r["S"] = S.reshape(NY, 2, NX, 2).mean((1, 3))
-        r["b"] = image(r)
-
-    # Transects: strips along the sun direction, chosen from terrain and the water mask alone.
-    a = math.radians(np.mean([r["a"] for r in three]))
-    yy, xx = np.mgrid[0:NY, 0:NX] * 10.0
-    across = xx * math.cos(a) + yy * math.sin(a)          # position along the wall (perpendicular to the sun)
-    strip = np.floor(across / WIDTH).astype(int)
-    lo, hi = zlo - MARGIN, zhi + MARGIN
-    lab, _ = ndimage.label(water & (three[0]["S"] > lo - 15) & (three[0]["S"] < hi + 15))
-    cand = []
-    key = lab.astype(np.int64) * 100000 + strip
-    bins = np.arange(lo, hi + 1, 10)
-    for k in np.unique(key[lab > 0]):
-        m = key == k
-        if m.sum() < 60:
-            continue
-        cover = [np.histogram(r["S"][m], bins)[0].min() for r in three]
-        if min(cover) >= 3:                               # water at every level, in every scene, no gaps
-            r_, c_ = np.nonzero(m)
-            cand.append((int(m.sum()), k, r_.mean() * 10, c_.mean() * 10, m))
-    cand.sort(key=lambda t: -t[0])
-    chosen = []
-    for t in cand:
-        if all(math.hypot(t[2] - u[2], t[3] - u[3]) >= SPACING for u in chosen):
-            chosen.append(t)
-        if len(chosen) == N_TRANSECTS:
-            break
-    print(f"strips that qualify on terrain and water alone: {len(cand)};  used: {len(chosen)}")
-    np.savez_compressed(CACHE / "spike_state.npz", water=water, dem=dem[::4, ::4], **{f"S{i}": r["S"] for i, r in enumerate(three)},
-                        chosen=np.array([(t[2], t[3], t[0]) for t in chosen]), masks=np.array([np.packbits(t[4]) for t in chosen]))
-    if len(chosen) < 5:
-        print("RESULT: fewer than 5 transects. The test cannot be scored at this site.")
+        print(f"   {r['when']:%Y-%m-%d %H:%M}  gauge {r['z']:.2f} m ({r['z'] / FT:.1f} ft)  clear land {r['clear']:.0%}")
+    strips, n_found, lo, hi = choose_strips(three, level)
+    if "terrain" in sys.argv:
+        return
+    if len(strips) < 5:
+        print("RESULT: fewer than 5 strips. The test cannot be scored.")
         return
 
-    masks = [t[4] for t in chosen]
     edges = np.arange(lo, hi + 1, 2.0)
     mid = (edges[:-1] + edges[1:]) / 2
-    res = {"scenes": []}
-    for r in three:
+    s = []
+    for i, r in enumerate(three):
+        b = brightness(r, strips)
         row = {"date": f"{r['when']:%Y-%m-%d}", "gauge_m": r["z"], "contrast": {}, "inside_sunlit": {}}
-        for i, name in enumerate(BANDS[:4]):
-            row["contrast"][name], row["inside_sunlit"][name] = contrast(r["b"][i], r["S"] - r["z"], masks)
-        allm = np.any(masks, axis=0)
-        b3 = r["b"][1].copy()
-        for m in masks:                                   # remove each strip's own brightness level
-            q = m & (r["S"] > lo) & (r["S"] < hi)
-            b3[q] -= np.median(b3[q])
-        p, n = profile(b3, r["S"], allm, edges)
+        for k, name in enumerate(BANDS[:4]):
+            row["contrast"][name], row["inside_sunlit"][name] = contrast([x[k] for x in b], [t["S"][i] - r["z"] for t in strips])
+        green, S = [], []
+        for x, t in zip(b, strips):                       # remove each strip's own brightness level
+            keep = (t["S"][i] > lo) & (t["S"][i] < hi)
+            green.append(x[1][keep] - np.median(x[1][keep]))
+            S.append(t["S"][i][keep])
+        p, n = profile(np.concatenate(green), np.concatenate(S), edges)
         e = fit_edge(p, n, mid)
-        row.update(level_from_shadow=float(e[1]), ramp_m=float(e[2]), step=float(e[4]), profile=[None if np.isnan(x) else float(x) for x in p])
-        res["scenes"].append(row)
-        print(f"\n{row['date']}  gauge {r['z']:.1f} m, from shadow {e[1]:.1f} m (off by {e[1] - r['z']:+.1f})")
-        for k, c in row["contrast"].items():
-            f = row["inside_sunlit"][k]
-            print(f"   {k:3s} sunlit minus shaded {c['difference']:+.4f}, noise {c['noise']:.4f}, ratio {c['ratio']:+.1f} (n={c['n']})"
+        row.update(level_from_shadow=e["z"], ramp_m=e["ramp"], step=e["step"], profile=[None if np.isnan(v) else float(v) for v in p])
+        s.append(row)
+        print(f"\n{row['date']}  gauge {r['z']:.1f} m, from shadow {e['z']:.1f} m (off by {e['z'] - r['z']:+.1f})")
+        for name, c in row["contrast"].items():
+            f = row["inside_sunlit"][name]
+            print(f"   {name:3s} sunlit minus shaded {c['difference']:+.4f}, noise {c['noise']:.4f}, ratio {c['ratio']:+.1f} (n={c['n']})"
                   f"   control inside sunlit water {f['difference']:+.4f}, ratio {f['ratio']:+.1f}")
 
     summer = summer_scene(level, three[1]["z"])
-    c, _ = contrast(image(summer)[1], three[1]["S"] - three[1]["z"], masks)
-    res["summer_control"] = dict(date=f"{summer['when']:%Y-%m-%d}", **c)
-    print(f"\nsummer control {summer['when']:%Y-%m-%d}, same places, no shadow there: B3 {c['difference']:+.4f}, ratio {c['ratio']:+.1f}")
+    c, _ = contrast([x[1] for x in brightness(summer, strips)], [t["S"][1] - three[1]["z"] for t in strips])
+    print(f"\nsummer control {summer['when']:%Y-%m-%d}, same places, no shadow there: green {c['difference']:+.4f}, ratio {c['ratio']:+.1f}")
 
-    s = res["scenes"]
     clear5 = sum(max(x["contrast"]["B3"]["ratio"], x["contrast"]["B2"]["ratio"]) >= 5 for x in s)
-    pairs = [(i, j) for i in range(3) for j in range(i + 1, 3)]
-    right = sum(np.sign(s[i]["level_from_shadow"] - s[j]["level_from_shadow"]) == np.sign(s[i]["gauge_m"] - s[j]["gauge_m"]) for i, j in pairs)
+    right = 0
     print("\nchange between scenes (m):")
-    for i, j in pairs:
-        print(f"   {s[i]['date']} to {s[j]['date']}: gauge {s[j]['gauge_m'] - s[i]['gauge_m']:+.1f}, shadow {s[j]['level_from_shadow'] - s[i]['level_from_shadow']:+.1f}")
-    res.update(scenes_with_ratio_5=int(clear5), pairs_right=int(right), passed=bool(clear5 >= 2 and right == 3),
-               bins=mid.tolist(), n_candidates=len(cand))
-    json.dump(res, open(OUT / "spike_result.json", "w"), indent=1)
-    print(f"\nGATE HB1: contrast at least 5x noise in {clear5} of 3 scenes (need 2); right direction in {right} of 3 pairs (need 3)"
-          f"  ->  {'PASS' if res['passed'] else 'FAIL'}")
+    for i, j in ((0, 1), (0, 2), (1, 2)):
+        g, f = s[j]["gauge_m"] - s[i]["gauge_m"], s[j]["level_from_shadow"] - s[i]["level_from_shadow"]
+        right += np.sign(g) == np.sign(f)
+        print(f"   {s[i]['date']} to {s[j]['date']}: gauge {g:+.1f}, shadow {f:+.1f}")
+    passed = bool(clear5 >= 2 and right == 3)
+    (OUT / "spike_result.json").write_text(json.dumps(dict(
+        passed=passed, scenes_with_ratio_5=int(clear5), pairs_right=int(right), strips_found=n_found,
+        strips=[dict(x=t["x"], y=t["y"], pixels=len(t["at"])) for t in strips],
+        summer_control=dict(date=f"{summer['when']:%Y-%m-%d}", **c), bins=mid.tolist(), scenes=s), indent=1))
+    print(f"\nHB1: contrast at least 5x noise in {clear5} of 3 scenes (need 2); right direction in {right} of 3 pairs (need 3)"
+          f"  ->  {'PASS' if passed else 'FAIL'}")
 
 
 if __name__ == "__main__":
-    check()
     main()

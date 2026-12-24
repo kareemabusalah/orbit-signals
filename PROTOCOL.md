@@ -100,3 +100,4 @@ GC1 is the sensor check: a clear drop in April 2020 at chains that closed, empty
 ## Changes
 
 - 24 December 2026: fixed a crash in the shadow code on maps smaller than the longest shadow. The self-check on made-up data found it before any image was read. No rule changed.
+- 24 December 2026, before any of the three test images was opened: Padre Bay alone held only 2 strips that meet rule 4, fewer than the 5 the test needs. The search was widened to every 10 km square of the same image tile with at least 2 km² of permanent lake. One rule was added: a strip is not used if its line toward the sun crosses a hole in the lidar, because a cliff could be missing there. 57 strips qualify and the ten that rule 4 picks are used. The pass rule did not change.
