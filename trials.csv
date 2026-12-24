@@ -1,1 +1,7 @@
 date,project,target,features,model,window,sample,metric,value,commit
+2026-12-24,F,"WTI spot, next week log return",weekly cloud number (locked),linear regression,HF1: hubs 2022-2026,258 weeks,"slope pct per sd [5%, 95%]; pass","-0.543 [-1.174, 0.077]; False",2bd81ef
+2026-12-24,F,"WTI spot, next week log return",weekly cloud number (locked),linear regression,hubs 2014-2021,418 weeks,"slope pct per sd [5%, 95%]; pass","-0.910 [-1.791, -0.162]; True",2bd81ef
+2026-12-24,F,"WTI spot, next week log return",weekly cloud number (locked),linear regression,control: hubs 2007-2012,313 weeks,"slope pct per sd [5%, 95%]; pass","0.964 [0.453, 1.464]; False",2bd81ef
+2026-12-24,F,"WTI spot, next week log return",weekly cloud number (locked),linear regression,control: other places 2022-2026,258 weeks,"slope pct per sd [5%, 95%]; pass","0.240 [-0.322, 0.806]; False",2bd81ef
+2026-12-24,F,"WTI spot, next week log return",weekly cloud number (looked at after the result),linear regression,2014-2021 without 2020,366 weeks,"slope pct per sd [5%, 95%]; pass","-0.142 [-0.566, 0.279]; False",2bd81ef
+2026-12-24,F,"WTI spot, next week log return",weekly cloud number (looked at after the result),linear regression,2022-2026 without 2026,208 weeks,"slope pct per sd [5%, 95%]; pass","-0.230 [-0.764, 0.369]; False",2bd81ef
