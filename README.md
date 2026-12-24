@@ -31,3 +31,13 @@ Same day, after widening the search area because the first bay held too few plac
 |---|---|
 | PROTOCOL.md | `29fc4a5f52ee6d7c09450271bcaf0119ccf5db4b8ae6646cbb70e277db5f4d59` |
 | projects/B_reservoir_shadows/01_spike.py | `9dd8ce9f3b4a2992bab82e49912928c10598a717643ec5d67669c8add1ff69b8` |
+
+24 December 2026, 12:51 UTC, rules and code for the winter lake series, before any of the 40 unseen images was downloaded:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `c0f71c8452aedd32c6b71958b4fa375457332a3e400a84f0a0749c8540063c3f` |
+| projects/B_reservoir_shadows/03_align.py | `1b672be875d266b9393e0986e48103ddc5da34f5f3961d1c0767c68b1f7cb71e` |
+| projects/B_reservoir_shadows/04_levels.py | `da20666fe9598eb7dde90c306628b36ecc8caa9379a1552204591f7aed405bec` |
+| projects/B_reservoir_shadows/05_score.py | `ff27ed1da4d7c9485436437db0dcb632d38efb5b7cfbf577ba3123feaf501ce6` |
+| projects/B_reservoir_shadows/outputs/series_scenes.csv | `594b3e03d617ed0d7b13957e83cd4eb56fc5f53677d91f2e1f0757efb5c172c3` |
