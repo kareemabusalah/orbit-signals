@@ -44,19 +44,22 @@ def quarter(job):
         try:
             got = ee.ImageCollection(SETS[name]).filterDate(a.isoformat(), b.isoformat()).map(one).flatten().getInfo()["features"]
             break
-        except ee.EEException as e:
-            if "Too many" not in str(e) or not wait:
+        except Exception as e:  # too many at once, or no answer in time
+            print(name, year, q, str(e)[:80], flush=True)
+            if not wait:
                 raise
             time.sleep(wait)
     rows = [[f["properties"].get(k) for k in "dhcn"] for f in got]
     with open(path + ".part", "w", newline="") as f:
         csv.writer(f).writerows([["date", "hub", "cloud", "pixels"]] + sorted(rows, key=lambda r: (r[0], r[1])))
     os.replace(path + ".part", path)
+    print(path, flush=True)
     return 1
 
 
 if __name__ == "__main__":
     common.start()
+    ee.data.setDeadline(120_000)  # milliseconds; a call hung for ten minutes on 24 Dec
     os.makedirs(OUT, exist_ok=True)
     places, tag = (CONTROL, "control_") if "control" in sys.argv else (HUBS, "")
     years = [int(a) for a in sys.argv[1:] if a != "control"] or range(2003, 2027)
