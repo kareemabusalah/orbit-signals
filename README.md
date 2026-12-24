@@ -24,3 +24,10 @@ Same day, after a crash fix found by the self-check on made-up data, still befor
 |---|---|
 | PROTOCOL.md | `8724313b37de0b622bceaf56bca98405e05036d3d4e1a3722eadf7b50c8c146a` |
 | projects/B_reservoir_shadows/01_spike.py | `6fbef7b9a7eb1a734642181f0f2bf130694528e374e7849538b34410d99e5767` |
+
+Same day, after widening the search area because the first bay held too few places to measure. Terrain and water maps only; none of the three test images had been opened, and the pass rule did not change:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `29fc4a5f52ee6d7c09450271bcaf0119ccf5db4b8ae6646cbb70e277db5f4d59` |
+| projects/B_reservoir_shadows/01_spike.py | `9dd8ce9f3b4a2992bab82e49912928c10598a717643ec5d67669c8add1ff69b8` |
