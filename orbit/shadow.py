@@ -14,4 +14,4 @@ def shadow_ceiling(dem, cell, elevation, azimuth, reach):
     h - d * tan(elevation). The answer for the cell is the highest such value along the walk.
     Water at level z is in shadow where the result is above z.
     """
-    raise NotImplementedError("Kareem writes this one. Check it with: pytest tests/test_shadow.py")
+    raise NotImplementedError("Not written yet. Check it with: pytest tests/test_shadow.py")
