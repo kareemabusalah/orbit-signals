@@ -41,3 +41,12 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/B_reservoir_shadows/04_levels.py | `da20666fe9598eb7dde90c306628b36ecc8caa9379a1552204591f7aed405bec` |
 | projects/B_reservoir_shadows/05_score.py | `ff27ed1da4d7c9485436437db0dcb632d38efb5b7cfbf577ba3123feaf501ce6` |
 | projects/B_reservoir_shadows/outputs/series_scenes.csv | `594b3e03d617ed0d7b13957e83cd4eb56fc5f53677d91f2e1f0757efb5c172c3` |
+
+24 December 2026, 13:24 UTC, rules, dates, outlines and code for the Gary Works 2020 check, before any short-wave infrared image of the plant was opened:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `589b4f3e6f4bb2f50a9e87668f5e34005043cc02f586d1b22dbf9dd145abbb1c` |
+| projects/A_heat_ladder/01_gary_check.py | `b7731552ab756031ea825fece25048f27897ed4f62030adda424fb592ca99f91` |
+| projects/A_heat_ladder/gary_windows.csv | `2ef86f8e427f440ffce53b090af86b6b7a6ec7c8e7afcd869945841466886ccc` |
+| sites/gary_outlines.gpkg | `b3d4dc39e6b164a9cc6ec07aaaad1dae66f7f9545718eacc22e74608f002395f` |
