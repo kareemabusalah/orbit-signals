@@ -1,0 +1,88 @@
+{
+ "unseen (decides)": {
+  "score": {
+   "listed": 40,
+   "usable": 32,
+   "hb2_share": 0.8,
+   "hb2_pass": true,
+   "hb3_rmse_m": 0.9795825991399505,
+   "hb3": true,
+   "hb3_share_of_range": 0.03273096722394334,
+   "hb5_in_1sigma": 0.6875,
+   "hb5_in_2sigma": 0.96875,
+   "hb5_pass": true
+  },
+  "side": {
+   "error_std": 0.6926694985842025,
+   "mean_error_with_offset": -2.4192459999998945,
+   "mean_error_without_offset": -1.5312459999998946,
+   "slope": 1.043378319786165,
+   "slope_se": 0.011326688556126854,
+   "loo_lowest": [
+    "8",
+    0.9179899522373642
+   ],
+   "loo_highest": [
+    "4",
+    1.3146358765424744
+   ],
+   "level_no_align": 2.0505381758146437,
+   "level_no_slope": 1.1640902563759334,
+   "level_no_cap": 1.0138278767616644,
+   "summer_usable": "0 of 11",
+   "corr_error_gauge_level": 0.5730290816268939,
+   "corr_error_day_of_season": 0.002873780536446236,
+   "corr_error_ramp_m": -0.3887954468541945
+  },
+  "guesses": {
+   "same_level_every_day": 12.940319494391348,
+   "previous_winter_mean": 12.038195066957721,
+   "shadow_on_that_smaller_set": 0.9929186679891271,
+   "smaller_set_n": 31,
+   "shuffled_dates_p5": 15.650333289015807
+  }
+ },
+ "all": {
+  "score": {
+   "listed": 43,
+   "usable": 35,
+   "hb2_share": 0.813953488372093,
+   "hb2_pass": true,
+   "hb3_rmse_m": 0.955014117838296,
+   "hb3": true,
+   "hb3_share_of_range": 0.03135757023723629,
+   "hb5_in_1sigma": 0.6285714285714286,
+   "hb5_in_2sigma": 0.9714285714285714,
+   "hb5_pass": true
+  },
+  "side": {
+   "error_std": 0.6752969588523478,
+   "mean_error_with_offset": -2.4274722285713195,
+   "mean_error_without_offset": -1.5394722285713196,
+   "slope": 1.0413341236825229,
+   "slope_se": 0.01001935104767593,
+   "loo_lowest": [
+    "8",
+    0.8878013701462134
+   ],
+   "loo_highest": [
+    "4",
+    1.263313351506257
+   ],
+   "level_no_align": 2.1987574884469545,
+   "level_no_slope": 1.1180156425717664,
+   "level_no_cap": 0.9812747286063913,
+   "summer_usable": "0 of 11",
+   "corr_error_gauge_level": 0.5833120080097889,
+   "corr_error_day_of_season": -0.0756578222128437,
+   "corr_error_ramp_m": -0.38366767061382784
+  },
+  "guesses": {
+   "same_level_every_day": 13.477271395244237,
+   "previous_winter_mean": 11.761890701408921,
+   "shadow_on_that_smaller_set": 0.9665613173976416,
+   "smaller_set_n": 34,
+   "shuffled_dates_p5": 16.502528947264466
+  }
+ }
+}
