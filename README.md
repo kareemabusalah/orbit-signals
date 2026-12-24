@@ -5,10 +5,15 @@ What can free satellite data see, and does it tell markets anything before the o
 | Project | Question | Status |
 |---|---|---|
 | **Heat ladder** | Which industrial sites show their heat from orbit, from blast furnaces down to ordinary factories? Do furnace shutdowns show up before companies announce them? | Not started |
-| **Reservoir shadows** | Can the shadow a canyon wall casts on a lake give the water level? | Shadow test in progress |
+| **Reservoir shadows** | Can the shadow a canyon wall casts on a lake give the water level? | Shadow test passed, accuracy work next |
 | **Parking lots, ten years later** | Funds have counted cars at stores since about 2011. Is anything left in that signal, and when does it reach the price? | Sensor pilot done |
 
-**First result.** Free radar can see an ordinary store lot empty out. At 38 of 40 Costco warehouses the lot is darker to Sentinel-1 on Sunday evenings, after closing, than at the same time on weekdays. The warehouse roofs show no change. Details and limits: [docs/feasibility](docs/feasibility/README.md).
+**First results (December 2026)**
+
+- **Shadows show the lake level.** In three winter images of Lake Powell, the edge of the canyon-wall shadow on the water gave the level to within 2 to 4 m of the official record, over a 30 m range. Pass mark fixed beforehand. [Result and weak points](projects/B_reservoir_shadows/notes_shadow_test.md)
+- **Free radar sees a store lot empty out.** At 38 of 40 Costco warehouses the lot is darker to Sentinel-1 on Sunday evenings, after closing, than at the same time on weekdays. The roofs show no change. [Details and limits](docs/feasibility/README.md)
+
+![Shadow test at Lake Powell](projects/B_reservoir_shadows/outputs/shadow_test.png)
 
 ## How it is done
 
