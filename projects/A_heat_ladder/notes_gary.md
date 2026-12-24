@@ -43,6 +43,8 @@ Found after the score, from the longest run of cold images at each furnace. It d
 - **No. 6:** both ends fit the reported dates. The hot image on 9 Jul fits the planned 5 to 11 Jul restart. It falls before the "after" window, so it is not in the score.
 - **No. 4:** the March reports (21 to 31 Mar) sit inside 15 Mar to 5 Apr. The April reports overlap it only on 1 to 5 Apr. The December restart is after the last image.
 
+**Why No. 6 missed (recounted with separate code, `03_recount.py`).** The recount gives the same 6 of 13. On two of the seven cold dates, 15 August and 16 September, there was heat in the slag pits beside the furnace. The rule leaves those pixels out. With the pits counted, No. 6 is hot in 8 of 13 images after the restart and still in 0 of 6 while idle. Fresh slag means a furnace is running, so a better rule may count a furnace together with its own pits. That has to be tested on furnaces not yet looked at.
+
 ## 4. Limits
 
 - One plant, one year, few images: 6 to 13 per window. One image more or less moves a share a lot. No. 6 missed by one image.
@@ -51,7 +53,7 @@ Found after the score, from the longest run of cold images at each furnace. It d
 - Slag pits and other hot areas were marked from their look in aerial photos. Pixels nearer to them than to a furnace are left out.
 - Sentinel-2 against Landsat 8: in the running windows (before and after) of Nos. 6 and 8 together, Sentinel-2 was hot in 17 of 25 images (68%) and Landsat 8 in 11 of 17 (65%). Per furnace: No. 6, 7 of 12 against 6 of 10; No. 8, 10 of 13 against 5 of 7. The numbers are small; no gap is shown.
 - Side results in the json (Sentinel-2 only; the opening 7 days of the idle window left out): No. 8 passed both. No. 6 failed with the 7 days left out, and with Sentinel-2 alone it had too few idle images to score.
-- A reason for the No. 6 miss was not looked for. The score above stands.
+- The likely reason for the No. 6 miss is in section 3. The score above stands.
 
 ## 5. Sources and credits
 
