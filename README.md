@@ -74,3 +74,9 @@ Same day, after widening the search area because the first bay held too few plac
 | File | SHA-256 |
 |---|---|
 | PROTOCOL.md | `04a385d7baf268ff14b3664ee58720c049b5c73822fca2c8c5e5f46098b48bb2` |
+
+24 December 2026, 17:58 UTC, marks for the cloud test (project F), before any oil price was loaded:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `438b3d1716257761081d350e51e8d37bf36ec1bf0b1345f75dc7f7aa990b8b7e` |
