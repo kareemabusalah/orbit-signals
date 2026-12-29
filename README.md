@@ -95,3 +95,9 @@ Same day, after widening the search area because the first bay held too few plac
 |---|---|
 | projects/F_clouds_oil/outputs/hf1.csv | `e6a13579e42f006d127afcd3acaf06188eb1a78a9b911911a37323ce2ef17ef0` |
 | trials.csv | `3bf0c6003004572be36a925c74e8989505740e95d9116f565089a012dc43ec48` |
+
+29 December 2026, 20:02 UTC, marks for the data center test (project G), before any image or stock price:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `46761c767441ceec2d9851c93a1ab1fca006abe2f54df5ac88fd3b1906fd349b` |
