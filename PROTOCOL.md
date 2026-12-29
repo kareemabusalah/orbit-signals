@@ -178,3 +178,11 @@ GC1 is the sensor check: a clear drop in April 2020 at chains that closed, empty
   - **Images.** Free Sentinel-1 and Sentinel-2 within 15 days of the date.
   - **Pass, all three.** 85% or more right among "roof on", 85% or more right among "no roof yet", and false alarms at matched empty land in 10% or fewer. With fewer than 20 buildings in either group it is not decided.
   - The land-clearing check is dropped: HG2 does not use it. The marks of HG2 do not change.
+- 29 December 2026, 21:22 UTC, before any image of a test building was opened. **The image rule for project G is locked.** Code: `projects/G_data_centers/04_chips.py`, `05_practice.py` (`features`), `06_roof_rule.py` (`roof_on`).
+  - **Images.** Median of clear Sentinel-2 pixels and mean of Sentinel-1 within 15 days, inside Epoch AI's numbered outline.
+  - **Roof on** if either holds. (1) Bright: visible reflectance 0.45 or more. (2) Grey and full of metal: radar VV -1 dB or more, and red over blue 1.35 or less. If bright but short-wave infrared over visible is under 0.35 it is snow, and the roof is on only if VV is -4 dB or more. Without a clear Sentinel-2 image only VV -1 dB or more counts.
+  - **Empty land.** The outline of each test building, moved 1.5, 2.5 or 3.5 km to the nearest of 24 places with no building or water within 50 m in ESA WorldCover 2021. Same dates.
+  - **No answer counts as wrong.** Buildings and draw: `outputs/hg1_split.csv`, commit a64d538. No test site was used for practice.
+  - **Practice, not evidence.** The numbers were chosen on these: 57 of 58 roofs, 28 of 30 without a roof, 0 false alarms in 87 empty places. Of nine half-built roofs it called two "on", both about half covered.
+  - **Next to it:** the bright-only rule. In practice it found 37 of 58 roofs.
+  - **What 30 buildings can show.** 26 of 30 are needed. A rule that is truly right 95% of the time passes with chance 0.98, one that is right 75% of the time with chance 0.10. Most "no roof yet" cases are bare ground or foundations and few are steel frames, so a pass says little about frames.
