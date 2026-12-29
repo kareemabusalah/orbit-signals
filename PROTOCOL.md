@@ -168,3 +168,7 @@ GC1 is the sensor check: a clear drop in April 2020 at chains that closed, empty
   - **EX-G4, exploratory, no mark.** Stock return on the day a slip was first disclosed, and whether the flag came first. Kareem runs it outside Claude Code. Only after HG2 is scored.
   - The image rule is locked in a later dated line, before it is joined to any outcome.
   - **Not blind.** A pilot of 31 rows was read: 8 on time, 5 late, 3 unclear. Several of its on-time cases are late restatements.
+- 29 December 2026, 20:58 UTC, before any satellite image of a data center was opened. **Two definitions for project G, approved by Kareem.** Both were missing from the entry above and were noticed during the count.
+  - **New construction** includes a building put up where an old one was demolished. Known when this was decided: it adds two cases to HG2, Moses Lake and Wenatchee, both due 31 December 2026 with a later date already announced.
+  - **Summer** ends on 30 September. Known when this was decided: it touches one case, Vineland, which is late on any reading.
+  - **G0 is decided on or after 1 January 2027.** On 29 December there are 27 outcomes, 13 of them late. Eight more cases are due on 31 December. No mark changed.
