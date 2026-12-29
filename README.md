@@ -114,3 +114,13 @@ Same day, after widening the search area because the first bay held too few plac
 | File | SHA-256 |
 |---|---|
 | PROTOCOL.md | `696d41409ccf3049d9c4fead76b35b2bd12364799713b4d1637e20278c9e2151` |
+
+29 December 2026, 21:22 UTC, image rule for data center roofs, before any test image:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `e7bf341bca8b3ab69f0b647137f0228eb241efd429de393487cb2f4414ecd55b` |
+| projects/G_data_centers/04_chips.py | `b9ccde739b3c890375f15c4e12b4b113401268cff8afce25b4a05c8257426ffd` |
+| projects/G_data_centers/05_practice.py | `86e28abb0a0cc4ca6b4f02fbc91001390c58f3654651be6e91ef6d9a68c8f937` |
+| projects/G_data_centers/06_roof_rule.py | `09196a0c433b47855e1531480913cd336b1d8e0ea69d2615ddb6df626fac18a2` |
+| projects/G_data_centers/outputs/hg1_split.csv | `2a3b622ed385a8fac7c3afb3649a01f52c2d74fb9010445f26203aba5b7175c8` |
