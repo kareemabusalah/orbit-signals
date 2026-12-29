@@ -108,3 +108,9 @@ Same day, after widening the search area because the first bay held too few plac
 |---|---|
 | PROTOCOL.md | `6b8130c0b429e242e8b15cf527b89429357af7257e1a4b331eb24b7b44bea169` |
 | data/datacenters/cases.csv (not published) | `201b0205bbef1480f8e1eca80c2688b93f8be103e9c7cefa164880ed24e3657e` |
+
+29 December 2026, 21:06 UTC, HG1 replaced, before any image of a data center:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `696d41409ccf3049d9c4fead76b35b2bd12364799713b4d1637e20278c9e2151` |
