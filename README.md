@@ -101,3 +101,10 @@ Same day, after widening the search area because the first bay held too few plac
 | File | SHA-256 |
 |---|---|
 | PROTOCOL.md | `46761c767441ceec2d9851c93a1ab1fca006abe2f54df5ac88fd3b1906fd349b` |
+
+29 December 2026, 20:58 UTC, two definitions for the data center test, and the case list as it stood:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `6b8130c0b429e242e8b15cf527b89429357af7257e1a4b331eb24b7b44bea169` |
+| data/datacenters/cases.csv (not published) | `201b0205bbef1480f8e1eca80c2688b93f8be103e9c7cefa164880ed24e3657e` |
