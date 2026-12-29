@@ -1,0 +1,139 @@
+use,truth,order,site,building,date
+test,not_yet,1,Microsoft Goodyear,6,2026-04-27
+test,not_yet,2,Goodnight,4,2025-12-23
+test,not_yet,3,Crusoe Abilene Expansion,1,2025-11-02
+test,not_yet,4,Google Cedar Rapids,3,2025-10-27
+test,not_yet,5,AWS New Albany,5,2022-06-01
+test,not_yet,6,Microsoft Fairwater Wisconsin,1,2023-07-14
+test,not_yet,7,Google Columbus,3,2024-04-01
+test,not_yet,8,Meta Prometheus,1,2022-04-14
+test,not_yet,9,AWS New Albany,7,2022-06-01
+test,not_yet,10,OpenAI Stargate Michigan,2,2026-01-20
+test,not_yet,12,OpenAI Stargate Shackelford,2,2026-04-14
+test,not_yet,13,Microsoft Goodyear,5,2026-04-27
+test,not_yet,14,Google Columbus,1,2021-10-01
+test,not_yet,15,Meta Gallatin,1,2023-09-11
+test,not_yet,16,OpenAI Stargate Wisconsin,3,2026-07-24
+test,not_yet,17,Goodnight,3,2025-12-23
+test,not_yet,18,QTS Cedar Rapids,3,2024-12-01
+test,not_yet,19,OpenAI Stargate Abilene,1,2024-05-31
+test,not_yet,20,Google Cedar Rapids,2,2025-10-27
+test,not_yet,21,Google Papillion,5,2025-11-03
+test,not_yet,22,Google Fort Wayne,2,2025-06-10
+test,not_yet,23,Google Kansas City East,4,2025-11-01
+test,not_yet,24,OpenAI Stargate Shackelford,7,2026-09-04
+test,not_yet,25,Crusoe Abilene Expansion,2,2025-11-02
+test,not_yet,26,Microsoft Project Osmium,2,2021-01-01
+test,not_yet,27,Google Kansas City East,3,2025-07-01
+test,not_yet,31,OpenAI Stargate Michigan,1,2026-01-20
+test,not_yet,32,Meta Prometheus,17,2025-06-01
+test,not_yet,33,Microsoft Fairwater Wisconsin,3,2025-09-26
+test,not_yet,34,Microsoft Fairwater Atlanta,1,2023-04-09
+test,on,1,OpenAI Stargate Abilene,8,2026-07-28
+test,on,2,Amazon Ridgeland,3,2025-10-04
+test,on,3,OpenAI Stargate Shackelford,3,2026-09-04
+test,on,4,Anthropic-Amazon New Carlisle,16,2025-09-26
+test,on,5,AWS New Albany,1,2026-03-12
+test,on,6,Meta Jeffersonville,2,2026-03-06
+test,on,7,Google Arcola,1,2025-09-08
+test,on,8,Google New Albany,2,2024-04-20
+test,on,9,Meta Gallatin,1,2026-02-09
+test,on,10,QTS Cedar Rapids,4,2026-10-23
+test,on,11,OpenAI Stargate Shackelford,1,2026-09-04
+test,on,12,Meta Prometheus,16,2026-01-18
+test,on,13,Meta Hyperion,6,2026-09-19
+test,on,14,Meta Prometheus,20,2026-01-18
+test,on,16,OpenAI Stargate Abilene,7,2026-07-28
+test,on,17,Amazon Madison Mega Site,7,2026-06-04
+test,on,18,Anthropic-Amazon New Carlisle,18,2026-06-03
+test,on,21,Google Red Oak,1,2025-08-25
+test,on,22,Google Council Bluffs (East),3,2024-11-19
+test,on,24,Amazon Madison Mega Site,6,2026-06-04
+test,on,25,Google Columbus,5,2026-08-05
+test,on,26,Meta Sarpy,1,2026-05-04
+test,on,27,Google Cedar Rapids,3,2026-08-31
+test,on,29,AWS New Albany,3,2026-03-12
+test,on,31,Google Bristow,2,2025-04-29
+test,on,32,Meta Los Lunas,2,2026-07-28
+test,on,33,Microsoft Fairwater Atlanta,4,2026-02-13
+test,on,34,Google Midlothian,1,2024-10-01
+test,on,35,QTS Eagle Mountain,1,2026-05-02
+test,on,36,Google Fort Wayne,1,2024-09-13
+practice,not_yet,38,Vantage TX1,2,2023-12-15
+practice,not_yet,40,Google Lincoln,2,2025-10-23
+practice,not_yet,47,Google Pryor (North),1,2019-08-01
+practice,not_yet,52,Google Storey County,4,2026-04-13
+practice,not_yet,53,Vantage TX1,1,2023-12-15
+practice,not_yet,62,Meta Huntsville,1,2021-12-13
+practice,not_yet,70,Google Storey County,3,2025-09-28
+practice,on,46,Google Omaha,2,2024-11-19
+practice,on,55,Meta Cheyenne,1,2026-03-22
+practice,on,64,Google Lincoln,2,2026-05-12
+practice,on,68,Google Omaha,1,2024-04-08
+unused,not_yet,11,AWS New Albany,6,2022-06-01
+unused,not_yet,28,OpenAI Stargate Shackelford,1,2026-01-18
+unused,not_yet,29,Google Kansas City East,2,2024-10-01
+unused,not_yet,30,Anthropic-Amazon New Carlisle,20,2026-06-03
+unused,not_yet,35,Meta Prometheus,19,2025-06-01
+unused,not_yet,36,QTS Cedar Rapids,1,2024-12-01
+unused,not_yet,37,Google Papillion,4,2025-11-03
+unused,not_yet,39,Meta Prometheus,20,2025-06-01
+unused,not_yet,41,OpenAI Stargate Shackelford,3,2026-04-14
+unused,not_yet,42,Microsoft Fairwater Atlanta,2,2023-04-09
+unused,not_yet,43,Anthropic-Amazon New Carlisle,19,2026-06-03
+unused,not_yet,44,OpenAI Stargate Wisconsin,1,2026-02-14
+unused,not_yet,45,Meta Prometheus,16,2025-06-01
+unused,not_yet,46,Google Kansas City East,1,2024-03-01
+unused,not_yet,48,QTS Cedar Rapids,4,2025-10-27
+unused,not_yet,49,OpenAI Stargate Michigan,3,2026-01-20
+unused,not_yet,50,QTS Cedar Rapids,5,2025-10-27
+unused,not_yet,51,OpenAI Stargate Shackelford,6,2026-09-04
+unused,not_yet,54,OpenAI Stargate Abilene,2,2024-05-31
+unused,not_yet,55,QTS Cedar Rapids,7,2026-04-16
+unused,not_yet,56,Meta Sarpy,1,2024-08-01
+unused,not_yet,57,AWS New Albany,9,2022-06-01
+unused,not_yet,58,Microsoft Fairwater Wisconsin,2,2025-09-26
+unused,not_yet,59,QTS Cedar Rapids,2,2024-12-01
+unused,not_yet,60,Meta Prometheus,18,2025-06-01
+unused,not_yet,61,Google Arcola,1,2024-10-01
+unused,not_yet,63,Meta Prometheus,2,2022-04-14
+unused,not_yet,64,AWS New Albany,8,2022-06-01
+unused,not_yet,65,Google Columbus,2,2021-10-01
+unused,not_yet,66,Google Papillion,1,2020-03-04
+unused,not_yet,67,OpenAI Stargate Wisconsin,2,2026-02-14
+unused,not_yet,68,Google Midlothian,1,2023-11-28
+unused,not_yet,69,Microsoft Goodyear,1,2021-06-21
+unused,on,15,Meta Prometheus,6,2025-07-01
+unused,on,19,Meta Prometheus,18,2025-10-14
+unused,on,20,Anthropic-Amazon New Carlisle,11,2025-05-10
+unused,on,23,OpenAI Stargate Abilene,4,2025-09-26
+unused,on,28,Amazon Madison Mega Site,4,2025-06-23
+unused,on,30,Anthropic-Amazon New Carlisle,17,2026-06-03
+unused,on,37,Microsoft Fairwater Wisconsin,2,2026-10-23
+unused,on,38,Amazon Madison Mega Site,3,2025-06-23
+unused,on,39,OpenAI Stargate Abilene,5,2026-07-28
+unused,on,40,Meta Hyperion,2,2026-04-19
+unused,on,41,Google Cedar Rapids,2,2026-04-16
+unused,on,42,Google New Albany,3,2024-09-13
+unused,on,43,QTS Cedar Rapids,3,2026-04-16
+unused,on,44,OpenAI Stargate Abilene,6,2026-07-28
+unused,on,45,OpenAI Stargate Abilene,1,2025-09-26
+unused,on,47,QTS Cedar Rapids,1,2025-10-27
+unused,on,48,QTS Cedar Rapids,5,2026-10-23
+unused,on,49,Meta Prometheus,4,2025-07-01
+unused,on,50,Amazon Madison Mega Site,2,2025-06-23
+unused,on,51,QTS Cedar Rapids,2,2026-04-16
+unused,on,52,Amazon Madison Mega Site,1,2025-06-23
+unused,on,53,OpenAI Stargate Shackelford,4,2026-09-04
+unused,on,54,Amazon Ridgeland,5,2026-05-15
+unused,on,56,Meta Hyperion,1,2026-04-19
+unused,on,57,AWS New Albany,2,2026-03-12
+unused,on,58,QTS Cedar Rapids,6,2026-10-23
+unused,on,59,Amazon Madison Mega Site,5,2025-06-23
+unused,on,60,Meta Jeffersonville,1,2026-03-06
+unused,on,61,Meta Prometheus,5,2025-06-01
+unused,on,62,OpenAI Stargate Shackelford,2,2026-09-04
+unused,on,63,Meta Prometheus,17,2026-01-18
+unused,on,65,OpenAI Stargate Shackelford,5,2026-09-04
+unused,on,66,Google Kansas City East,1,2024-10-01
+unused,on,67,Meta Prometheus,19,2026-01-18
