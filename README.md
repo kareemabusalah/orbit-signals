@@ -176,3 +176,10 @@ Same day, after widening the search area because the first bay held too few plac
 |---|---|
 | projects/G_data_centers/outputs/eye_reader1.csv | `90b29037e3798c1371217169f317e2e97ad0e2b11e0e1b2277c6922ae0ea08c5` |
 | projects/G_data_centers/outputs/eye_reader2.csv | `c9e777bd56d1b41d2a3654ae68c2e65f4d02c70b666f079c4c154384c807666a` |
+
+30 December 2026, 06:24 UTC, result of HG1-E:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `05671b4236b46cf7af1889751fb43a33eceacc767ee86abdb7a7efb7de39e586` |
+| projects/G_data_centers/outputs/eye_scored.csv | `5245f48aa4d83b0cb2aeb0653f3cd00a88bb3041b67ad3d091556c33318da419` |
