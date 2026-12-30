@@ -211,3 +211,9 @@ Same day, after widening the search area because the first bay held too few plac
 | sites/bf/Nagoya.geojson | `a90acfbc4e4ee5910dbad21ce3daf2baa25a6576e937031437af0c076a713a6f` |
 | sites/bf/PortTalbot.geojson | `85b23ffd53c51dabb89f8e16c21ed5a1a4be5e603f0041982fc89b99960befc1` |
 | sites/bf/Taranto.geojson | `8bcb6f38010d1be9c4160ad045b8779d67e45a625faa8c7e83621909de970736` |
+
+30 December 2026, 07:59 UTC, readings of every clear image (HA12), before scoring:
+
+| File | SHA-256 |
+|---|---|
+| projects/A_heat_ladder/long_stops/images.csv | `50974140e1eb9079b7978af6c45b86fdce547bdee61f95b62a8d75c4bb0dbccf` |
