@@ -237,3 +237,9 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/I_muddy_water/outputs/ponds.json | `7692067e0d8c8eefba5916fdbbeeeccfc8d259708e6a6e92104af40f786bef92` |
 | projects/I_muddy_water/outputs/clearing_dates.json | `e2a903a12c387b768f307353a45675bec81fc04a1aa05332ecf0f5c94b6fa31f` |
 | projects/I_muddy_water/outputs/pond_noise.json | `cd79f8f1ced544beb7fb250a0b472786308ef00902c6b84a4feb1cdf6b557b07` |
+
+30 December 2026, 22:33 UTC, correction to the HI1 line, before scoring:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `e19695910d85ff87e5ef8d55d97d1a1a4fc6d2fd8dbcfec19256180bbbb02ec1` |
