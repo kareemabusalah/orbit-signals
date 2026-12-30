@@ -183,3 +183,31 @@ Same day, after widening the search area because the first bay held too few plac
 |---|---|
 | PROTOCOL.md | `05671b4236b46cf7af1889751fb43a33eceacc767ee86abdb7a7efb7de39e586` |
 | projects/G_data_centers/outputs/eye_scored.csv | `5245f48aa4d83b0cb2aeb0653f3cd00a88bb3041b67ad3d091556c33318da419` |
+
+30 December 2026, 07:56 UTC, long stops of blast furnaces (HA12), before any heat image of these plants was opened:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `46cf139b30d859a5bad705abfd021df4cba8daf6c1f509c7d2c7730732f0ba51` |
+| projects/A_heat_ladder/01_gary_check.py | `b7731552ab756031ea825fece25048f27897ed4f62030adda424fb592ca99f91` |
+| projects/A_heat_ladder/07_long_stops.py | `2eeea9f036561fd90c501193790282af5015f39c17f95e3256c13da25a9ceed2` |
+| projects/A_heat_ladder/long_stops/stops.csv | `c7626934c6c98f10233bfd09680c35a69591f1bac252aa7fa48d21820148505f` |
+| sites/bf/AHMSA.geojson | `afcbdfc856814a9aeacf5771424b25967afd20b854ca4f19f315254b15af8a7d` |
+| sites/bf/Chiba.geojson | `f383fa15b9db3d58a9a7aa661dabb5dfca3242b88ddccf6058a6d7e2ea3cc9fd` |
+| sites/bf/Cleveland.geojson | `27233bde3e6b81fcabe372b53ffc5a04a1dfe74b7d14dcab76db9c9547d750ee` |
+| sites/bf/Dabrowa.geojson | `13fadddc05d41ca302a4149ff594b09f71070da641b48911da74c29cff243c47` |
+| sites/bf/Dofasco.geojson | `4b1ee973b1154ff5df86f41dcf06daec89464c83325f89d5beb0c69f5bc953a8` |
+| sites/bf/Dunaferr.geojson | `69cde169c2d0a59dfa48873c43a1c2b764838565bfe30027a7da556d43d1eeee` |
+| sites/bf/Dunkirk.geojson | `acd4bdeb7beb6b3b0177e8e95e6750c3088edacf4c3aecc975e6f2328833c9df` |
+| sites/bf/EdgarThomson.geojson | `3a68d00e56397c25e907ca8e358acfbb60d6081f4832c3764521bff45f6ca03b` |
+| sites/bf/Gent.geojson | `fa1af499a89e9ea48c35ac4bc9bd1ddab4affb02a62302a55d38b69b00ee7e73` |
+| sites/bf/GraniteCity.geojson | `ebc65bf9c06624f2899ca3988b927c9d24b6e97bb7c8f5f2206cdc7b52e922a0` |
+| sites/bf/GreatLakes.geojson | `02c41eb7ad587cea404a4ba0dd5898a08e7719250d18135fe7d23bc25b15274a` |
+| sites/bf/IJmuiden.geojson | `b7f2711524ddaa4f4c6f40bc81c7a22c4c87ce052f0d6f0916d5742dfba45747` |
+| sites/bf/IndianaHarbor.geojson | `773d198367cb5dd7ec2bc8ad9597ea36b0440093f57fe0e647ad8ddf4ce78f7b` |
+| sites/bf/Kokura.geojson | `e16d1cd9aa4fbb4de04755603805ea180eb5ff7a363957ec63b9245f5bddfff5` |
+| sites/bf/Krakow.geojson | `69cde169c2d0a59dfa48873c43a1c2b764838565bfe30027a7da556d43d1eeee` |
+| sites/bf/Kure.geojson | `74d34878c8d9fef2efaf1e5bc53c463b17e245880f193689174a6633a935a286` |
+| sites/bf/Nagoya.geojson | `a90acfbc4e4ee5910dbad21ce3daf2baa25a6576e937031437af0c076a713a6f` |
+| sites/bf/PortTalbot.geojson | `85b23ffd53c51dabb89f8e16c21ed5a1a4be5e603f0041982fc89b99960befc1` |
+| sites/bf/Taranto.geojson | `8bcb6f38010d1be9c4160ad045b8779d67e45a625faa8c7e83621909de970736` |
