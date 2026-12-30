@@ -131,3 +131,10 @@ Same day, after widening the search area because the first bay held too few plac
 |---|---|
 | projects/G_data_centers/outputs/hg1_test.csv | `73fcdc363bfeef977da4d0717358b1f97cf961bda44fd6f240b1b66dd7bab60f` |
 | projects/G_data_centers/NOTE.md | `9d6b4f182674af77fe8f61b331167a4185496b2172a71f815d07052a52649763` |
+
+30 December 2026, 01:07 UTC, roof check with Planet images, before any is opened:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `577f4a4abdc97aa050450dc8ac3c73ab6aad539fac1e449c2cb60a65362cd101` |
+| projects/G_data_centers/outputs/hg1p_test.csv | `74d10ccb6b99b18477e41ed9211a31d52291337120462a458193c538fef53808` |
