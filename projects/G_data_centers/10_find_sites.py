@@ -1,12 +1,10 @@
 """Newest clear Planet picture of the promise sites that Epoch AI does not outline. Used only to draw outlines. Cached, never published.
 Usage: 10_find_sites.py order | get"""
 import datetime as dt
-import glob
 import importlib.util
 import json
 import os
 import sys
-from concurrent.futures import ThreadPoolExecutor
 
 from shapely.geometry import box, mapping, shape
 
@@ -16,7 +14,9 @@ s.loader.exec_module(P)
 DIR = f"{P.CACHE}/sites"
 # centre and half width in km. Places from public addresses; the wide ones are searched by eye.
 SITES = {"Childress": (-100.0495, 34.3885, 1.6), "Harwood": (-96.9020, 47.0000, 3.5), "PantherCreek": (-75.8780, 40.8555, 1.5),
-         "Wenatchee": (-120.2160, 47.4181, 1.0), "Dalton": (-84.9513, 34.7131, 0.8)}
+         "Wenatchee": (-120.2160, 47.4181, 1.0), "Dalton": (-84.9513, 34.7131, 0.8),
+         # second look: the first Harwood picture cut the site off, and Dalton 4 is about 2 km from Dalton 1
+         "Harwood2": (-96.8507, 46.9729, 1.8), "Dalton4": (-84.9513, 34.7000, 2.4)}
 
 
 def square(x, y, k):
@@ -43,7 +43,7 @@ def order(job):
 
 def get(job):
     name = job[0]
-    if glob.glob(f"{DIR}/{name}/*SR_clip.tif"):
+    if os.path.exists(f"{DIR}/{name}/complete"):
         return name, "done"
     if not os.path.exists(f"{DIR}/{name}.json"):
         return name, "not ordered"
@@ -54,11 +54,11 @@ def get(job):
     for f in st["_links"]["results"]:
         if f["name"].endswith(".tif"):
             P.client().orders.download_asset(f["location"], directory=P.chips_path(f"sites/{name}"), overwrite=True, progress_bar=False)
+    open(f"{DIR}/{name}/complete", "w").close()    # a download that was cut off leaves a broken file
     return name, "done"
 
 
 if __name__ == "__main__":
     os.makedirs(DIR, exist_ok=True)
-    with ThreadPoolExecutor(4) as ex:
-        for r in ex.map({"order": order, "get": get}[sys.argv[1]], SITES.items()):
-            print(*r)
+    for job in SITES.items():    # one at a time: parallel threads renew the login at once and break it
+        print(*{"order": order, "get": get}[sys.argv[1]](job), flush=True)
