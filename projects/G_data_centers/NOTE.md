@@ -46,4 +46,21 @@ Abilene: 1 of 4 roofs found. The free rule found 2 of 4. The free rule was run o
 
 **What follows, as fixed beforehand.** HG2 uses the free-image rule, with a red roof-like outline as "can't tell". The rule is not repaired and scored again on these buildings.
 
+## Step HG1-E: the same check with Planet pictures read by eye. Passed, 30 December 2026
+
+Rules and code public before a picture was ordered (fingerprint on the ledger branch), answers public before scoring. Scored once.
+The 60 buildings of HG1, never seen in a Planet picture before. Two Claude agents read numbered pictures. An answer counts only if both agree.
+
+| Group | Both agree and right | Needed | Reader 1 | Reader 2 | Free-image rule, same buildings |
+|---|---|---|---|---|---|
+| Roof on, 30 | **29 (97%)** | 85% | 29 | 29 | 27 |
+| No roof yet, 30 | **28 (93%)** | 85% | 28 | 30 | 30 |
+
+**The three misses.** Meta Prometheus 20: both readers said not finished, the free-image rule said on. Goodnight 3 and 4: one reader could not tell a dusty roof from a slab.
+
+**What is weak about it**
+- The readers are two copies of one kind of model and may share mistakes. They agreed on 58 of 60. No person has read these pictures yet.
+- They were shown the project's general rules and five commit titles, so they knew the subject was data centers. No tested site, date or answer was in them.
+- Most "no roof yet" cases are bare ground. Few are steel frames, so little is known about that harder kind.
+
 Imagery used for the measurements: Planet Team (2026). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. https://api.planet.com. No Planet image is in this repository.

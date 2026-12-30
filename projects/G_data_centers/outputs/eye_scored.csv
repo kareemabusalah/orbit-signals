@@ -1,0 +1,61 @@
+picture,truth,site,building,date,reader1,reader2,said
+1,not_yet,Microsoft Fairwater Atlanta,1,2023-04-09,not_on,not_on,not_on
+2,on,Google Midlothian,1,2024-10-01,on,on,on
+3,on,AWS New Albany,1,2026-03-12,on,on,on
+4,not_yet,Microsoft Fairwater Wisconsin,1,2023-07-14,not_on,not_on,not_on
+5,on,Meta Prometheus,16,2026-01-18,on,on,on
+6,on,Anthropic-Amazon New Carlisle,16,2025-09-26,on,on,on
+7,on,Amazon Madison Mega Site,7,2026-06-04,on,on,on
+8,not_yet,OpenAI Stargate Michigan,2,2026-01-20,not_on,not_on,not_on
+9,not_yet,Google Columbus,3,2024-04-01,not_on,not_on,not_on
+10,not_yet,Google Kansas City East,4,2025-11-01,not_on,not_on,not_on
+11,not_yet,OpenAI Stargate Shackelford,2,2026-04-14,not_on,not_on,not_on
+12,on,Anthropic-Amazon New Carlisle,18,2026-06-03,on,on,on
+13,not_yet,Google Kansas City East,3,2025-07-01,not_on,not_on,not_on
+14,on,Google Cedar Rapids,3,2026-08-31,on,on,on
+15,on,Amazon Madison Mega Site,6,2026-06-04,on,on,on
+16,on,Meta Jeffersonville,2,2026-03-06,on,on,on
+17,on,Google Columbus,5,2026-08-05,on,on,on
+18,not_yet,QTS Cedar Rapids,3,2024-12-01,not_on,not_on,not_on
+19,not_yet,Google Fort Wayne,2,2025-06-10,not_on,not_on,not_on
+20,on,OpenAI Stargate Abilene,8,2026-07-28,on,on,on
+21,not_yet,Crusoe Abilene Expansion,1,2025-11-02,not_on,not_on,not_on
+22,on,Google Arcola,1,2025-09-08,on,on,on
+23,on,Meta Hyperion,6,2026-09-19,on,on,on
+24,on,AWS New Albany,3,2026-03-12,on,on,on
+25,not_yet,AWS New Albany,7,2022-06-01,not_on,not_on,not_on
+26,not_yet,AWS New Albany,5,2022-06-01,not_on,not_on,not_on
+27,not_yet,OpenAI Stargate Michigan,1,2026-01-20,not_on,not_on,not_on
+28,not_yet,Google Papillion,5,2025-11-03,not_on,not_on,not_on
+29,on,Meta Gallatin,1,2026-02-09,on,on,on
+30,not_yet,Meta Gallatin,1,2023-09-11,not_on,not_on,not_on
+31,not_yet,Goodnight,4,2025-12-23,cant_tell,not_on,cant_tell
+32,not_yet,OpenAI Stargate Wisconsin,3,2026-07-24,not_on,not_on,not_on
+33,on,Meta Sarpy,1,2026-05-04,on,on,on
+34,not_yet,Google Columbus,1,2021-10-01,not_on,not_on,not_on
+35,on,Google New Albany,2,2024-04-20,on,on,on
+36,on,Microsoft Fairwater Atlanta,4,2026-02-13,on,on,on
+37,not_yet,Google Cedar Rapids,2,2025-10-27,not_on,not_on,not_on
+38,on,Google Fort Wayne,1,2024-09-13,on,on,on
+39,not_yet,OpenAI Stargate Abilene,1,2024-05-31,not_on,not_on,not_on
+40,on,Meta Prometheus,20,2026-01-18,not_on,not_on,not_on
+41,on,QTS Eagle Mountain,1,2026-05-02,on,on,on
+42,on,Google Council Bluffs (East),3,2024-11-19,on,on,on
+43,on,Google Bristow,2,2025-04-29,on,on,on
+44,on,Amazon Ridgeland,3,2025-10-04,on,on,on
+45,on,Meta Los Lunas,2,2026-07-28,on,on,on
+46,on,QTS Cedar Rapids,4,2026-10-23,on,on,on
+47,on,OpenAI Stargate Shackelford,1,2026-09-04,on,on,on
+48,on,Google Red Oak,1,2025-08-25,on,on,on
+49,not_yet,Microsoft Goodyear,5,2026-04-27,not_on,not_on,not_on
+50,on,OpenAI Stargate Abilene,7,2026-07-28,on,on,on
+51,not_yet,Crusoe Abilene Expansion,2,2025-11-02,not_on,not_on,not_on
+52,not_yet,Microsoft Fairwater Wisconsin,3,2025-09-26,not_on,not_on,not_on
+53,not_yet,Google Cedar Rapids,3,2025-10-27,not_on,not_on,not_on
+54,not_yet,Microsoft Goodyear,6,2026-04-27,not_on,not_on,not_on
+55,not_yet,OpenAI Stargate Shackelford,7,2026-09-04,not_on,not_on,not_on
+56,not_yet,Meta Prometheus,1,2022-04-14,not_on,not_on,not_on
+57,on,OpenAI Stargate Shackelford,3,2026-09-04,on,on,on
+58,not_yet,Meta Prometheus,17,2025-06-01,not_on,not_on,not_on
+59,not_yet,Goodnight,3,2025-12-23,cant_tell,not_on,cant_tell
+60,not_yet,Microsoft Project Osmium,2,2021-01-01,not_on,not_on,not_on
