@@ -26,7 +26,6 @@ What can free satellite data see, and does it tell markets anything before the o
 - Predictions are published before the official figure and never edited: the [`ledger` branch](https://github.com/kareemabusalah/orbit-signals/tree/ledger).
 - Failed tests are reported like the others.
 - Mostly free data: Sentinel-1 and 2, Landsat, public gauges, company filings. Planet images, through its education and research program, are used in the data center and pixel position projects. They are not shared here.
-- Tests run on Linux at every push. Functions still to be written are marked as expected failures.
 
 ## Run it
 
