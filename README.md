@@ -160,3 +160,12 @@ Same day, after widening the search area because the first bay held too few plac
 | File | SHA-256 |
 |---|---|
 | PROTOCOL.md | `b9fe5b62a14f0335491e5c230069746067f8459e067f2c148523200d50a313fa` |
+
+30 December 2026, 05:49 UTC, blind check by eye (HG1-E), before its pictures were ordered:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `a507368a54fd82812e9fdbcddd560f9a65fbf5c9bad187d802b5484854d6c984` |
+| projects/G_data_centers/13_eye.py | `9490352cda901a16bd3acb5d325d9f519e663a5f6454c3a45d1b3a3b2d10e87e` |
+| projects/G_data_centers/EYE_GUIDE.md | `3e27e5c113b1e986b45924c19dc0eccce110818790645288eb9f96d651d364bd` |
+| projects/G_data_centers/outputs/hg1_split.csv | `2a3b622ed385a8fac7c3afb3649a01f52c2d74fb9010445f26203aba5b7175c8` |
