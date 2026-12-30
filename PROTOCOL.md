@@ -193,3 +193,8 @@ GC1 is the sensor check: a clear drop in April 2020 at chains that closed, empty
   - **Practice** uses only the practice sites of HG1. The rule is locked in a later dated line before a test image is opened.
   - **If it passes,** HG2 uses the Planet rule. **If it fails,** HG2 uses the free-image rule, and a red roof-like outline is "can't tell" and is left out, not called late. That wording is fixed before a promise building is opened.
   - The marks of HG2 do not change.
+- 30 December 2026, 01:28 UTC, before any HG1-P test image was ordered. **The Planet image rule is locked.** Code: `projects/G_data_centers/07_planet.py`, `08_planet_look.py`, `09_planet_rule.py` (`planet_on`).
+  - **Images.** Up to three PlanetScope surface reflectance scenes on different days, nearest to the date. Scenes with cloud or snow on the ground beside the outline are dropped. Medians over the rest. With none left, the locked free-image rule answers.
+  - **Roof on** if either holds. (1) Bright against the ground beside it: ratio 1.5 or more, reflectance 0.28 or more, and at least 80% of the outline 1.3 times brighter than that ground. (2) Grey and busy with cooling units: roughness 0.06 or more, spread 0.7 or more, red over blue 1.35 or less, vegetation index 0.15 or less.
+  - The floor of 0.28 was set low because of dust, knowing from HG1 that the two dusty Abilene roofs read 0.31 and 0.41 on free images.
+  - **Practice, not evidence:** roofs 48 of 53, no roof 12 of 12, empty land 64 of 64, half built read as not finished 9 of 9.
