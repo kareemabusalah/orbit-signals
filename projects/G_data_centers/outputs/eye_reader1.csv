@@ -1,0 +1,61 @@
+picture,answer,why
+01,not_on,bare soil and grass
+02,on,even white roof with sharp edges
+03,on,pale roof with regular strips and shadow
+04,not_on,green field with a track
+05,on,white roof with shadow on the clear day
+06,on,even pale roof with shadow and machines
+07,on,even pale roof with sharp edges
+08,not_on,snowy ground with tracks and no building
+09,not_on,grey pad with rows of footings
+10,not_on,flat gravel pad without shadow
+11,not_on,separate slab patches with ground between
+12,on,even pale roof with machines beside it
+13,not_on,flat grey pad without shadow
+14,on,even white roof with machines beside it
+15,on,even pale roof with sharp edges
+16,on,even white roof with machines beside it
+17,on,even white roof with rooftop units
+18,not_on,bare field with tracks
+19,not_on,mottled grey pad without shadow
+20,on,even dusty roofs on all blocks
+21,not_on,bare soil and pond
+22,on,even white roof with rooftop units
+23,on,white roof; outline a little off
+24,on,even white roof with shadow
+25,not_on,track and grass
+26,not_on,graded ground and grass
+27,not_on,irregular snowy ground and no building
+28,not_on,bare brown soil
+29,on,even white cross-shaped roof
+30,not_on,graded soil and trees
+31,cant_tell,tan surface uneven on right; dusty roof or slab
+32,not_on,only part covered; rest is ground
+33,on,even white cross-shaped roof
+34,not_on,graded earth with tracks
+35,on,even white roof with sharp edges
+36,on,white roof with only a corner dark
+37,not_on,pale pad with patches and no shadow
+38,on,white and tan roof over whole H shape
+39,not_on,field and bare soil
+40,not_on,dark patches and ground beside finished roofs
+41,on,even white roof with rooftop units
+42,on,even pale roof with sharp edges
+43,on,even white roof with machines beside it
+44,on,even pale roof with regular strips
+45,on,even white roof with machines beside it
+46,on,even pale roof with regular units
+47,on,white roof with shadow on two clear days
+48,on,even white roof with machines beside it
+49,not_on,bare graded ground
+50,on,even dusty roofs on all blocks
+51,not_on,bare soil and vegetation
+52,not_on,ground and a flat pad running past the outline
+53,not_on,flat pale pad without shadow
+54,not_on,small slab section and bare ground
+55,not_on,green sheet and pale slab changing between days
+56,not_on,bare field with a ditch
+57,on,white roof with sharp edges on two clear days
+58,not_on,bare soil with tracks
+59,cant_tell,uneven tan surface; dusty roof or slab
+60,not_on,snowy ground with a bare patch

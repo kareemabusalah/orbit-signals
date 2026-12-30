@@ -1,0 +1,61 @@
+picture,answer,why
+01,not_on,vegetation and graded soil only
+02,on,even white roof with sharp edges
+03,on,bright roof with machine rows and shadow
+04,not_on,green field with a track
+05,on,long white roof with sharp edges and shadow
+06,on,even bright roof with sharp edges
+07,on,even bright roof with equipment alongside
+08,not_on,snowy ground with trenches and tracks
+09,not_on,grey pad with dots of footings
+10,not_on,pale graded pad without shadow or machines
+11,not_on,patches of cover with ground between
+12,on,even bright roof with units alongside
+13,not_on,mottled grey pad in bare soil
+14,on,white roof with rooftop units
+15,on,long even bright roof
+16,on,even white roof with machine rows
+17,on,white roof with rooftop units and yards
+18,not_on,open field with tracks
+19,not_on,mottled grey pad among trenches
+20,on,dusty even roofs with sharp edges and equipment
+21,not_on,bare soil and pond
+22,on,even white roof with sharp edges
+23,on,white roof with machine rows; outline a bit off
+24,on,even bright roof with shadow
+25,not_on,track and vegetation only
+26,not_on,cleared ground and vegetation
+27,not_on,snowy disturbed ground with no building
+28,not_on,bare graded soil with tracks
+29,on,white cross-shaped roof with machine rows
+30,not_on,bare soil and trees
+31,not_on,uneven pad with ragged right part
+32,not_on,only north part covered; rest ground and frame
+33,on,white cross-shaped roof with sharp edges
+34,not_on,earthworks and soil strips
+35,on,even white roof with equipment alongside
+36,on,white roof with sharp edges and machine rows
+37,not_on,pad with scattered material and no roof
+38,on,H-shaped roof with sharp edges; part whiter
+39,not_on,fields and cleared soil
+40,not_on,dark patches and ground beside finished roofs
+41,on,long white roof with few units
+42,on,even bright roof with sharp edges
+43,on,even white roof with equipment yards
+44,on,even bright roof with sharp edges
+45,on,white striped roof with equipment row
+46,on,long roof with regular rooftop units
+47,on,white roof with shadow; third day cloudy
+48,on,even white roof with equipment alongside
+49,not_on,bare graded soil with faint lines
+50,on,dusty even roofs with sharp edges and equipment
+51,not_on,soil and vegetation
+52,not_on,pale pad crosses outline; rest is bare ground
+53,not_on,pale flat pad without shadow or machines
+54,not_on,small grey slab part and bare soil
+55,not_on,dark cover on part only and changing between days
+56,not_on,open field with a ditch
+57,on,even white roof with sharp edges; third day cloudy
+58,not_on,cleared soil only
+59,not_on,pad in excavation with scattered material
+60,not_on,snowy ground with brown patch and no building
