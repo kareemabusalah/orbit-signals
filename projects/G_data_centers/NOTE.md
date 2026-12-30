@@ -59,8 +59,26 @@ The 60 buildings of HG1, never seen in a Planet picture before. Two Claude agent
 **The three misses.** Meta Prometheus 20: both readers said not finished, the free-image rule said on. Goodnight 3 and 4: one reader could not tell a dusty roof from a slab.
 
 **What is weak about it**
-- The readers are two copies of one kind of model and may share mistakes. They agreed on 58 of 60. No person has read these pictures yet.
+- The readers are two copies of one kind of model and may share mistakes. They agreed on 58 of 60. A person read them afterwards, see below.
 - They were shown the project's general rules and five commit titles, so they knew the subject was data centers. No tested site, date or answer was in them.
 - Most "no roof yet" cases are bare ground. Few are steel frames, so little is known about that harder kind.
+
+### A person reads the same 60 pictures, 30 December 2026
+
+Kareem read them after the scoring, knowing the totals but not which pictures were missed. His answers were committed before they were compared. This is an extra check. It does not change the result above.
+
+| Group | Kareem right | Both agents agree and right |
+|---|---|---|
+| Roof on, 30 | 29 (97%) | 29 |
+| No roof yet, 30 | **17 (57%)** | 28 |
+
+By the marks set for the agents (85% in each group), his reading would not pass. He gave the agents' joint answer on 46 of 60.
+
+- **Eight pictures without a roof read as "on".** Seven are flat pads or foundations. On the eighth, part of the building is covered. A smooth pale pad with straight edges looks much like a roof at 3 m. The agents named the missing shadow as their reason on several of these.
+- **Three "can't tell" and two left blank** (11 and 52) count as wrong. Picture 54 had no button pressed; his note, written before the comparison, says "no roof", and it is counted as "not on". Without it he has 16.
+- **Picture 40** (Meta Prometheus 20) was read as "not on" by him and by both agents. Epoch AI says the roof is complete. Only one of its three days is clear. Not settled.
+- **Picture 52 has the wrong outline, as he noticed.** Epoch AI's outline for Microsoft Fairwater Wisconsin 3 does not fit the pad in the picture of September 2025. Epoch AI says that part of the site was redesigned in 2026, so the outline is probably the newer plan. No roof is seen either way. The score stays; without this building the agents have 27 of 29.
+
+**What it means.** The agents' good score does not show that the pictures are easy. Telling a finished pad from a roof is the hard part, and one person with a one-page guide often got it wrong. If a pad is read as a roof, a late building looks on schedule. He used a shortened guide, and this is one person, so it says little about trained readers.
 
 Imagery used for the measurements: Planet Team (2026). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. https://api.planet.com. No Planet image is in this repository.
