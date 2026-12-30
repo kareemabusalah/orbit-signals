@@ -1,0 +1,36 @@
+{
+ "samples": 4013,
+ "models": {
+  "average (no picture)": {
+   "typical_error_factor": 2.3,
+   "within_factor_2": 0.435,
+   "rank_agreement": 0.0
+  },
+  "red band only, a line": {
+   "typical_error_factor": 1.79,
+   "within_factor_2": 0.58,
+   "rank_agreement": 0.631
+  },
+  "regression, squares and products": {
+   "typical_error_factor": 1.76,
+   "within_factor_2": 0.594,
+   "rank_agreement": 0.669
+  },
+  "support vector machine": {
+   "typical_error_factor": 1.67,
+   "within_factor_2": 0.611,
+   "rank_agreement": 0.666
+  },
+  "boosted trees": {
+   "typical_error_factor": 1.71,
+   "within_factor_2": 0.598,
+   "rank_agreement": 0.661
+  },
+  "neural network, 2 layers": {
+   "typical_error_factor": 1.71,
+   "within_factor_2": 0.61,
+   "rank_agreement": 0.678
+  }
+ },
+ "groups_explain": 0.299
+}
