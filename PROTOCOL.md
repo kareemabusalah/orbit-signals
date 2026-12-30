@@ -198,3 +198,7 @@ GC1 is the sensor check: a clear drop in April 2020 at chains that closed, empty
   - **Roof on** if either holds. (1) Bright against the ground beside it: ratio 1.5 or more, reflectance 0.28 or more, and at least 80% of the outline 1.3 times brighter than that ground. (2) Grey and busy with cooling units: roughness 0.06 or more, spread 0.7 or more, red over blue 1.35 or less, vegetation index 0.15 or less.
   - The floor of 0.28 was set low because of dust, knowing from HG1 that the two dusty Abilene roofs read 0.31 and 0.41 on free images.
   - **Practice, not evidence:** roofs 48 of 53, no roof 12 of 12, empty land 64 of 64, half built read as not finished 9 of 9.
+- 30 December 2026, 01:48 UTC, before any promise building was opened in any image. **HG1-P failed (26 of 34 roofs), so HG2 uses the free-image rule. "Can't tell" gets its number.**
+  - **Can't tell:** the free rule says "not on", radar VV is -1 dB or more, and red over blue is above 1.35. Metal is there but the surface is red. The case is left out of HG2 and counted openly. Seen before this was written: it catches the two dusty Abilene misses and 2 other(s) among 304 windows already scored.
+  - **Second reading, no mark:** Planet or other sharp pictures read by eye. It is reported next to HG2 and never replaces it.
+  - **Outlines** for sites Epoch AI does not cover are drawn from the newest picture, which shows whether the building stands today. They are drawn before the image from the deciding date is opened.
