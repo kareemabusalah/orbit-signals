@@ -1,0 +1,66 @@
+{
+ "HA12": {
+  "stops": 21,
+  "plants": 14,
+  "found": 0.8095238095238095,
+  "called": 0.11904761904761904,
+  "gap": 0.6904761904761905,
+  "low": 0.46863839285714287,
+  "high": 0.8645833333333334,
+  "marks": [
+   true,
+   true,
+   true
+  ],
+  "verdict": "pass"
+ },
+ "whole plant instead of furnace": {
+  "stops": 21,
+  "plants": 14,
+  "found": 0.3333333333333333,
+  "called": 0.05952380952380952,
+  "gap": 0.2738095238095238,
+  "low": 0.11956521739130435,
+  "high": 0.4643973214285708,
+  "marks": [
+   false,
+   true,
+   false
+  ],
+  "verdict": "fail"
+ },
+ "neighbour furnaces in the stop windows": {
+  "windows": 15,
+  "called_idle": 0.13333333333333333
+ },
+ "restarted later": {
+  "stops": 11,
+  "plants": 9,
+  "found": 0.8181818181818182,
+  "called": 0.13636363636363635,
+  "gap": 0.6818181818181819,
+  "low": 0.3055555555555556,
+  "high": 0.928652597402597,
+  "marks": [
+   true,
+   true,
+   true
+  ],
+  "verdict": "not decided"
+ },
+ "never restarted": {
+  "stops": 10,
+  "plants": 6,
+  "found": 0.8,
+  "called": 0.1,
+  "gap": 0.7000000000000001,
+  "low": 0.5454545454545454,
+  "high": 0.9,
+  "marks": [
+   true,
+   true,
+   true
+  ],
+  "verdict": "not decided"
+ }
+}
