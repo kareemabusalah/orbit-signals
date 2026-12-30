@@ -106,35 +106,59 @@ def classic():
     RES.write_text(json.dumps(res, indent=1))
 
 
-def cnn():
+def net_scores(X, y, skip, new, seed):
+    """Train the convolutional network on X, y and score the sites in new."""
     import torch
     from torch import nn
     torch.set_num_threads(4)
+    a, b = X[~skip], y[~skip]
+    mu, sd = a.mean((0, 2), keepdims=True), a.std((0, 2), keepdims=True)
+    t = lambda v: torch.tensor((v - mu) / sd, dtype=torch.float32)
+    torch.manual_seed(seed)
+    net = nn.Sequential(nn.Conv1d(4, 12, 5, padding=2), nn.ReLU(), nn.MaxPool1d(2), nn.Dropout(0.3), nn.Conv1d(12, 16, 5, padding=2), nn.ReLU(), nn.MaxPool1d(3), nn.Flatten(), nn.Dropout(0.3), nn.Linear(16 * 6, 1))
+    opt = torch.optim.AdamW(net.parameters(), 3e-3, weight_decay=0.05)
+    loss = nn.BCEWithLogitsLoss(pos_weight=torch.tensor(float((b == 0).sum() / b.sum())))
+    A, B = t(a), torch.tensor(b, dtype=torch.float32)
+    for _ in range(12):
+        for i in torch.randperm(len(A)).split(128):
+            opt.zero_grad()
+            loss(net(A[i] + 0.1 * torch.randn_like(A[i]))[:, 0], B[i]).backward()
+            opt.step()
+    net.eval()
+    with torch.no_grad():
+        return net(t(new.reshape(-1, 4, 2 * W)))[:, 0].numpy().reshape(len(new), -1)
+
+
+def cnn():
     X, day, site, mid, y, skip = data()
     P = np.zeros(y.shape)
     for seed in range(3):
         for te in folds(len(day)):
             tr = np.setdiff1d(np.arange(len(day)), te)
-            ok = ~skip[tr]
-            a, b = X[tr][ok], y[tr][ok]
-            mu, sd = a.mean((0, 2), keepdims=True), a.std((0, 2), keepdims=True)
-            t = lambda v: torch.tensor((v - mu) / sd, dtype=torch.float32)
-            torch.manual_seed(seed)
-            net = nn.Sequential(nn.Conv1d(4, 12, 5, padding=2), nn.ReLU(), nn.MaxPool1d(2), nn.Dropout(0.3), nn.Conv1d(12, 16, 5, padding=2), nn.ReLU(), nn.MaxPool1d(3), nn.Flatten(), nn.Dropout(0.3), nn.Linear(16 * 6, 1))
-            opt = torch.optim.AdamW(net.parameters(), 3e-3, weight_decay=0.05)
-            loss = nn.BCEWithLogitsLoss(pos_weight=torch.tensor(float((b == 0).sum() / b.sum())))
-            A, B = t(a), torch.tensor(b, dtype=torch.float32)
-            for _ in range(12):
-                for i in torch.randperm(len(A)).split(128):
-                    opt.zero_grad()
-                    loss(net(A[i] + 0.1 * torch.randn_like(A[i]))[:, 0], B[i]).backward()
-                    opt.step()
-            net.eval()
-            with torch.no_grad():
-                P[te] += net(t(X[te].reshape(-1, 4, 2 * W)))[:, 0].numpy().reshape(len(te), -1)
+            P[te] += net_scores(X[tr], y[tr], skip[tr], X[te], seed)
     res = json.loads(RES.read_text())
     report("convolutional network, mean of 3", P, day, mid, res)
     RES.write_text(json.dumps(res, indent=1))
+
+
+def date(which):
+    """Date the campuses that have a pond. Trained on all 38 known sites. Run "date trees" first, then "date cnn" with torch."""
+    X, day, site, mid, y, skip = data()
+    f = HERE / "outputs" / "cache" / "pond_sites.npz"
+    if which == "trees":
+        from sklearn.ensemble import HistGradientBoostingClassifier
+        g = {int(p.stem.split("_")[1]): p for p in (HERE / "outputs" / "cache" / "land").glob("osm_*.json")}
+        ids = sorted(g)
+        new = np.stack([windows(monthly(json.loads(g[i].read_text()))) for i in ids])
+        m = HistGradientBoostingClassifier(max_iter=100, max_leaf_nodes=8, class_weight="balanced", random_state=0).fit(X[~skip].reshape(-1, 8 * W), y[~skip])
+        np.savez(f, X=new, id=ids, trees=m.predict_proba(new.reshape(-1, 8 * W))[:, 1].reshape(len(ids), -1))
+        return print(len(ids), "campuses")
+    z = np.load(f)
+    P = sum(net_scores(X, y, skip, z["X"], s) for s in range(3))
+    a, b = mid[P.argmax(1)], mid[z["trees"].argmax(1)]
+    rows = [dict(id=int(i), cnn=str(dt.date.fromordinal(int(u))), trees=str(dt.date.fromordinal(int(v))), agree=bool(abs(u - v) <= 62)) for i, u, v in zip(z["id"], a, b)]     # answers are whole months: two months apart at most
+    (HERE / "outputs" / "clearing_dates.json").write_text(json.dumps(rows, indent=1))
+    print(sum(r["agree"] for r in rows), "of", len(rows), "campuses dated the same by both")
 
 
 def agree():
@@ -152,4 +176,4 @@ if __name__ == "__main__":
     x[:, 60:] = 1
     w = windows(x)
     assert w.shape == (N - 12, 4, 2 * W) and (w[60 - 12, 0, :W] == 0).all() and (w[60 - 12, 0, W:] == 1).all()     # the change sits in the middle
-    {"cnn": cnn, "agree": agree}.get((sys.argv + [""])[1], classic)()
+    date(sys.argv[2]) if sys.argv[1:2] == ["date"] else {"cnn": cnn, "agree": agree}.get((sys.argv + [""])[1], classic)()

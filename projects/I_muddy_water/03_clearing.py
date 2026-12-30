@@ -90,7 +90,7 @@ def fetch(sites=None):
             f.write_text(json.dumps(series(g[:12])))
         return s, len(json.loads(f.read_text()))
 
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(2) as ex:
         for s, n in ex.map(go, (sites or epoch_sites()).items()):
             print(s, n, flush=True)
 
