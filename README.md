@@ -169,3 +169,10 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/G_data_centers/13_eye.py | `9490352cda901a16bd3acb5d325d9f519e663a5f6454c3a45d1b3a3b2d10e87e` |
 | projects/G_data_centers/EYE_GUIDE.md | `3e27e5c113b1e986b45924c19dc0eccce110818790645288eb9f96d651d364bd` |
 | projects/G_data_centers/outputs/hg1_split.csv | `2a3b622ed385a8fac7c3afb3649a01f52c2d74fb9010445f26203aba5b7175c8` |
+
+30 December 2026, 06:23 UTC, answers of both readers (HG1-E), before scoring:
+
+| File | SHA-256 |
+|---|---|
+| projects/G_data_centers/outputs/eye_reader1.csv | `90b29037e3798c1371217169f317e2e97ad0e2b11e0e1b2277c6922ae0ea08c5` |
+| projects/G_data_centers/outputs/eye_reader2.csv | `c9e777bd56d1b41d2a3654ae68c2e65f4d02c70b666f079c4c154384c807666a` |
