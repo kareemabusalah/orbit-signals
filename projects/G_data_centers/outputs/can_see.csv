@@ -1,0 +1,14 @@
+site,building,date,said,px,clear,vis,spread,ndvi,red_blue,swir_vis,VV,VH
+Anthropic Barber Lake,1,2026-12-10,on,764.0,1.0,0.64,0.19,0.02,1.37,1.02,1.8,-9.33
+Anthropic Lake Mariner,2,2026-12-10,on,431.0,1.0,0.14,1.22,0.0,1.0,1.15,15.5,-8.29
+Anthropic Lake Mariner,1,2026-12-10,on,201.0,1.0,0.43,0.29,0.04,1.13,1.04,6.99,-14.15
+Anthropic Lake Mariner,3,2026-12-10,on,427.0,1.0,0.14,0.64,0.01,0.99,1.22,17.53,-7.13
+CoreWeave Ellendale ND,1,2026-12-10,on,175.0,1.0,0.53,0.32,0.02,1.11,0.7,6.92,-6.05
+CoreWeave Ellendale ND,2,2026-12-10,on,902.0,1.0,0.52,0.33,0.02,1.11,0.67,-0.63,-8.96
+CoreWeave Ellendale ND,3,2026-12-10,on,863.0,1.0,0.51,0.3,0.03,1.18,0.55,-3.96,-13.96
+CoreWeave Muskogee OK,1,2026-12-10,on,297.0,1.0,0.23,0.93,0.02,1.23,1.18,4.86,-8.2
+Microsoft-Nebius New Jersey,1,2026-12-10,on,398.0,1.0,0.69,0.4,0.01,1.15,0.75,-5.87,-9.13
+Childress,"Horizon 1 or 2, west",2026-12-10,on,247.0,1.0,0.22,0.69,0.03,1.3,1.44,5.07,-7.87
+Childress,"Horizon 1 or 2, east",2026-12-10,can't tell,247.0,1.0,0.22,0.47,0.03,1.44,1.42,4.8,-7.68
+Childress,"Horizon 3 or 4, west",2026-12-10,can't tell,252.0,1.0,0.2,0.76,0.05,1.55,1.51,4.18,-6.84
+Childress,"Horizon 3 or 4, east",2026-12-10,can't tell,234.0,1.0,0.17,0.86,0.06,1.64,1.75,4.62,-7.03
