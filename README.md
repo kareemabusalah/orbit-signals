@@ -154,3 +154,9 @@ Same day, after widening the search area because the first bay held too few plac
 |---|---|
 | projects/G_data_centers/outputs/hg1p_test_scored.csv | `51ae4b07ab0ca5e55e58b5104233d879ebed125952e67e7861d403d77166ae89` |
 | projects/G_data_centers/NOTE.md | `5845bee8f24eeaf53e781a4dcbcb6ba3f71db9e1e509814c00734fd71170a7fd` |
+
+30 December 2026, 01:48 UTC, "can't tell" defined, before any promise building:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `b9fe5b62a14f0335491e5c230069746067f8459e067f2c148523200d50a313fa` |
