@@ -1,6 +1,43 @@
 # Does building a data center muddy the water downstream?
 
-Started 30 December 2026. **No pond downstream of a data center has been looked at yet.** This page covers the preparation only.
+**Result, 30 December 2026: did not pass.** Rules were published first (HI1 in PROTOCOL.md) and the ponds were scored once.
+
+After the ground was cleared, the first pond downstream sent back 0.8% more red light than the other ponds nearby said it should (14 cases, 95% range -2.9 to 4.5). It had to be 5% or more, and higher than 95% of draws with comparison ponds. A large average effect, 10% or more, would have been noticed 94% of the time. An effect of 5% would have been missed more often than not, so a small one is not ruled out.
+
+| Beside the test | Cases | Change | 95% range | Needed to stand out |
+|---|---|---|---|---|
+| First pond within 2 km | 5 | +4.9% | 0.2 to 10.3 | 7.0% |
+| First pond farther than 2 km | 9 | -1.4% | -5.6 to 2.9 | 4.9% |
+| Plain difference in differences | 14 | +1.4% | -2.3 to 5.3 | 4.5% |
+| Support vector machine | 14 | +0.8% | -2.2 to 4.0 | 4.0% |
+| All ponds on the way down | 14 | +0.9% | -2.3 to 4.3 | 4.0% |
+| Fake date, one year too early | 12 | +3.0% | -1.1 to 6.8 | 3.4% |
+
+The near ponds point the expected way, but five cases are too few, and the fake date gives a rise of about the same size where nothing should happen. That is a question for new sites, not a finding.
+
+## Each pond
+One pond drifts by about 10% on its own, so no single row shows that a site did or did not muddy its pond.
+
+| Campus | Name on OpenStreetMap | Cleared (model) | Pond, km down | Pond, ha | Change |
+|---|---|---|---|---|---|
+| 94 | Amazon IAD-105 | 2021-08 | 0.07 | 0.6 | +6.6% |
+| 123 | Meta Sarpy Data center | 2019-05 | 0.44 | 1.3 | +15.6% |
+| 353 | DC BLOX Myrtle Beach Cable Landing Station | 2022-09 | 0.61 | 0.3 | -1.0% |
+| 140 | QTS | 2024-02 | 0.96 | 0.9 | -1.2% |
+| 90 | Amazon Web Services | 2018-11 | 1.31 | 0.4 | +5.6% |
+| 317 | no name on the map | 2022-01 | 2.04 | 2.9 | +8.9% |
+| 40 | Douglasville 1 | 2021-06 | 2.32 | 1.7 | -10.7% |
+| 266 | Iron Mountain VA-6 | 2023-08 | 2.66 | 1.3 | +4.3% |
+| 60 | Google | 2019-01 | 3.16 | 6.9 | -7.0% |
+| 313 | DataBank | 2020-11 | 3.51 | 2.1 | +1.4% |
+| 136 | QTS | 2023-04 | 3.72 | 13.1 | -3.5% |
+| 273 | no name on the map | 2019-01 | 4.11 | 12.0 | +5.9% |
+| 96 | Amazon Web Services | 2023-06 | 4.43 | 2.7 | -9.1% |
+| 101 | Atlanta III | 2023-05 | 4.99 | 0.4 | -1.1% |
+
+Two of the 16 campuses dropped out: their small ponds had too few clear months (campus 196 four before the clearing, campus 218 one before and one after). The scoring script writes every pond twice into `mud_cases.json`; the second copies were removed by hand. The averages do not use that file.
+
+Weak points: clearing months come from models, storm drains are not on the flow map, and red light also holds haze and algae.
 
 ## Sites
 436 US campuses with 5,000 m2 of roof or more in OpenStreetMap. 86 were mostly not built in summer 2017 and are built in 2025. 43 of them have open water within 5 km down the slope that was already there in summer 2017. Some share a pond: 36 separate groups, 27 if only waters up to 100 ha count. Companies of the data center promise test are left out.
