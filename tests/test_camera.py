@@ -3,14 +3,12 @@ import sys
 from pathlib import Path
 
 import numpy as np
-import pytest
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "projects/H_geometry"))
 from camera import fit, project
 
 TRUE = np.array([40e3, -15e3, 475e3, 0.0316, 0.0842, 0.2, 475e3 / 3.2])
 SIGMA = np.array([20, 20, 20, 2e-3, 2e-3, 2e-3, 150])
-todo = pytest.mark.xfail(raises=NotImplementedError, reason="fit() is not written yet")
 
 
 def points(rng, n):
@@ -41,7 +39,6 @@ def test_height_error_moves_a_point_by_the_tangent_of_the_view_angle():
     assert abs(np.hypot(*(b - a)) * 3.2 - 10 * np.tan(np.radians(10))) < 0.01
 
 
-@todo
 def test_fit_places_new_points_well():
     new = points(np.random.default_rng(99), 500)
     start, camera, _ = trial(1)
@@ -49,7 +46,6 @@ def test_fit_places_new_points_well():
     assert before > 20 and after < 0.15
 
 
-@todo
 def test_fit_knows_its_own_error():
     runs = [trial(s) for s in range(200)]
     z = np.array([(c - TRUE) / np.sqrt(np.diag(v)) for _, c, v in runs])

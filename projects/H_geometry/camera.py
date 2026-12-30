@@ -24,7 +24,17 @@ def fit(ground, image, start, sigma, pixel_sigma):
         ((image - project(camera, ground)) / pixel_sigma) ** 2    the points should land where they were seen
         ((camera - start) / sigma) ** 2                           the camera should stay near the first guess
     The second part is needed: from 475 km a small move and a small turn look almost the same.
-    Repeat: slope matrix J of all residuals, step = solve(J'J, -J'r), until the step is below 1e-6 sigma. Covariance: inverse of J'J.
-    Work in units of sigma, or J'J is badly scaled.
+    Solved by Gauss-Newton in units of sigma, because metres and radians would scale the equations badly.
     """
-    raise NotImplementedError("Not written yet. Check it with: pytest tests/test_camera.py")
+    def residuals(u):
+        miss = (project(start + sigma * u, ground) - image) / pixel_sigma
+        return np.r_[miss.ravel(), u]
+
+    u, h = np.zeros(7), 1e-4
+    for _ in range(20):
+        J = np.array([residuals(u + e) - residuals(u - e) for e in h * np.eye(7)]).T / (2 * h)
+        step = np.linalg.solve(J.T @ J, -J.T @ residuals(u))
+        u = u + step
+        if np.abs(step).max() < 1e-6:
+            return start + sigma * u, np.linalg.inv(J.T @ J) * np.outer(sigma, sigma)
+    raise RuntimeError("the camera fit did not settle in 20 steps")
