@@ -2,10 +2,12 @@
 import math
 
 import numpy as np
+import pytest
 
 from orbit.shadow import shadow_ceiling
 
 FLAT = -9999.0
+pytestmark = pytest.mark.xfail(raises=NotImplementedError, reason="shadow_ceiling() is not written yet")
 
 
 def wall():

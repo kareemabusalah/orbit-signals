@@ -7,6 +7,9 @@ What can free satellite data see, and does it tell markets anything before the o
 | **Heat ladder** | Which industrial sites show their heat from orbit, from blast furnaces down to ordinary factories? Do furnace shutdowns show up before companies announce them? | First check done: missed its pass mark by one image, sample too small to settle it. Many-plant study planned |
 | **Reservoir shadows** | Can the shadow a canyon wall casts on a lake give the water level? | Eleven winters at Lake Powell: level changes to within 1 m |
 | **Parking lots, ten years later** | Funds have counted cars at stores since about 2011. Is anything left in that signal, and when does it reach the price? | Sensor pilot done |
+| **Data center promises** | Do images show that a data center will be late before its due date? | Roof check passed on free images: 27 of 30 roofs found, no false alarms on 30 unfinished buildings. The main test has not run |
+| **Clouds over oil hubs** | Are cloudier weeks over oil storage followed by lower oil prices? | Tested once on 2022 to 2026: did not pass. [Result](projects/F_clouds_oil/NOTE.md) |
+| **Pixel position** | How far off are raw satellite frames, and how much does a corrected camera model help? | Started: camera model and tests on made-up data |
 
 **First results (December 2026)**
 
@@ -22,7 +25,8 @@ What can free satellite data see, and does it tell markets anything before the o
 - Hypotheses, odds and pass rules are fixed before results: [PROTOCOL.md](PROTOCOL.md).
 - Predictions are published before the official figure and never edited: the [`ledger` branch](https://github.com/kareemabusalah/orbit-signals/tree/ledger).
 - Failed tests are reported like the others.
-- Free data only for anything that measures: Sentinel-1 and 2, Landsat, public gauges, company filings.
+- Mostly free data: Sentinel-1 and 2, Landsat, public gauges, company filings. Planet images, through its education and research program, are used in the data center and pixel position projects. They are not shared here.
+- Tests run on Linux at every push. Functions still to be written are marked as expected failures.
 
 ## Run it
 
