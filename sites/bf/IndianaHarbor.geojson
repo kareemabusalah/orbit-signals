@@ -1,0 +1,210 @@
+{
+ "type": "FeatureCollection",
+ "crs_epsg": 32616,
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "3"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       462559,
+       4612673
+      ],
+      [
+       462622,
+       4612736
+      ],
+      [
+       462587,
+       4612771
+      ],
+      [
+       462524,
+       4612708
+      ],
+      [
+       462559,
+       4612673
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "4"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       462670,
+       4612787
+      ],
+      [
+       462733,
+       4612850
+      ],
+      [
+       462698,
+       4612885
+      ],
+      [
+       462635,
+       4612822
+      ],
+      [
+       462670,
+       4612787
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "7"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       464672,
+       4614615
+      ],
+      [
+       464770,
+       4614615
+      ],
+      [
+       464770,
+       4614720
+      ],
+      [
+       464672,
+       4614720
+      ],
+      [
+       464672,
+       4614615
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "slag pits north of No.7, not confirmed"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       464625,
+       4614722
+      ],
+      [
+       464745,
+       4614722
+      ],
+      [
+       464745,
+       4614875
+      ],
+      [
+       464625,
+       4614875
+      ],
+      [
+       464625,
+       4614722
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "No.5 boiler house"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       464830,
+       4614715
+      ],
+      [
+       464935,
+       4614715
+      ],
+      [
+       464935,
+       4614805
+      ],
+      [
+       464830,
+       4614805
+      ],
+      [
+       464830,
+       4614715
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "boiler house southwest of No.3"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       462311,
+       4612480
+      ],
+      [
+       462445,
+       4612614
+      ],
+      [
+       462389,
+       4612670
+      ],
+      [
+       462255,
+       4612536
+      ],
+      [
+       462311,
+       4612480
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

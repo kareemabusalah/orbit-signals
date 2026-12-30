@@ -1,0 +1,62 @@
+plant,furnace,start_first,start_last,end_first,end_last,use,note
+Cleveland,C-6,2020-04-01,2020-04-30,2021-01-22,2021-03-31,score,market
+Cleveland,C-5,2022-01-01,2022-03-31,2022-07-22,2022-08-25,score,rebuild
+Cleveland,C-5,2021-05-24,2021-05-24,2021-05-27,2021-05-31,block,accident
+Dofasco,3,2020-03-01,2020-05-07,2021-08-01,,score,market; still down on 1 Aug 2021; no restart date found
+Dofasco,3,2017-10-08,2017-10-10,2017-10-10,2017-10-18,block,crane accident
+EdgarThomson,3,2022-08-30,2022-09-26,2023-01-21,2023-02-06,score,repair then market
+EdgarThomson,3,2019-01-11,2019-04-11,2019-04-11,2019-07-11,block,down on 11 Apr 2019; start and end not found so 90 days either side
+EdgarThomson,3,2020-09-08,2020-09-08,2020-09-08,2020-12-08,block,repair; end not found so 90 days
+GraniteCity,A,2020-03-27,2020-04-30,,,score,market; still down at the end of 2023
+GraniteCity,A,2015-12-01,2015-12-31,2018-06-21,2018-10-11,block,idled in December 2015
+GraniteCity,B,2023-09-18,2023-10-02,,,score,strike then market
+GraniteCity,B,2015-12-01,2015-12-31,2018-06-10,2018-06-21,block,idled in December 2015
+GraniteCity,B,2021-10-01,2021-10-31,2021-10-01,2021-11-02,block,one week
+GreatLakes,B2,2019-06-01,2019-07-31,,,score,market; never restarted
+GreatLakes,B2,2017-05-12,2017-05-12,2017-06-09,2017-06-09,block,rebuild
+GreatLakes,D4,2020-03-01,2020-04-30,,,score,market; never restarted
+GreatLakes,D4,2018-07-30,2018-08-03,2018-08-11,2018-12-19,block,rebuild; restart date too vague to score
+IndianaHarbor,3,2019-11-11,2019-11-30,,,score,market; never restarted
+IndianaHarbor,3,2018-08-04,2018-08-04,2018-08-05,2018-08-24,block,accident
+IndianaHarbor,4,2022-01-01,2022-06-30,,,score,market; still down in 2024
+IndianaHarbor,4,2020-03-15,2020-05-31,2020-05-08,2020-09-30,block,market; dates too vague to score
+IndianaHarbor,4,2021-08-04,2021-08-19,2021-08-04,2021-12-31,block,two outages in inspection files
+IndianaHarbor,4,2019-12-27,2019-12-27,2019-12-27,2020-01-31,block,accident; end not found
+Dunkirk,2,2020-03-01,2020-04-30,2020-12-07,2020-12-11,score,market
+Dunkirk,2,2022-06-21,2022-09-06,,,score,market; never restarted
+Dunkirk,4,2023-03-30,2023-03-30,2023-07-03,2023-07-31,score,fire
+Taranto,1,2023-08-01,2023-08-31,2024-10-14,2024-10-17,score,repair
+Taranto,2,2019-12-13,2020-03-31,2021-02-01,2021-02-28,score,repair
+Taranto,2,2022-07-01,2022-07-19,2023-05-01,2023-05-17,score,market
+Taranto,2,2023-12-04,2023-12-06,2023-12-16,2023-12-16,block,repair
+Gent,B,2020-09-01,2020-09-30,2021-02-10,2021-03-05,score,rebuild
+IJmuiden,6,2023-03-20,2023-04-07,2024-01-28,2024-02-07,score,rebuild
+IJmuiden,6,2020-06-10,2020-06-10,2020-06-18,2020-07-13,block,strike
+Dabrowa,2,2023-03-24,2023-03-31,2023-08-01,2023-08-10,score,rebuild
+Dabrowa,2,2018-07-15,2018-07-15,2018-08-20,2018-10-31,block,repair
+Krakow,5,2019-11-23,2019-11-24,,,score,market; never restarted
+Dunaferr,1,2022-06-21,2022-09-16,,,score,market; never restarted
+Dunaferr,2,2022-09-16,2022-09-16,2023-02-06,2023-02-16,score,accident and market
+Dunaferr,2,2023-08-10,2023-08-15,2024-06-01,2024-06-30,block,market; kept hot
+AHMSA,5,2022-11-29,2023-01-05,,,score,market
+AHMSA,5,2018-10-01,2018-10-09,2018-10-01,2018-10-31,block,repair
+AHMSA,5,2019-06-20,2019-06-20,2019-06-21,2019-06-28,block,repair
+AHMSA,5,2019-11-20,2019-11-27,2019-11-27,2019-12-12,block,repair
+AHMSA,5,2021-02-13,2021-02-17,2021-02-19,2021-03-05,block,power cut
+AHMSA,5,2021-07-01,2021-09-30,2021-07-01,2021-09-30,block,repair
+AHMSA,5,2022-03-21,2022-03-21,2022-03-22,2022-04-05,block,rebuild
+AHMSA,6,2020-01-01,2020-01-31,,,score,market; no restart found
+AHMSA,6,2019-11-20,2019-11-27,2019-11-27,2019-12-12,block,repair
+Chiba,6,2022-09-01,2022-09-30,2023-01-13,2023-01-13,score,rebuild
+Chiba,6,2018-12-13,2018-12-13,2018-12-14,2019-01-31,block,banking
+Chiba,6,2017-08-15,2017-08-15,2017-08-15,2017-09-12,block,furnace not named
+Kokura,2,2020-07-01,2020-09-30,,,score,closure
+Nagoya,3,2022-01-01,2022-02-28,2022-08-01,2022-08-31,score,rebuild
+Kure,1,2021-09-01,2021-09-30,,,score,closure
+Kure,2,2020-02-10,2020-02-20,,,score,banked; never restarted
+PortTalbot,5,2018-09-01,2018-09-30,2019-01-19,2019-01-31,score,rebuild
+GraniteCity,B,2022-03-03,2022-03-03,2022-03-28,2022-03-28,block,planned outage; not confirmed afterwards
+Dunkirk,3,2020-03-01,2020-04-30,2020-08-24,2020-09-30,block,market; not scored because the start and end are vague
+Dunkirk,3,2022-06-21,2022-09-30,2022-10-01,2023-05-04,block,rebuild; sources disagree
+Dabrowa,3,2022-09-01,2022-10-31,2023-01-01,2023-01-09,block,market; sources disagree
+IndianaHarbor,7,2021-09-01,2021-09-01,2021-10-15,2021-10-22,block,partial rebuild

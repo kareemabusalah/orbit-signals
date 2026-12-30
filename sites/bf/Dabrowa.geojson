@@ -1,0 +1,108 @@
+{
+ "type": "FeatureCollection",
+ "crs_epsg": 32634,
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "3"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       377739,
+       5578838
+      ],
+      [
+       377849,
+       5578838
+      ],
+      [
+       377849,
+       5578918
+      ],
+      [
+       377739,
+       5578918
+      ],
+      [
+       377739,
+       5578838
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "2"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       377794,
+       5578553
+      ],
+      [
+       377904,
+       5578553
+      ],
+      [
+       377904,
+       5578633
+      ],
+      [
+       377794,
+       5578633
+      ],
+      [
+       377794,
+       5578553
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "1"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       377844,
+       5578263
+      ],
+      [
+       377954,
+       5578263
+      ],
+      [
+       377954,
+       5578343
+      ],
+      [
+       377844,
+       5578343
+      ],
+      [
+       377844,
+       5578263
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

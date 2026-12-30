@@ -1,0 +1,142 @@
+{
+ "type": "FeatureCollection",
+ "crs_epsg": 32617,
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "C-5"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       443678,
+       4590372
+      ],
+      [
+       443742,
+       4590372
+      ],
+      [
+       443742,
+       4590445
+      ],
+      [
+       443678,
+       4590445
+      ],
+      [
+       443678,
+       4590372
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "C-6"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       443562,
+       4590366
+      ],
+      [
+       443618,
+       4590366
+      ],
+      [
+       443618,
+       4590440
+      ],
+      [
+       443562,
+       4590440
+      ],
+      [
+       443562,
+       4590366
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "possible slag pit west of C-6"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       443488,
+       4590348
+      ],
+      [
+       443558,
+       4590348
+      ],
+      [
+       443558,
+       4590392
+      ],
+      [
+       443488,
+       4590392
+      ],
+      [
+       443488,
+       4590348
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "possible slag pit or granulator east of C-5"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       443748,
+       4590370
+      ],
+      [
+       443805,
+       4590370
+      ],
+      [
+       443805,
+       4590422
+      ],
+      [
+       443748,
+       4590422
+      ],
+      [
+       443748,
+       4590370
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

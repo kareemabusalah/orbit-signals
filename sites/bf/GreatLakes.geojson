@@ -1,0 +1,210 @@
+{
+ "type": "FeatureCollection",
+ "crs_epsg": 32617,
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "A1"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       326235,
+       4683830
+      ],
+      [
+       326331,
+       4683799
+      ],
+      [
+       326349,
+       4683854
+      ],
+      [
+       326253,
+       4683885
+      ],
+      [
+       326235,
+       4683830
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "B2"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       326375,
+       4683771
+      ],
+      [
+       326451,
+       4683746
+      ],
+      [
+       326473,
+       4683813
+      ],
+      [
+       326397,
+       4683838
+      ],
+      [
+       326375,
+       4683771
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "D4"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       326133,
+       4683438
+      ],
+      [
+       326166,
+       4683348
+      ],
+      [
+       326227,
+       4683370
+      ],
+      [
+       326194,
+       4683460
+      ],
+      [
+       326133,
+       4683438
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "possible slag pit east of B2"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       326455,
+       4683730
+      ],
+      [
+       326495,
+       4683730
+      ],
+      [
+       326495,
+       4683795
+      ],
+      [
+       326455,
+       4683795
+      ],
+      [
+       326455,
+       4683730
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "possible D4 slag pits, northwest"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       326050,
+       4683456
+      ],
+      [
+       326143,
+       4683418
+      ],
+      [
+       326160,
+       4683460
+      ],
+      [
+       326067,
+       4683498
+      ],
+      [
+       326050,
+       4683456
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "coke battery"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       325961,
+       4683110
+      ],
+      [
+       326170,
+       4683042
+      ],
+      [
+       326189,
+       4683100
+      ],
+      [
+       325980,
+       4683168
+      ],
+      [
+       325961,
+       4683110
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

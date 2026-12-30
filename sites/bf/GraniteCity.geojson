@@ -1,0 +1,108 @@
+{
+ "type": "FeatureCollection",
+ "crs_epsg": 32615,
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "A"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       749749,
+       4286748
+      ],
+      [
+       749827,
+       4286793
+      ],
+      [
+       749803,
+       4286834
+      ],
+      [
+       749725,
+       4286789
+      ],
+      [
+       749749,
+       4286748
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "B"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       749674,
+       4286711
+      ],
+      [
+       749743,
+       4286751
+      ],
+      [
+       749720,
+       4286789
+      ],
+      [
+       749651,
+       4286749
+      ],
+      [
+       749674,
+       4286711
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "coke batteries"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       749329,
+       4286818
+      ],
+      [
+       749665,
+       4287070
+      ],
+      [
+       749611,
+       4287142
+      ],
+      [
+       749275,
+       4286890
+      ],
+      [
+       749329,
+       4286818
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "type": "FeatureCollection",
+ "crs_epsg": 32631,
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "4"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       452320,
+       5655372
+      ],
+      [
+       452395,
+       5655402
+      ],
+      [
+       452482,
+       5655365
+      ],
+      [
+       452455,
+       5655283
+      ],
+      [
+       452345,
+       5655305
+      ],
+      [
+       452320,
+       5655372
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "3"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       452072,
+       5655345
+      ],
+      [
+       452128,
+       5655362
+      ],
+      [
+       452150,
+       5655272
+      ],
+      [
+       452110,
+       5655258
+      ],
+      [
+       452088,
+       5655270
+      ],
+      [
+       452072,
+       5655345
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "2"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       451912,
+       5655320
+      ],
+      [
+       451962,
+       5655332
+      ],
+      [
+       451978,
+       5655232
+      ],
+      [
+       451935,
+       5655222
+      ],
+      [
+       451912,
+       5655320
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "sinter strand area south-east (unconfirmed)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       452380,
+       5655080
+      ],
+      [
+       452580,
+       5655080
+      ],
+      [
+       452580,
+       5655180
+      ],
+      [
+       452380,
+       5655180
+      ],
+      [
+       452380,
+       5655080
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "type": "FeatureCollection",
+ "crs_epsg": 32617,
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "3"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       597035,
+       4472035
+      ],
+      [
+       597095,
+       4472035
+      ],
+      [
+       597095,
+       4472118
+      ],
+      [
+       597035,
+       4472118
+      ],
+      [
+       597035,
+       4472035
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "1"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       597165,
+       4471985
+      ],
+      [
+       597238,
+       4471985
+      ],
+      [
+       597238,
+       4472058
+      ],
+      [
+       597165,
+       4472058
+      ],
+      [
+       597165,
+       4471985
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "slag pit area between No.3 and No.1, unclear which furnace"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       597097,
+       4472030
+      ],
+      [
+       597160,
+       4472030
+      ],
+      [
+       597160,
+       4472085
+      ],
+      [
+       597097,
+       4472085
+      ],
+      [
+       597097,
+       4472030
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

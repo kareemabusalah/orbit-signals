@@ -1,0 +1,282 @@
+{
+ "type": "FeatureCollection",
+ "crs_epsg": 32633,
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "unknown_A"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       687565,
+       4486470
+      ],
+      [
+       687625,
+       4486530
+      ],
+      [
+       687715,
+       4486420
+      ],
+      [
+       687690,
+       4486370
+      ],
+      [
+       687645,
+       4486370
+      ],
+      [
+       687565,
+       4486470
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "unknown_B"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       687535,
+       4486165
+      ],
+      [
+       687645,
+       4486165
+      ],
+      [
+       687645,
+       4486265
+      ],
+      [
+       687535,
+       4486265
+      ],
+      [
+       687535,
+       4486165
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "unknown_C"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       687385,
+       4486030
+      ],
+      [
+       687420,
+       4486005
+      ],
+      [
+       687470,
+       4486070
+      ],
+      [
+       687435,
+       4486100
+      ],
+      [
+       687385,
+       4486030
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "unknown_D"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       687230,
+       4485760
+      ],
+      [
+       687390,
+       4485760
+      ],
+      [
+       687390,
+       4485830
+      ],
+      [
+       687230,
+       4485830
+      ],
+      [
+       687230,
+       4485760
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "furnace",
+    "unit": "unknown_E"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       687160,
+       4485680
+      ],
+      [
+       687255,
+       4485680
+      ],
+      [
+       687255,
+       4485745
+      ],
+      [
+       687160,
+       4485745
+      ],
+      [
+       687160,
+       4485680
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "coke_batteries"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       687330,
+       4485470
+      ],
+      [
+       687420,
+       4485390
+      ],
+      [
+       688170,
+       4486040
+      ],
+      [
+       688080,
+       4486130
+      ],
+      [
+       687330,
+       4485470
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "sinter_plant"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       688040,
+       4486600
+      ],
+      [
+       688230,
+       4486600
+      ],
+      [
+       688230,
+       4486830
+      ],
+      [
+       688040,
+       4486830
+      ],
+      [
+       688040,
+       4486600
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "other_hot",
+    "unit": "unclear_structure"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       687370,
+       4485832
+      ],
+      [
+       687445,
+       4485832
+      ],
+      [
+       687445,
+       4485895
+      ],
+      [
+       687370,
+       4485895
+      ],
+      [
+       687370,
+       4485832
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}
