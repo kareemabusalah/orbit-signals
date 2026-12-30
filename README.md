@@ -138,3 +138,12 @@ Same day, after widening the search area because the first bay held too few plac
 |---|---|
 | PROTOCOL.md | `577f4a4abdc97aa050450dc8ac3c73ab6aad539fac1e449c2cb60a65362cd101` |
 | projects/G_data_centers/outputs/hg1p_test.csv | `74d10ccb6b99b18477e41ed9211a31d52291337120462a458193c538fef53808` |
+
+30 December 2026, 01:28 UTC, Planet image rule, before any test image:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `1a27bc308ef4e0bbb863a982d6eef51aa9b0e78f3b5a9fae858bd9552c34b8e5` |
+| projects/G_data_centers/07_planet.py | `1f385ec9a7d23710e41326575e40c7752a241e6f410cf953964c56f9efbfe536` |
+| projects/G_data_centers/08_planet_look.py | `d6a11ff8ad9e5b2e03568d1d57e0f1e236e99e1516c5b9a48dd06b1c7856b274` |
+| projects/G_data_centers/09_planet_rule.py | `b8e1f214d052a494cc1e2caf593a774fdca2a9dd85d83504392863aa93343538` |
