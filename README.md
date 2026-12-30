@@ -225,3 +225,15 @@ Same day, after widening the search area because the first bay held too few plac
 | PROTOCOL.md | `eaed1c0ff7d26a79d6e587c1a16fd4afaae67b473c6e1205434e6dc23b4079f0` |
 | projects/A_heat_ladder/long_stops/windows.csv | `1e7c615e8fa00bb8e6beb3fcf212a27b471a3c64f45f4965f7a1b8094b7048f7` |
 | projects/A_heat_ladder/long_stops/result.json | `e510c05cdbd588191f34da347a8ec469e87c63f91808c3fcd6976c6458570a2b` |
+
+30 December 2026, 22:33 UTC, ponds downstream of data centers (HI1), before their colour was looked at:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `269add9905ca05b0e17290e2d2cd2ba84d064f7d07b625c3b9c4f6b8bb40c761` |
+| projects/I_muddy_water/02_ponds.py | `454835ced49b388198178d099a1eafadaa21cd2539003ca510b1d3e590b421c2` |
+| projects/I_muddy_water/03_clearing.py | `c9a270a02c84b7056b6724e0b6f5330056311dd6efac3adec40ae550e2d1060b` |
+| projects/I_muddy_water/06_pond_colour.py | `500c3aac8c9a5c2b4090399e5b94401aca3d8baffbc78812e1eed744cd54e281` |
+| projects/I_muddy_water/outputs/ponds.json | `7692067e0d8c8eefba5916fdbbeeeccfc8d259708e6a6e92104af40f786bef92` |
+| projects/I_muddy_water/outputs/clearing_dates.json | `e2a903a12c387b768f307353a45675bec81fc04a1aa05332ecf0f5c94b6fa31f` |
+| projects/I_muddy_water/outputs/pond_noise.json | `cd79f8f1ced544beb7fb250a0b472786308ef00902c6b84a4feb1cdf6b557b07` |
