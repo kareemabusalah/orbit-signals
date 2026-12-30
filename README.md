@@ -147,3 +147,10 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/G_data_centers/07_planet.py | `1f385ec9a7d23710e41326575e40c7752a241e6f410cf953964c56f9efbfe536` |
 | projects/G_data_centers/08_planet_look.py | `d6a11ff8ad9e5b2e03568d1d57e0f1e236e99e1516c5b9a48dd06b1c7856b274` |
 | projects/G_data_centers/09_planet_rule.py | `b8e1f214d052a494cc1e2caf593a774fdca2a9dd85d83504392863aa93343538` |
+
+30 December 2026, 01:46 UTC, result of the Planet roof check (HG1-P), scored once, failed:
+
+| File | SHA-256 |
+|---|---|
+| projects/G_data_centers/outputs/hg1p_test_scored.csv | `51ae4b07ab0ca5e55e58b5104233d879ebed125952e67e7861d403d77166ae89` |
+| projects/G_data_centers/NOTE.md | `5845bee8f24eeaf53e781a4dcbcb6ba3f71db9e1e509814c00734fd71170a7fd` |
