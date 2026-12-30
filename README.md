@@ -217,3 +217,11 @@ Same day, after widening the search area because the first bay held too few plac
 | File | SHA-256 |
 |---|---|
 | projects/A_heat_ladder/long_stops/images.csv | `50974140e1eb9079b7978af6c45b86fdce547bdee61f95b62a8d75c4bb0dbccf` |
+
+30 December 2026, 08:00 UTC, result of HA12:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `eaed1c0ff7d26a79d6e587c1a16fd4afaae67b473c6e1205434e6dc23b4079f0` |
+| projects/A_heat_ladder/long_stops/windows.csv | `1e7c615e8fa00bb8e6beb3fcf212a27b471a3c64f45f4965f7a1b8094b7048f7` |
+| projects/A_heat_ladder/long_stops/result.json | `e510c05cdbd588191f34da347a8ec469e87c63f91808c3fcd6976c6458570a2b` |
