@@ -128,7 +128,7 @@ if __name__ == "__main__":
     os.makedirs(CACHE, exist_ok=True)
     R = cases(use)
     test_sites = {r["site"] for r in cases("test")}
-    assert use == "test" or not test_sites & {r["site"] for r in R}
+    assert use in ("test", "unused") or not test_sites & {r["site"] for r in R}
     O = outlines(sorted({r["site"] for r in R}))
     miss = [key(r) for r in R if (r["site"], r["building"]) not in O]
     jobs = [(r, O[r["site"], r["building"]]) for r in R if (r["site"], r["building"]) in O]

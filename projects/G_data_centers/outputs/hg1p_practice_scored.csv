@@ -1,0 +1,139 @@
+truth,site,building,date,source,said,free_rule,vis,spread,red_blue,ndvi,share,in_out,dark_ring,edge,rough,n
+not_yet,Vantage TX1,2,2023-12-15,planet,not_on,not_on,0.041,0.439,1.709,0.598,0.054,0.942,0.012,1.077,0.057,3
+empty,Vantage TX1,2,2023-12-15,planet,not_on,not_on,0.199,1.143,1.812,0.142,0.045,0.855,0.387,1.126,0.066,3
+not_yet,Vantage TX1,1,2023-12-15,planet,not_on,not_on,0.061,0.529,2.064,0.324,0.357,1.151,0.001,1.049,0.039,3
+empty,Vantage TX1,1,2023-12-15,planet,not_on,not_on,0.056,2.099,1.612,0.429,0.137,0.516,0.303,1.542,0.104,3
+not_yet,Google Lincoln,2,2025-10-23,planet,not_on,not_on,0.208,0.263,1.274,0.048,0.566,1.329,0.042,1.359,0.032,3
+empty,Google Lincoln,2,2025-10-23,planet,not_on,not_on,0.086,0.565,1.996,0.292,0.302,1.084,0.0,0.959,0.024,3
+not_yet,Google Pryor (North),1,2019-08-01,planet,not_on,not_on,0.073,0.722,1.78,0.579,0.008,0.709,0.031,1.447,0.049,3
+empty,Google Pryor (North),1,2019-08-01,planet,not_on,not_on,0.058,1.447,1.684,0.672,0.398,0.909,0.002,0.976,0.052,3
+not_yet,Google Storey County,4,2026-04-13,planet,not_on,not_on,0.186,0.219,1.902,0.077,0.0,0.943,0.0,0.776,0.03,3
+empty,Google Storey County,4,2026-04-13,planet,not_on,not_on,0.104,0.315,1.972,0.208,0.072,1.012,0.0,0.988,0.016,3
+part,Google Storey County,3,2026-04-13,planet,not_on,not_on,0.23,2.26,1.297,0.051,0.481,1.189,0.088,2.098,0.055,3
+not_yet,Meta Huntsville,1,2021-12-13,planet,not_on,not_on,0.085,0.621,2.739,0.15,0.438,1.26,0.221,1.035,0.035,3
+empty,Meta Huntsville,1,2021-12-13,planet,not_on,not_on,0.052,0.263,3.067,0.286,0.047,0.983,0.029,1.115,0.019,3
+not_yet,Google Storey County,3,2025-09-28,planet,not_on,not_on,0.179,0.286,1.492,0.036,0.059,1.017,0.0,0.988,0.023,3
+empty,Google Storey County,3,2025-09-28,planet,not_on,not_on,0.094,0.129,2.198,0.209,0.052,0.996,0.0,1.223,0.014,2
+on,Google Omaha,2,2024-11-19,planet,on,on,0.597,0.259,1.183,-0.002,0.977,2.766,0.095,6.027,0.012,3
+empty,Google Omaha,2,2024-11-19,planet,not_on,not_on,0.105,0.235,1.891,0.165,0.0,1.002,0.0,0.871,0.024,3
+on,Meta Cheyenne,1,2026-03-22,planet,on,on,0.64,0.22,1.272,0.022,0.998,3.588,0.0,4.427,0.014,3
+empty,Meta Cheyenne,1,2026-03-22,planet,not_on,not_on,0.111,0.121,1.807,0.177,0.0,0.973,0.0,0.928,0.014,3
+on,Google Lincoln,2,2026-05-12,planet,on,on,0.59,0.164,1.446,0.043,1.0,2.192,0.0,10.815,0.008,3
+empty,Google Lincoln,2,2026-05-12,planet,not_on,not_on,0.135,0.297,1.899,0.235,0.0,1.006,0.0,1.234,0.015,2
+on,Google Omaha,1,2024-04-08,planet,on,on,0.544,0.167,1.526,0.047,0.999,2.249,0.0,9.22,0.011,3
+empty,Google Omaha,1,2024-04-08,planet,not_on,not_on,0.075,0.454,1.656,0.537,0.009,0.957,0.0,0.981,0.022,3
+on,EcoDataCenter 2,1,2026-08-17,planet,on,on,0.124,1.376,1.059,0.119,0.446,1.122,0.031,0.875,0.107,3
+empty,EcoDataCenter 2,1,2026-08-17,planet,not_on,not_on,0.027,0.378,1.396,0.821,0.0,0.591,0.252,1.418,0.042,3
+on,EcoDataCenter 2,2,2026-08-17,planet,not_on,on,0.235,0.411,1.021,0.014,0.874,1.825,0.025,1.359,0.037,3
+empty,EcoDataCenter 2,2,2026-08-17,planet,not_on,not_on,0.042,0.705,1.489,0.783,0.092,0.921,0.133,0.923,0.044,3
+on,Oracle Batam,1,2025-06-13,planet,on,on,0.238,0.831,1.242,0.082,0.517,1.328,0.009,1.041,0.082,2
+empty,Oracle Batam,1,2025-06-13,planet,not_on,not_on,0.259,0.184,2.824,0.078,0.0,1.021,0.0,1.426,0.014,3
+on,Oracle Batam,2,2025-06-13,planet,on,on,0.252,0.745,1.238,0.067,0.738,1.53,0.0,0.837,0.1,3
+empty,Oracle Batam,2,2025-06-13,planet,not_on,not_on,0.232,0.459,2.862,0.095,0.0,0.985,0.053,0.894,0.036,3
+on,Oracle Batam,3,2026-03-19,planet,on,on,0.282,0.711,1.316,0.078,0.59,1.413,0.0,0.774,0.064,3
+empty,Oracle Batam,3,2026-03-19,planet,not_on,not_on,0.254,0.367,2.713,0.084,0.002,0.988,0.0,0.756,0.03,3
+on,DayOne Kempas,3,2026-01-22,planet,not_on,on,0.233,0.219,1.233,0.129,0.256,1.227,0.0,1.247,0.028,3
+empty,DayOne Kempas,3,2026-01-22,planet,not_on,not_on,0.168,0.194,1.666,0.214,0.0,1.004,0.0,0.989,0.016,3
+on,DayOne Kempas,4,2026-01-22,planet,not_on,on,0.232,0.232,1.215,0.132,0.143,1.194,0.0,1.236,0.029,3
+empty,DayOne Kempas,4,2026-01-22,planet,not_on,not_on,0.149,0.322,1.425,0.249,0.0,0.995,0.0,0.845,0.021,3
+on,Google Mesa,1,2025-07-01,planet,on,on,0.514,0.127,1.712,0.043,1.0,1.797,0.0,8.166,0.009,3
+empty,Google Mesa,1,2025-07-01,planet,not_on,not_on,0.064,0.596,1.8,0.707,0.103,0.953,0.0,1.104,0.024,3
+part,Google Mesa,2,2025-07-01,planet,not_on,not_on,0.2,0.658,1.319,0.028,0.047,0.904,0.0,1.338,0.032,3
+on,Google Mesa,2,2026-08-15,planet,on,on,0.5,0.156,1.661,0.042,1.0,2.128,0.0,6.484,0.013,3
+empty,Google Mesa,2,2026-08-15,planet,not_on,not_on,0.18,3.029,1.545,0.102,0.45,1.14,0.114,1.889,0.061,3
+on,QTS Richmond 1,3,2025-02-04,planet,on,on,0.17,1.942,1.165,0.051,0.387,1.221,0.014,0.866,0.083,3
+empty,QTS Richmond 1,3,2025-02-04,planet,not_on,not_on,0.032,0.345,1.534,0.65,0.04,1.024,0.0,0.89,0.039,3
+on,QTS Richmond 1,4,2025-06-03,planet,on,on,0.324,0.858,1.322,0.095,1.0,2.691,0.0,1.528,0.054,3
+empty,QTS Richmond 1,4,2025-06-03,planet,not_on,not_on,0.037,0.497,1.237,0.848,0.145,0.96,0.0,1.038,0.031,3
+on,Meta Temple,1,2025-12-09,planet,on,on,0.527,0.128,1.331,0.013,0.998,1.803,0.113,8.526,0.009,3
+empty,Meta Temple,1,2025-12-09,planet,not_on,not_on,0.047,0.677,1.715,0.477,0.115,0.901,0.0,0.989,0.043,3
+on,Meta Temple,2,2025-12-09,planet,on,on,0.532,0.13,1.332,0.013,1.0,1.877,0.02,8.541,0.009,3
+empty,Meta Temple,2,2025-12-09,planet,not_on,not_on,0.097,0.335,1.674,0.209,0.713,1.366,0.049,1.539,0.016,3
+on,QTS Richmond 2,1,2025-02-04,planet,on,on,0.271,1.223,1.248,0.041,0.995,3.125,0.0,0.849,0.113,3
+empty,QTS Richmond 2,1,2025-02-04,planet,not_on,not_on,0.043,0.928,1.644,0.56,0.335,1.063,0.0,0.85,0.049,3
+on,QTS Richmond 2,2,2025-02-04,planet,on,on,0.218,1.811,1.271,0.041,0.825,2.326,0.0,0.855,0.111,3
+empty,QTS Richmond 2,2,2025-02-04,planet,not_on,not_on,0.041,0.328,1.62,0.556,0.032,1.017,0.0,0.813,0.044,3
+on,QTS Richmond 2,3,2025-12-31,planet,on,on,0.279,1.249,1.208,0.038,0.992,2.953,0.0,0.642,0.095,3
+empty,QTS Richmond 2,3,2025-12-31,planet,not_on,not_on,0.037,0.522,1.802,0.531,0.089,0.961,0.028,0.852,0.047,3
+on,Google The Dalles,1,2025-03-07,planet,on,on,0.466,0.134,1.51,0.06,1.0,2.905,0.0,11.494,0.009,3
+empty,Google The Dalles,1,2025-03-07,planet,not_on,not_on,0.071,0.104,1.53,0.514,0.0,1.005,0.0,0.936,0.014,3
+on,Google The Dalles,2,2026-04-29,planet,on,on,0.568,0.164,1.431,0.042,1.0,2.802,0.11,11.747,0.009,3
+empty,Google The Dalles,2,2026-04-29,planet,not_on,not_on,0.064,0.19,1.964,0.52,0.0,1.011,0.047,1.077,0.019,3
+on,QTS Richmond 3,1,2026-02-13,planet,on,on,0.17,2.57,1.199,0.047,0.555,1.48,0.017,0.4,0.108,3
+empty,QTS Richmond 3,1,2026-02-13,planet,not_on,not_on,0.054,1.618,1.662,0.481,0.491,1.274,0.0,0.897,0.032,3
+on,Meta Kuna,1,2026-06-01,planet,on,on,0.637,0.093,1.291,0.034,1.0,3.343,0.002,11.718,0.008,3
+empty,Meta Kuna,1,2026-06-01,planet,not_on,not_on,0.09,0.115,2.294,0.284,0.005,1.0,0.0,1.043,0.012,3
+on,Meta Kuna,2,2026-06-01,planet,on,on,0.616,0.115,1.323,0.039,1.0,3.304,0.0,11.946,0.009,3
+empty,Meta Kuna,2,2026-06-01,planet,not_on,not_on,0.09,0.074,2.33,0.312,0.0,0.99,0.0,1.08,0.011,3
+on,Meta Eagle Mountain,1,2026-05-02,planet,on,on,0.642,0.138,1.273,0.014,1.0,3.354,0.0,8.858,0.011,2
+empty,Meta Eagle Mountain,1,2026-05-02,planet,not_on,not_on,0.22,0.251,1.606,0.134,0.0,1.036,0.0,1.034,0.007,2
+on,Meta Eagle Mountain,2,2026-05-02,planet,on,on,0.587,0.147,1.351,0.023,1.0,2.861,0.0,8.188,0.012,2
+empty,Meta Eagle Mountain,2,2026-05-02,planet,not_on,not_on,0.17,0.087,1.644,0.207,0.0,1.003,0.0,1.107,0.011,2
+on,Meta Aiken,1,2026-08-07,planet,on,on,0.584,0.149,1.293,0.067,0.998,2.49,0.046,10.652,0.009,3
+empty,Meta Aiken,1,2026-08-07,planet,not_on,not_on,0.025,0.722,1.404,0.875,0.182,1.028,0.0,1.019,0.044,3
+on,Google Storey County,2,2025-06-30,planet,on,on,0.618,0.273,1.415,0.029,0.998,3.111,0.0,4.324,0.017,3
+empty,Google Storey County,2,2025-06-30,planet,not_on,not_on,0.127,0.081,2.004,0.152,0.032,0.987,0.0,1.041,0.011,3
+on,Google Lancaster,1,2024-01-01,planet,on,on,0.594,0.279,1.162,0.015,0.955,2.819,0.064,5.13,0.015,3
+empty,Google Lancaster,1,2024-01-01,planet,not_on,not_on,0.116,0.133,1.64,0.191,0.0,1.01,0.0,1.068,0.01,3
+on,Google Lancaster,2,2025-10-31,planet,on,on,0.626,0.374,1.208,0.011,0.95,2.855,0.0,4.821,0.011,3
+empty,Google Lancaster,2,2025-10-31,planet,not_on,not_on,0.096,0.65,1.786,0.233,0.001,1.079,0.298,0.826,0.018,3
+on,Meta-QTS Hillsboro 2,1,2025-04-14,planet,on,on,0.353,0.731,1.177,0.051,1.0,2.777,0.083,1.742,0.067,3
+empty,Meta-QTS Hillsboro 2,1,2025-04-14,planet,not_on,not_on,0.045,0.593,1.563,0.716,0.356,1.021,0.0,0.937,0.02,3
+on,Meta-QTS Hillsboro 2,2,2025-04-14,planet,on,on,0.44,0.532,1.186,0.037,1.0,2.708,0.139,2.326,0.05,3
+empty,Meta-QTS Hillsboro 2,2,2025-04-14,planet,not_on,not_on,0.065,0.322,1.666,0.391,0.0,1.015,0.183,0.915,0.015,3
+on,Microsoft SAT40,1,2024-05-24,planet,on,on,0.525,0.088,1.227,0.056,1.0,1.712,0.004,4.989,0.015,1
+empty,Microsoft SAT40,1,2024-05-24,planet,not_on,not_on,0.106,2.488,1.616,0.354,0.449,0.974,0.174,1.143,0.045,2
+on,Microsoft SAT40,2,2025-12-01,planet,on,on,0.534,0.146,1.102,-0.011,1.0,1.964,0.001,6.235,0.014,3
+empty,Microsoft SAT40,2,2025-12-01,planet,not_on,not_on,0.119,1.099,1.424,0.241,0.395,1.129,0.052,0.626,0.101,3
+on,STACK Infrastructure NVA02,1,2024-10-01,planet,on,on,0.152,1.954,1.218,0.073,0.482,1.243,0.007,2.032,0.137,3
+empty,STACK Infrastructure NVA02,1,2024-10-01,planet,not_on,not_on,0.024,0.779,1.556,0.798,0.224,0.976,0.0,1.04,0.044,3
+on,Microsoft SAT14,1,2026-03-31,planet,on,on,0.543,0.073,1.165,0.022,1.0,1.836,0.002,10.926,0.008,3
+on,Vantage TX1,1,2026-02-15,planet,on,on,0.294,0.805,1.244,0.005,0.539,1.426,0.054,1.671,0.076,3
+empty,Vantage TX1,1,2026-02-15,planet,not_on,not_on,0.077,1.365,1.441,0.288,0.206,0.809,0.16,1.173,0.067,3
+on,Google Pryor (North),1,2024-07-19,planet,on,on,0.615,0.082,1.307,0.085,1.0,3.026,0.003,16.795,0.008,2
+empty,Google Pryor (North),1,2024-07-19,planet,not_on,not_on,0.062,0.511,1.767,0.696,0.095,0.946,0.0,0.937,0.037,3
+on,Meta Huntsville,1,2026-03-04,planet,on,on,0.579,0.17,1.335,0.043,1.0,2.067,0.098,6.789,0.011,1
+empty,Meta Huntsville,1,2026-03-04,planet,not_on,not_on,0.119,0.122,1.411,0.233,0.0,1.003,0.0,1.004,0.008,3
+on,AWS Berwick,1,2026-05-05,planet,on,on,0.522,0.232,1.348,0.046,1.0,2.739,0.15,4.38,0.026,3
+empty,AWS Berwick,1,2026-05-05,planet,not_on,not_on,0.046,0.277,1.753,0.643,0.019,0.928,0.0,1.258,0.036,3
+on,AWS Berwick,2,2026-05-05,planet,on,on,0.45,0.394,1.564,0.051,0.971,2.775,0.196,2.408,0.033,3
+empty,AWS Berwick,2,2026-05-05,planet,not_on,not_on,0.073,0.718,1.909,0.46,0.23,1.077,0.128,0.89,0.044,3
+on,Meta Montgomery,1,2026-06-18,planet,on,on,0.591,0.115,1.241,0.065,1.0,2.456,0.0,9.182,0.009,2
+empty,Meta Montgomery,1,2026-06-18,planet,not_on,not_on,0.115,1.887,1.206,0.419,0.39,1.05,0.297,0.908,0.033,2
+on,Meta Montgomery,2,2026-06-18,planet,on,on,0.595,0.131,1.269,0.075,1.0,2.302,0.005,7.976,0.01,2
+empty,Meta Montgomery,2,2026-06-18,planet,not_on,not_on,0.214,1.059,1.399,0.195,0.301,1.061,0.405,0.768,0.017,2
+on,Meta Rosemount,1,2026-06-19,planet,on,on,0.528,0.093,1.247,0.045,0.999,2.036,0.092,9.754,0.007,2
+empty,Meta Rosemount,1,2026-06-19,planet,not_on,not_on,0.045,0.307,1.357,0.754,0.039,0.882,0.0,1.251,0.027,3
+on,Meta Rosemount,2,2026-06-19,planet,on,on,0.538,0.116,1.235,0.041,0.987,2.046,0.106,8.834,0.008,2
+empty,Meta Rosemount,2,2026-06-19,planet,not_on,not_on,0.112,0.197,1.612,0.391,0.0,1.005,0.0,0.998,0.018,3
+on,Google Omaha,1,2025-01-20,planet,on,on,0.495,0.234,1.498,0.006,0.995,2.358,0.059,6.468,0.015,3
+empty,Google Omaha,1,2025-01-20,planet,not_on,not_on,0.12,0.195,1.889,0.157,0.0,0.975,0.0,1.065,0.015,3
+on,Meta Eagle Mountain,1,2026-01-20,planet,on,on,0.547,0.181,1.25,0.007,1.0,3.774,0.0,7.008,0.013,3
+empty,Meta Eagle Mountain,1,2026-01-20,planet,not_on,not_on,0.108,0.208,1.928,0.261,0.0,0.973,0.0,0.991,0.018,3
+on,Google Lancaster,1,2025-01-20,planet,on,on,0.622,0.381,1.109,-0.057,0.987,2.254,0.057,3.073,0.021,1
+empty,Google Lancaster,1,2025-01-20,free,not_on,not_on,,,,,,,,,,
+on,Google Lancaster,2,2026-01-30,planet,not_on,on,0.648,0.225,1.095,0.011,0.484,2.082,0.001,3.906,0.009,2
+empty,Google Lancaster,2,2026-01-30,planet,not_on,not_on,0.419,0.332,1.376,0.115,0.0,1.011,0.064,0.91,0.009,2
+on,Meta-QTS Hillsboro 2,1,2026-02-05,planet,on,on,0.257,0.808,1.098,0.062,0.857,1.934,0.03,1.449,0.071,2
+empty,Meta-QTS Hillsboro 2,1,2026-02-05,planet,not_on,not_on,0.1,0.085,1.16,0.298,0.0,1.009,0.0,1.063,0.007,2
+on,AWS Berwick,1,2026-02-05,planet,not_on,on,0.465,0.364,0.952,-0.017,0.28,1.171,0.0,1.848,0.009,2
+empty,AWS Berwick,1,2026-02-05,planet,not_on,not_on,0.164,0.248,0.838,0.018,0.0,0.849,0.0,1.45,0.017,1
+on,STACK Infrastructure NVA02,1,2026-02-01,free,on,on,,,,,,,,,,
+empty,STACK Infrastructure NVA02,1,2026-02-01,free,not_on,not_on,,,,,,,,,,
+not_yet,DayOne Kempas,1,2023-11-11,planet,not_on,not_on,0.148,0.437,1.738,0.238,0.11,0.997,0.024,0.978,0.031,2
+empty,DayOne Kempas,1,2023-11-11,planet,not_on,not_on,0.048,0.076,0.974,0.797,0.0,0.989,0.0,1.153,0.015,3
+not_yet,DayOne Kempas,2,2023-11-11,planet,not_on,not_on,0.096,0.964,1.981,0.299,0.196,0.958,0.102,1.209,0.04,2
+empty,DayOne Kempas,2,2023-11-11,planet,not_on,not_on,0.054,0.193,1.022,0.768,0.016,1.004,0.0,0.988,0.028,3
+not_yet,Oracle Batam,1,2022-07-01,planet,not_on,not_on,0.231,0.104,2.199,0.073,0.0,1.101,0.0,1.159,0.013,2
+empty,Oracle Batam,1,2022-07-01,planet,not_on,not_on,0.138,0.243,1.345,0.264,0.0,0.968,0.0,0.93,0.018,2
+not_yet,OpenAI Stargate UAE,1,2025-06-09,planet,not_on,not_on,0.344,0.148,1.659,0.084,0.0,1.012,0.0,0.914,0.008,3
+empty,OpenAI Stargate UAE,1,2025-06-09,planet,not_on,not_on,0.367,0.435,1.64,0.08,0.248,1.078,0.0,0.556,0.022,3
+not_yet,OpenAI Stargate UAE,2,2025-06-09,planet,not_on,not_on,0.315,0.158,1.731,0.087,0.0,1.008,0.0,1.102,0.007,3
+empty,OpenAI Stargate UAE,2,2025-06-09,planet,not_on,not_on,0.32,0.099,1.72,0.085,0.0,0.991,0.0,1.028,0.008,3
+part,Meta Montgomery,3,2026-03-20,planet,not_on,on,0.619,0.825,1.281,0.034,0.746,2.476,0.008,10.222,0.006,3
+part,Meta Montgomery,4,2026-03-20,planet,not_on,not_on,0.219,0.356,1.063,-0.004,0.02,1.07,0.0,1.871,0.029,3
+part,QTS Richmond 3,2,2025-02-04,planet,not_on,not_on,0.12,0.376,1.617,0.068,0.05,0.962,0.069,1.21,0.034,3
+part,Google Omaha,3,2025-03-16,planet,not_on,not_on,0.133,0.508,1.535,0.097,0.014,0.956,0.004,2.401,0.033,3
+part,OpenAI Stargate Milam,1,2026-03-23,planet,not_on,not_on,0.254,0.265,0.93,-0.041,0.0,0.849,0.023,3.694,0.016,3
+part,Meta Huntsville,2,2025-03-03,planet,not_on,not_on,0.086,0.629,1.35,0.082,0.0,0.417,0.0,7.919,0.024,3
+part,Meta Bowling Green,1,2026-07-30,planet,not_on,on,0.604,0.852,1.299,0.075,0.753,2.568,0.0,4.059,0.011,3

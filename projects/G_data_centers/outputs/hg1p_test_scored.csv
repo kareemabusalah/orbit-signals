@@ -1,0 +1,129 @@
+truth,site,building,date,source,said,free_rule,vis,spread,red_blue,ndvi,share,in_out,dark_ring,edge,rough,n
+not_yet,AWS New Albany,6,2022-06-01,planet,not_on,not_on,0.079,0.906,1.841,0.443,0.27,0.982,0.0,0.972,0.031,3
+empty,AWS New Albany,6,2022-06-01,planet,not_on,not_on,0.095,0.124,2.005,0.27,0.0,1.0,0.0,0.989,0.012,3
+not_yet,AWS New Albany,9,2022-06-01,planet,not_on,not_on,0.076,1.326,1.863,0.434,0.339,0.865,0.068,1.055,0.055,3
+empty,AWS New Albany,9,2022-06-01,planet,not_on,not_on,0.092,0.145,1.863,0.291,0.0,0.887,0.0,1.527,0.017,3
+not_yet,AWS New Albany,8,2022-06-01,planet,not_on,not_on,0.114,0.331,2.171,0.192,0.019,0.992,0.0,1.224,0.018,3
+empty,AWS New Albany,8,2022-06-01,planet,not_on,not_on,0.122,0.793,1.75,0.189,0.536,1.359,0.245,0.451,0.066,3
+not_yet,OpenAI Stargate Shackelford,1,2026-01-18,planet,not_on,not_on,0.322,0.517,1.414,0.055,0.051,1.118,0.0,1.122,0.023,3
+empty,OpenAI Stargate Shackelford,1,2026-01-18,planet,not_on,not_on,0.089,0.131,1.671,0.257,0.007,0.995,0.0,0.992,0.016,3
+not_yet,Google Kansas City East,2,2024-10-01,planet,not_on,not_on,0.187,0.19,1.502,0.129,0.0,1.085,0.0,0.687,0.02,3
+empty,Google Kansas City East,2,2024-10-01,planet,not_on,not_on,0.042,0.087,1.611,0.719,0.0,1.0,0.0,1.118,0.019,3
+on,Google Kansas City East,1,2024-10-01,planet,not_on,not_on,0.127,0.632,1.168,0.103,0.0,0.641,0.0,4.125,0.022,3
+empty,Google Kansas City East,1,2024-10-01,planet,not_on,not_on,0.034,0.33,1.494,0.764,0.0,0.831,0.0,0.865,0.04,3
+not_yet,Meta Prometheus,19,2025-06-01,planet,not_on,not_on,0.091,0.938,1.748,0.415,0.23,1.012,0.0,1.045,0.034,3
+empty,Meta Prometheus,19,2025-06-01,planet,not_on,not_on,0.058,0.472,1.428,0.758,0.107,1.01,0.0,1.151,0.024,3
+not_yet,Meta Prometheus,20,2025-06-01,planet,not_on,not_on,0.078,0.339,1.74,0.508,0.011,0.952,0.004,1.045,0.037,3
+empty,Meta Prometheus,20,2025-06-01,planet,not_on,not_on,0.173,0.312,1.645,0.161,0.011,1.012,0.0,1.051,0.028,3
+not_yet,Meta Prometheus,16,2025-06-01,planet,not_on,not_on,0.1,0.886,1.788,0.329,0.087,0.794,0.29,1.058,0.031,3
+empty,Meta Prometheus,16,2025-06-01,planet,not_on,not_on,0.125,0.497,1.822,0.356,0.56,1.332,0.0,0.993,0.032,3
+not_yet,Meta Prometheus,18,2025-06-01,planet,not_on,not_on,0.126,0.618,1.85,0.308,0.163,1.119,0.01,0.872,0.027,3
+empty,Meta Prometheus,18,2025-06-01,planet,not_on,not_on,0.063,1.032,1.511,0.728,0.185,1.097,0.0,0.981,0.028,3
+on,Meta Prometheus,5,2025-06-01,planet,on,on,0.371,0.805,1.369,0.091,0.864,1.86,0.006,1.262,0.063,3
+empty,Meta Prometheus,5,2025-06-01,planet,not_on,not_on,0.186,0.277,1.635,0.157,0.005,1.03,0.036,1.101,0.028,3
+not_yet,QTS Cedar Rapids,1,2024-12-01,planet,not_on,not_on,0.095,0.385,1.689,0.175,0.015,0.98,0.0,1.016,0.012,3
+empty,QTS Cedar Rapids,1,2024-12-01,planet,not_on,not_on,0.124,0.132,1.767,0.126,0.0,0.965,0.0,1.156,0.01,3
+not_yet,QTS Cedar Rapids,2,2024-12-01,planet,not_on,not_on,0.099,0.236,1.682,0.171,0.0,0.998,0.0,1.026,0.011,3
+empty,QTS Cedar Rapids,2,2024-12-01,planet,not_on,not_on,0.114,0.537,1.825,0.18,0.0,0.996,0.145,0.87,0.015,3
+not_yet,Google Papillion,4,2025-11-03,planet,not_on,not_on,0.168,0.381,1.537,0.1,0.22,1.165,0.23,1.275,0.024,3
+empty,Google Papillion,4,2025-11-03,planet,not_on,not_on,0.063,0.276,1.875,0.56,0.0,0.836,0.0,1.176,0.016,3
+not_yet,OpenAI Stargate Shackelford,3,2026-04-14,planet,not_on,not_on,0.22,0.363,1.313,0.032,0.0,0.918,0.0,1.347,0.022,3
+empty,OpenAI Stargate Shackelford,3,2026-04-14,planet,not_on,not_on,0.075,0.218,1.76,0.491,0.031,0.999,0.0,0.962,0.02,3
+not_yet,Microsoft Fairwater Atlanta,2,2023-04-09,planet,not_on,not_on,0.057,0.714,2.005,0.627,0.337,1.122,0.001,1.095,0.055,3
+empty,Microsoft Fairwater Atlanta,2,2023-04-09,planet,not_on,not_on,0.027,0.223,1.35,0.793,0.021,0.931,0.0,1.377,0.03,3
+not_yet,OpenAI Stargate Wisconsin,1,2026-02-14,planet,not_on,not_on,0.188,0.214,1.666,0.068,0.0,0.902,0.035,1.622,0.024,3
+empty,OpenAI Stargate Wisconsin,1,2026-02-14,planet,not_on,not_on,0.061,0.704,1.322,0.384,0.079,0.963,0.089,1.229,0.042,3
+not_yet,OpenAI Stargate Wisconsin,2,2026-02-14,planet,not_on,not_on,0.192,0.359,1.663,0.065,0.412,1.259,0.0,1.545,0.025,3
+empty,OpenAI Stargate Wisconsin,2,2026-02-14,planet,not_on,not_on,0.101,0.256,1.622,0.178,0.0,0.988,0.0,1.112,0.014,3
+not_yet,Google Kansas City East,1,2024-03-01,planet,not_on,not_on,0.219,0.145,1.387,0.086,0.894,1.427,0.005,3.142,0.012,3
+empty,Google Kansas City East,1,2024-03-01,planet,not_on,not_on,0.059,0.378,1.778,0.355,0.049,0.954,0.0,1.016,0.037,3
+not_yet,QTS Cedar Rapids,4,2025-10-27,planet,not_on,not_on,0.208,0.312,1.456,0.075,0.343,1.258,0.0,1.836,0.017,2
+empty,QTS Cedar Rapids,4,2025-10-27,planet,not_on,not_on,0.159,0.193,1.768,0.115,0.018,1.068,0.016,1.405,0.01,2
+not_yet,QTS Cedar Rapids,5,2025-10-27,planet,not_on,not_on,0.238,0.421,1.398,0.066,0.518,1.331,0.001,1.982,0.017,2
+empty,QTS Cedar Rapids,5,2025-10-27,planet,not_on,not_on,0.164,0.61,1.601,0.123,0.086,1.039,0.029,0.986,0.024,2
+on,QTS Cedar Rapids,1,2025-10-27,planet,on,on,0.53,0.161,1.358,0.032,1.0,3.101,0.0,7.497,0.017,3
+empty,QTS Cedar Rapids,1,2025-10-27,planet,not_on,not_on,0.242,0.227,1.441,0.075,0.697,1.418,0.025,2.21,0.011,2
+not_yet,OpenAI Stargate Shackelford,6,2026-09-04,planet,not_on,on,0.212,0.321,1.357,0.042,0.035,0.755,0.0,3.797,0.02,2
+empty,OpenAI Stargate Shackelford,6,2026-09-04,planet,not_on,not_on,0.108,0.2,1.985,0.306,0.0,1.002,0.0,0.975,0.024,2
+on,OpenAI Stargate Shackelford,4,2026-09-04,planet,on,on,0.536,0.483,1.169,0.026,0.801,1.979,0.0,1.717,0.01,2
+empty,OpenAI Stargate Shackelford,4,2026-09-04,planet,not_on,not_on,0.202,0.586,1.869,0.152,0.219,1.138,0.0,0.717,0.022,3
+on,OpenAI Stargate Shackelford,2,2026-09-04,planet,not_on,on,0.53,0.5,1.183,0.028,0.747,1.888,0.018,1.832,0.011,2
+empty,OpenAI Stargate Shackelford,2,2026-09-04,planet,not_on,not_on,0.12,0.226,2.033,0.274,0.005,1.056,0.0,1.047,0.02,2
+on,OpenAI Stargate Shackelford,5,2026-09-04,planet,not_on,on,0.522,0.553,1.179,0.033,0.696,1.93,0.013,1.089,0.013,2
+empty,OpenAI Stargate Shackelford,5,2026-09-04,planet,not_on,not_on,0.133,0.688,1.983,0.248,0.157,0.962,0.0,1.018,0.021,2
+not_yet,OpenAI Stargate Abilene,2,2024-05-31,planet,not_on,not_on,0.058,0.695,2.493,0.544,0.131,0.938,0.0,1.148,0.055,3
+empty,OpenAI Stargate Abilene,2,2024-05-31,planet,not_on,not_on,0.06,0.524,2.322,0.518,0.148,1.007,0.0,0.944,0.033,3
+not_yet,QTS Cedar Rapids,7,2026-04-16,planet,not_on,not_on,0.158,0.235,1.642,0.072,0.434,1.251,0.005,1.906,0.022,2
+empty,QTS Cedar Rapids,7,2026-04-16,planet,not_on,not_on,0.102,1.422,1.657,0.224,0.413,1.12,0.0,0.998,0.032,2
+on,QTS Cedar Rapids,3,2026-04-16,planet,on,on,0.664,0.13,1.231,0.018,1.0,3.0,0.0,12.056,0.008,2
+empty,QTS Cedar Rapids,3,2026-04-16,planet,not_on,not_on,0.313,1.864,1.305,0.035,0.518,1.555,0.043,1.311,0.019,2
+on,QTS Cedar Rapids,2,2026-04-16,planet,on,on,0.687,0.125,1.208,0.016,1.0,3.52,0.001,16.512,0.006,2
+empty,QTS Cedar Rapids,2,2026-04-16,planet,not_on,not_on,0.106,0.599,1.84,0.257,0.018,0.937,0.08,0.918,0.023,2
+not_yet,Meta Sarpy,1,2024-08-01,planet,not_on,not_on,0.155,0.215,1.932,0.222,0.0,0.993,0.0,1.003,0.011,3
+empty,Meta Sarpy,1,2024-08-01,planet,not_on,not_on,0.037,0.13,1.167,0.842,0.0,0.992,0.0,0.965,0.024,3
+not_yet,Microsoft Fairwater Wisconsin,2,2025-09-26,planet,not_on,not_on,0.286,0.309,1.456,0.081,0.219,1.23,0.0,2.019,0.014,2
+empty,Microsoft Fairwater Wisconsin,2,2025-09-26,planet,not_on,not_on,0.041,0.38,1.288,0.812,0.067,0.948,0.0,1.14,0.023,2
+not_yet,Google Arcola,1,2024-10-01,planet,not_on,not_on,0.097,0.242,2.155,0.164,0.003,1.011,0.0,1.129,0.025,3
+empty,Google Arcola,1,2024-10-01,planet,not_on,not_on,0.025,0.209,1.27,0.768,0.001,0.986,0.0,0.987,0.035,3
+not_yet,Meta Prometheus,2,2022-04-14,planet,not_on,not_on,0.124,0.115,1.893,0.246,0.0,1.018,0.0,1.176,0.011,3
+empty,Meta Prometheus,2,2022-04-14,planet,not_on,not_on,0.059,0.122,1.501,0.696,0.0,1.005,0.0,1.039,0.018,3
+not_yet,Google Columbus,2,2021-10-01,planet,not_on,not_on,0.093,0.383,2.073,0.314,0.037,1.017,0.278,1.032,0.037,3
+empty,Google Columbus,2,2021-10-01,planet,not_on,not_on,0.04,0.897,1.453,0.754,0.227,0.948,0.01,0.767,0.037,3
+not_yet,Google Papillion,1,2020-03-04,planet,not_on,not_on,0.153,0.52,1.737,0.083,0.334,1.186,0.0,0.86,0.053,3
+empty,Google Papillion,1,2020-03-04,planet,not_on,not_on,0.149,0.111,1.8,0.132,0.0,1.057,0.0,1.008,0.013,3
+not_yet,Google Midlothian,1,2023-11-28,planet,not_on,not_on,0.121,0.883,1.806,0.097,0.13,0.852,0.002,1.418,0.025,3
+empty,Google Midlothian,1,2023-11-28,planet,not_on,not_on,0.061,0.295,1.646,0.507,0.058,1.096,0.0,1.072,0.033,3
+not_yet,Microsoft Goodyear,1,2021-06-21,planet,not_on,not_on,0.166,0.116,1.958,0.099,0.0,0.795,0.0,2.325,0.015,3
+empty,Microsoft Goodyear,1,2021-06-21,planet,not_on,not_on,0.178,0.196,2.11,0.13,0.0,1.049,0.0,1.145,0.011,3
+on,Meta Prometheus,6,2025-07-01,planet,on,on,0.515,0.719,1.235,0.05,0.895,2.325,0.023,0.754,0.075,3
+empty,Meta Prometheus,6,2025-07-01,planet,not_on,not_on,0.141,0.96,1.543,0.163,0.711,1.535,0.332,1.237,0.026,3
+on,Meta Prometheus,4,2025-07-01,planet,on,on,0.448,0.45,1.236,0.064,0.996,2.151,0.0,1.252,0.056,3
+empty,Meta Prometheus,4,2025-07-01,planet,not_on,not_on,0.106,2.551,1.58,0.361,0.251,0.845,0.101,1.062,0.068,3
+on,Meta Prometheus,18,2025-10-14,planet,on,not_on,0.324,0.286,1.103,0.01,0.965,1.84,0.01,1.684,0.029,3
+empty,Meta Prometheus,18,2025-10-14,planet,not_on,not_on,0.046,0.912,1.646,0.749,0.106,0.967,0.07,1.273,0.032,3
+on,Anthropic-Amazon New Carlisle,11,2025-05-10,planet,on,on,0.527,0.169,1.483,0.059,1.0,2.695,0.0,4.435,0.014,2
+empty,Anthropic-Amazon New Carlisle,11,2025-05-10,planet,not_on,not_on,0.149,0.051,1.881,0.226,0.0,0.986,0.0,1.027,0.007,3
+on,OpenAI Stargate Abilene,4,2025-09-26,planet,on,on,0.394,0.475,2.672,0.08,0.999,2.078,0.0,5.347,0.014,3
+empty,OpenAI Stargate Abilene,4,2025-09-26,planet,not_on,not_on,0.076,0.685,2.477,0.415,0.255,1.089,0.077,1.036,0.064,3
+on,OpenAI Stargate Abilene,1,2025-09-26,planet,not_on,on,0.289,1.155,2.868,0.102,0.497,1.281,0.0,3.374,0.016,3
+empty,OpenAI Stargate Abilene,1,2025-09-26,planet,not_on,not_on,0.09,0.367,2.48,0.339,0.093,1.048,0.0,1.081,0.032,3
+on,Amazon Madison Mega Site,4,2025-06-23,planet,on,on,0.478,0.119,1.698,0.081,1.0,1.783,0.0,4.831,0.016,3
+empty,Amazon Madison Mega Site,4,2025-06-23,planet,not_on,not_on,0.038,0.535,1.158,0.828,0.234,0.999,0.0,1.022,0.029,3
+on,Amazon Madison Mega Site,3,2025-06-23,planet,on,on,0.455,0.131,1.738,0.084,1.0,1.634,0.0,4.614,0.016,3
+empty,Amazon Madison Mega Site,3,2025-06-23,planet,not_on,not_on,0.166,0.478,1.637,0.216,0.099,1.105,0.15,1.056,0.038,3
+on,Amazon Madison Mega Site,2,2025-06-23,planet,on,on,0.486,0.12,1.675,0.077,1.0,1.877,0.0,5.438,0.014,3
+empty,Amazon Madison Mega Site,2,2025-06-23,planet,not_on,not_on,0.038,0.215,1.156,0.797,0.053,1.013,0.0,1.022,0.022,3
+on,Amazon Madison Mega Site,1,2025-06-23,planet,on,on,0.462,0.15,1.646,0.066,1.0,1.746,0.001,4.835,0.017,3
+empty,Amazon Madison Mega Site,1,2025-06-23,planet,not_on,not_on,0.053,0.944,1.344,0.741,0.083,0.673,0.09,1.171,0.046,3
+on,Amazon Madison Mega Site,5,2025-06-23,planet,on,on,0.517,0.308,1.599,0.069,1.0,2.003,0.199,5.187,0.021,3
+empty,Amazon Madison Mega Site,5,2025-06-23,planet,not_on,not_on,0.057,0.072,1.284,0.76,0.0,0.997,0.0,0.962,0.014,3
+on,Anthropic-Amazon New Carlisle,17,2026-06-03,planet,on,on,0.44,0.238,1.417,0.064,0.972,1.822,0.0,2.478,0.026,3
+empty,Anthropic-Amazon New Carlisle,17,2026-06-03,planet,not_on,not_on,0.081,1.031,1.129,0.715,0.286,0.993,0.0,1.021,0.014,3
+on,Microsoft Fairwater Wisconsin,2,2026-10-23,planet,on,on,0.573,0.841,1.172,0.023,0.8,3.1,0.165,1.824,0.022,3
+empty,Microsoft Fairwater Wisconsin,2,2026-10-23,planet,not_on,not_on,0.044,0.2,0.995,0.832,0.02,0.974,0.0,0.954,0.021,3
+on,OpenAI Stargate Abilene,5,2026-07-28,planet,not_on,not_on,0.236,0.088,3.414,0.144,0.01,0.969,0.001,2.621,0.009,3
+empty,OpenAI Stargate Abilene,5,2026-07-28,planet,not_on,not_on,0.069,0.494,2.094,0.51,0.069,0.975,0.001,0.986,0.057,3
+on,OpenAI Stargate Abilene,6,2026-07-28,planet,not_on,not_on,0.235,0.2,3.363,0.139,0.022,1.028,0.004,2.169,0.012,3
+empty,OpenAI Stargate Abilene,6,2026-07-28,planet,not_on,not_on,0.092,0.406,2.257,0.385,0.019,0.953,0.0,1.086,0.03,3
+on,Meta Hyperion,2,2026-04-19,planet,on,on,0.616,0.498,1.228,0.041,0.923,2.7,0.086,5.721,0.007,3
+empty,Meta Hyperion,2,2026-04-19,planet,not_on,not_on,0.099,0.534,1.295,0.229,0.042,0.823,0.0,1.133,0.021,3
+on,Meta Hyperion,1,2026-04-19,planet,on,on,0.648,0.101,1.278,0.054,0.999,2.27,0.0,11.804,0.006,3
+empty,Meta Hyperion,1,2026-04-19,planet,not_on,not_on,0.138,0.506,1.426,0.31,0.143,1.015,0.0,0.821,0.033,3
+on,Google Cedar Rapids,2,2026-04-16,planet,on,on,0.719,0.129,1.18,0.013,1.0,3.519,0.016,12.245,0.008,3
+empty,Google Cedar Rapids,2,2026-04-16,planet,not_on,not_on,0.101,0.754,1.678,0.316,0.237,1.035,0.0,1.347,0.051,3
+on,Google New Albany,3,2024-09-13,planet,on,on,0.578,0.109,1.355,0.06,1.0,2.306,0.0,14.983,0.007,3
+empty,Google New Albany,3,2024-09-13,planet,not_on,not_on,0.042,0.619,1.142,0.8,0.356,0.95,0.0,1.131,0.017,3
+on,QTS Cedar Rapids,5,2026-10-23,planet,on,on,0.453,0.135,1.45,0.048,1.0,2.485,0.008,14.843,0.007,3
+empty,QTS Cedar Rapids,5,2026-10-23,planet,not_on,not_on,0.158,0.635,1.604,0.144,0.081,1.003,0.168,1.218,0.036,3
+on,QTS Cedar Rapids,6,2026-10-23,planet,on,on,0.457,0.172,1.443,0.05,1.0,2.328,0.002,11.866,0.008,3
+empty,QTS Cedar Rapids,6,2026-10-23,planet,not_on,not_on,0.108,0.355,1.578,0.249,0.0,1.02,0.0,0.98,0.013,3
+on,Amazon Ridgeland,5,2026-05-15,planet,on,on,0.595,0.131,1.5,0.063,1.0,2.023,0.0,6.193,0.013,3
+empty,Amazon Ridgeland,5,2026-05-15,planet,not_on,not_on,0.045,0.147,1.238,0.798,0.028,0.969,0.0,1.06,0.023,2
+on,AWS New Albany,2,2026-03-12,planet,on,on,0.363,0.306,1.28,0.033,0.95,1.703,0.0,1.693,0.038,3
+empty,AWS New Albany,2,2026-03-12,planet,not_on,not_on,0.128,0.049,1.334,0.183,0.0,0.997,0.0,0.978,0.007,3
+on,Meta Jeffersonville,1,2026-03-06,planet,on,on,0.595,0.091,1.232,0.032,0.997,2.658,0.0,10.141,0.006,3
+empty,Meta Jeffersonville,1,2026-03-06,planet,not_on,not_on,0.055,0.397,1.884,0.413,0.081,1.067,0.0,0.93,0.029,2
+on,Meta Prometheus,17,2026-01-18,planet,not_on,on,0.345,0.304,1.071,0.02,0.285,1.294,0.011,1.765,0.024,2
+empty,Meta Prometheus,17,2026-01-18,planet,not_on,not_on,0.356,0.475,1.138,0.038,0.0,1.0,0.124,1.043,0.007,3
+on,Meta Prometheus,19,2026-01-18,planet,not_on,not_on,0.38,0.279,1.058,0.009,0.301,1.325,0.014,1.7,0.024,2
+empty,Meta Prometheus,19,2026-01-18,planet,not_on,not_on,0.224,0.219,1.228,0.191,0.009,1.007,0.0,1.36,0.011,2

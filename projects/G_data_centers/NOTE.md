@@ -23,3 +23,27 @@ Truth is Epoch AI's reading of sharper images (CC BY 4.0, <https://epoch.ai/data
 - It says nothing yet about late or on time. That is HG2.
 
 **Open before HG2.** Several promise cases stand in dusty West Texas. A dusty roof read as "no roof" would be flagged late. That error would lean toward the result we hope for. It has to be settled before any promise building is opened.
+
+## Step HG1-P: the same check with Planet images (3 m). Failed, 29 December 2026
+
+Rule public before a test image was ordered (commit 4e2268e). Scored once.
+
+| Group | Planet rule | Needed | Free rule, same buildings |
+|---|---|---|---|
+| Roof on, 34 | **26 (76%)** | 85% | 29 (85%) |
+| No roof yet, 30 | 30 (100%) | 85% | 29 |
+| Empty land, 64 | 0 false alarms | 10% or fewer | 0 |
+
+Abilene: 1 of 4 roofs found. The free rule found 2 of 4. The free rule was run on these buildings after the Planet score, for comparison only.
+
+**Why it missed eight roofs** (pictures looked at after scoring)
+- Three in Abilene are partly or fully orange, as bright as the soil beside them.
+- Two in Shackelford have an outline drawn wider than the roof, so under 80% of it was bright.
+- Two in New Albany have snow on roof and ground.
+- One in Kansas City is black. Epoch AI says so too.
+
+**What it means.** Most of these roofs are easy to see by eye. The rule failed, not the images. It asked for a roof brighter than the ground, and that is not always so. On nine half-built practice buildings it said "not finished" each time, where the free rule said "on" for two.
+
+**What follows, as fixed beforehand.** HG2 uses the free-image rule, with a red roof-like outline as "can't tell". The rule is not repaired and scored again on these buildings.
+
+Imagery used for the measurements: Planet Team (2026). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. https://api.planet.com. No Planet image is in this repository.
