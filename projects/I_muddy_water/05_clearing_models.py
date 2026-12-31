@@ -141,13 +141,13 @@ def cnn():
     RES.write_text(json.dumps(res, indent=1))
 
 
-def date(which):
-    """Date the campuses that have a pond. Trained on all 38 known sites. Run "date trees" first, then "date cnn" with torch."""
+def date(which, land="land", dates="clearing_dates"):
+    """Date the campuses that have a pond. Trained on all 38 known sites. Run "date trees" first, then "date cnn" with torch. New sites: "date trees land_world world/near/clearing_dates"."""
     X, day, site, mid, y, skip = data()
-    f = HERE / "outputs" / "cache" / "pond_sites.npz"
+    f = HERE / "outputs" / "cache" / ("pond_sites.npz" if land == "land" else f"pond_sites_{land}.npz")
     if which == "trees":
         from sklearn.ensemble import HistGradientBoostingClassifier
-        g = {int(p.stem.split("_")[1]): p for p in (HERE / "outputs" / "cache" / "land").glob("osm_*.json")}
+        g = {int(p.stem.split("_")[1]): p for p in (HERE / "outputs" / "cache" / land).glob("osm_*.json")}
         ids = sorted(g)
         new = np.stack([windows(monthly(json.loads(g[i].read_text()))) for i in ids])
         m = HistGradientBoostingClassifier(max_iter=100, max_leaf_nodes=8, class_weight="balanced", random_state=0).fit(X[~skip].reshape(-1, 8 * W), y[~skip])
@@ -157,7 +157,7 @@ def date(which):
     P = sum(net_scores(X, y, skip, z["X"], s) for s in range(3))
     a, b = mid[P.argmax(1)], mid[z["trees"].argmax(1)]
     rows = [dict(id=int(i), cnn=str(dt.date.fromordinal(int(u))), trees=str(dt.date.fromordinal(int(v))), agree=bool(abs(u - v) <= 62)) for i, u, v in zip(z["id"], a, b)]     # answers are whole months: two months apart at most
-    (HERE / "outputs" / "clearing_dates.json").write_text(json.dumps(rows, indent=1))
+    (HERE / "outputs" / f"{dates}.json").write_text(json.dumps(rows, indent=1))
     print(sum(r["agree"] for r in rows), "of", len(rows), "campuses dated the same by both")
 
 
@@ -176,4 +176,4 @@ if __name__ == "__main__":
     x[:, 60:] = 1
     w = windows(x)
     assert w.shape == (N - 12, 4, 2 * W) and (w[60 - 12, 0, :W] == 0).all() and (w[60 - 12, 0, W:] == 1).all()     # the change sits in the middle
-    date(sys.argv[2]) if sys.argv[1:2] == ["date"] else {"cnn": cnn, "agree": agree}.get((sys.argv + [""])[1], classic)()
+    date(*sys.argv[2:]) if sys.argv[1:2] == ["date"] else {"cnn": cnn, "agree": agree}.get((sys.argv + [""])[1], classic)()
