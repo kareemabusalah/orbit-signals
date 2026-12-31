@@ -243,3 +243,15 @@ Same day, after widening the search area because the first bay held too few plac
 | File | SHA-256 |
 |---|---|
 | PROTOCOL.md | `e19695910d85ff87e5ef8d55d97d1a1a4fc6d2fd8dbcfec19256180bbbb02ec1` |
+
+30 December 2026, 03:39 UTC, greenery around data centers (GR1), before that land was looked at:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `d59d4fcd35619c08eb2075b6f51b97fcdabaab016cd7882aed6fff683043a7f0` |
+| projects/I_muddy_water/02_ponds.py | `454835ced49b388198178d099a1eafadaa21cd2539003ca510b1d3e590b421c2` |
+| projects/I_muddy_water/03_clearing.py | `c9a270a02c84b7056b6724e0b6f5330056311dd6efac3adec40ae550e2d1060b` |
+| projects/I_muddy_water/08_green.py | `a4c2ac665c39251cd85c2594f568f8f3dda0443aac28c5e12bdfeedd213f0a02` |
+| projects/I_muddy_water/outputs/campuses.geojson | `013bacea44f7ee0136fcb350d27fe6d51d0ceff24b1457734b2722e53187b5ce` |
+| projects/I_muddy_water/outputs/clearing_dates.json | `e2a903a12c387b768f307353a45675bec81fc04a1aa05332ecf0f5c94b6fa31f` |
+| projects/I_muddy_water/outputs/green_fakes.json | `faa6d31adc4a239826a24f1eb8a4ad7565d4e1e84d0ade3a1fb5b048af3c8951` |
