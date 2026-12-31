@@ -1,0 +1,361 @@
+{
+ "boosted trees, roof": {
+  "cases": 57,
+  "change": -0.4556,
+  "low": -0.514,
+  "high": -0.3957,
+  "needed": -0.0123,
+  "chance": 0.0,
+  "share_lower": 0.98
+ },
+ "same land cover, roof": {
+  "cases": 57,
+  "change": -0.4557,
+  "low": -0.5182,
+  "high": -0.3924,
+  "needed": -0.0164,
+  "chance": 0.0,
+  "share_lower": 0.96
+ },
+ "before anything was built, roof": {
+  "cases": 57,
+  "change": -0.0074,
+  "low": -0.0244,
+  "high": 0.0091,
+  "needed": -0.0104,
+  "chance": 0.1149,
+  "share_lower": 0.51
+ },
+ "boosted trees, 1 to 100 m": {
+  "cases": 57,
+  "change": -0.2399,
+  "low": -0.2862,
+  "high": -0.1946,
+  "needed": -0.01,
+  "chance": 0.0,
+  "share_lower": 0.96
+ },
+ "same land cover, 1 to 100 m": {
+  "cases": 57,
+  "change": -0.2356,
+  "low": -0.2855,
+  "high": -0.1871,
+  "needed": -0.0139,
+  "chance": 0.0,
+  "share_lower": 0.95
+ },
+ "before anything was built, 1 to 100 m": {
+  "cases": 57,
+  "change": -0.0106,
+  "low": -0.0262,
+  "high": 0.004,
+  "needed": -0.0079,
+  "chance": 0.0156,
+  "share_lower": 0.61
+ },
+ "boosted trees, 100 to 250 m": {
+  "cases": 57,
+  "change": -0.1259,
+  "low": -0.1584,
+  "high": -0.0952,
+  "needed": -0.0088,
+  "chance": 0.0,
+  "share_lower": 0.91
+ },
+ "same land cover, 100 to 250 m": {
+  "cases": 57,
+  "change": -0.1212,
+  "low": -0.1549,
+  "high": -0.0897,
+  "needed": -0.012,
+  "chance": 0.0,
+  "share_lower": 0.89
+ },
+ "before anything was built, 100 to 250 m": {
+  "cases": 57,
+  "change": -0.0118,
+  "low": -0.0258,
+  "high": 0.0007,
+  "needed": -0.0059,
+  "chance": 0.0012,
+  "share_lower": 0.63
+ },
+ "boosted trees, 250 to 500 m": {
+  "cases": 57,
+  "change": -0.0638,
+  "low": -0.0836,
+  "high": -0.0455,
+  "needed": -0.0063,
+  "chance": 0.0,
+  "share_lower": 0.88
+ },
+ "same land cover, 250 to 500 m": {
+  "cases": 57,
+  "change": -0.0634,
+  "low": -0.0848,
+  "high": -0.0442,
+  "needed": -0.0083,
+  "chance": 0.0,
+  "share_lower": 0.84
+ },
+ "before anything was built, 250 to 500 m": {
+  "cases": 57,
+  "change": -0.0066,
+  "low": -0.016,
+  "high": 0.0017,
+  "needed": -0.0049,
+  "chance": 0.017,
+  "share_lower": 0.53
+ },
+ "boosted trees, 500 to 1000 m": {
+  "cases": 57,
+  "change": -0.0298,
+  "low": -0.04,
+  "high": -0.0206,
+  "needed": -0.0059,
+  "chance": 0.0,
+  "share_lower": 0.81
+ },
+ "same land cover, 500 to 1000 m": {
+  "cases": 57,
+  "change": -0.0311,
+  "low": -0.0421,
+  "high": -0.0207,
+  "needed": -0.0079,
+  "chance": 0.0,
+  "share_lower": 0.77
+ },
+ "before anything was built, 500 to 1000 m": {
+  "cases": 57,
+  "change": -0.0006,
+  "low": -0.006,
+  "high": 0.0049,
+  "needed": -0.0038,
+  "chance": 0.3436,
+  "share_lower": 0.56
+ },
+ "boosted trees, 1000 to 2000 m": {
+  "cases": 57,
+  "change": -0.0124,
+  "low": -0.021,
+  "high": -0.0049,
+  "needed": -0.0036,
+  "chance": 0.0,
+  "share_lower": 0.68
+ },
+ "same land cover, 1000 to 2000 m": {
+  "cases": 57,
+  "change": -0.0119,
+  "low": -0.0206,
+  "high": -0.0041,
+  "needed": -0.0049,
+  "chance": 0.0,
+  "share_lower": 0.67
+ },
+ "before anything was built, 1000 to 2000 m": {
+  "cases": 57,
+  "change": -0.0018,
+  "low": -0.0051,
+  "high": 0.0017,
+  "needed": -0.0032,
+  "chance": 0.1833,
+  "share_lower": 0.63
+ },
+ "GR1": {
+  "marks": [
+   true,
+   true,
+   true
+  ],
+  "verdict": "pass"
+ },
+ "year by year": {
+  "-7": {
+   "campuses": 1,
+   "rings": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "-6": {
+   "campuses": 8,
+   "rings": [
+    0.009,
+    -0.008,
+    -0.007,
+    -0.009,
+    -0.009,
+    -0.002
+   ]
+  },
+  "-5": {
+   "campuses": 11,
+   "rings": [
+    0.021,
+    0.008,
+    -0.012,
+    -0.021,
+    -0.01,
+    -0.004
+   ]
+  },
+  "-4": {
+   "campuses": 15,
+   "rings": [
+    0.001,
+    0.004,
+    -0.007,
+    -0.012,
+    -0.006,
+    -0.007
+   ]
+  },
+  "-3": {
+   "campuses": 16,
+   "rings": [
+    -0.019,
+    -0.014,
+    -0.025,
+    -0.019,
+    -0.006,
+    -0.003
+   ]
+  },
+  "-2": {
+   "campuses": 20,
+   "rings": [
+    -0.003,
+    -0.001,
+    -0.011,
+    -0.016,
+    -0.008,
+    -0.006
+   ]
+  },
+  "-1": {
+   "campuses": 25,
+   "rings": [
+    -0.018,
+    -0.015,
+    -0.026,
+    -0.025,
+    -0.009,
+    -0.001
+   ]
+  },
+  "0": {
+   "campuses": 30,
+   "rings": [
+    -0.234,
+    -0.149,
+    -0.08,
+    -0.044,
+    -0.015,
+    -0.008
+   ]
+  },
+  "1": {
+   "campuses": 30,
+   "rings": [
+    -0.441,
+    -0.258,
+    -0.103,
+    -0.049,
+    -0.019,
+    -0.004
+   ]
+  },
+  "2": {
+   "campuses": 30,
+   "rings": [
+    -0.471,
+    -0.242,
+    -0.104,
+    -0.056,
+    -0.026,
+    -0.002
+   ]
+  },
+  "3": {
+   "campuses": 29,
+   "rings": [
+    -0.472,
+    -0.223,
+    -0.095,
+    -0.05,
+    -0.025,
+    -0.003
+   ]
+  },
+  "4": {
+   "campuses": 22,
+   "rings": [
+    -0.448,
+    -0.194,
+    -0.077,
+    -0.041,
+    -0.008,
+    -0.003
+   ]
+  },
+  "5": {
+   "campuses": 19,
+   "rings": [
+    -0.469,
+    -0.207,
+    -0.085,
+    -0.045,
+    -0.015,
+    -0.005
+   ]
+  },
+  "6": {
+   "campuses": 15,
+   "rings": [
+    -0.479,
+    -0.216,
+    -0.088,
+    -0.041,
+    -0.023,
+    -0.004
+   ]
+  },
+  "7": {
+   "campuses": 14,
+   "rings": [
+    -0.507,
+    -0.236,
+    -0.08,
+    -0.031,
+    -0.02,
+    0.001
+   ]
+  },
+  "8": {
+   "campuses": 10,
+   "rings": [
+    -0.478,
+    -0.225,
+    -0.083,
+    -0.047,
+    -0.022,
+    -0.004
+   ]
+  },
+  "9": {
+   "campuses": 5,
+   "rings": [
+    -0.432,
+    -0.284,
+    -0.172,
+    -0.111,
+    -0.057,
+    -0.007
+   ]
+  }
+ }
+}

@@ -10,6 +10,7 @@ What can free satellite data see, and does it tell markets anything before the o
 | **Data center promises** | Do images show that a data center will be late before its due date? | Roof check passed on free images: 27 of 30 roofs found, no false alarms on 30 unfinished buildings. The main test has not run |
 | **Clouds over oil hubs** | Are cloudier weeks over oil storage followed by lower oil prices? | Tested once on 2022 to 2026: did not pass. [Result](projects/F_clouds_oil/NOTE.md) |
 | **Muddy water near data centers** | Does clearing land for a data center muddy the pond downstream? | Tested once on 14 ponds: did not pass. [Result](projects/I_muddy_water/NOTE.md) |
+| **Greenery around data centers** | How far around a new data center does greenery fall? | Passed: the loss reaches 500 to 1,000 m from the roofs, at 57 places. Who caused it is not known. [Result](projects/I_muddy_water/NOTE_GREEN.md) |
 | **Pixel position** | How far off are raw satellite frames, and how much does a corrected camera model help? | Started: camera model and tests on made-up data |
 
 **First results (December 2026)**
