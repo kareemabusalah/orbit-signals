@@ -9,7 +9,7 @@ import urllib.error
 import urllib.request
 
 PAGES = "data/datacenters/epoch/pages"
-EXTRA = ["Anthropic Barber Lake", "Anthropic Lake Mariner", "CoreWeave Ellendale ND", "CoreWeave Muskogee OK", "CoreWeave Dalton 1 & 2",
+EXTRA = ["Anthropic Barber Lake", "Anthropic Lake Mariner", "Core42 Lake Mariner", "CoreWeave Ellendale ND", "CoreWeave Muskogee OK", "CoreWeave Dalton 1 & 2",
          "Microsoft-Nebius New Jersey"]  # sites of the main test: outlines only
 
 
