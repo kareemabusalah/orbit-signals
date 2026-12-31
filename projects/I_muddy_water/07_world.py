@@ -6,6 +6,8 @@
     python projects/I_muddy_water/07_world.py land      land series of the campuses with a pond of up to 100 ha within 2 km, to date the clearing
     python projects/I_muddy_water/07_world.py other     colour of the comparison ponds only
     python projects/I_muddy_water/07_world.py noise     what a test on these sites could detect
+    python projects/I_muddy_water/07_world.py down      ponds downstream; refused without outputs/cache/LOCK_MUD2
+    python projects/I_muddy_water/07_world.py score     once. Rules: PROTOCOL.md, the HI2 line
 """
 import importlib.util
 import json
@@ -89,12 +91,22 @@ def near():
     return m
 
 
+def score(m=None):
+    """The scoring of HI1 on the new sites. Same marks, but 10 cases are enough."""
+    m = m or near()
+    v = m.verdict
+    m.verdict = lambda real, fake: v(real, fake) if real else None      # all ponds here are within 2 km: the group "farther" is empty
+    m.score()
+    r = json.loads((m.OUT / "mud_result.json").read_text())["HI1"]
+    print("HI2:", r["cases"], "cases,", "not decided" if r["cases"] < 10 else "pass" if all(r["marks"]) else "fail")
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "sites":
         sites()
-    elif sys.argv[1] == "noise":
-        near().noise()
+    elif sys.argv[1] in ("noise", "score"):
+        {"noise": lambda: near().noise(), "score": score}[sys.argv[1]]()
     else:
         import common
         common.start()
-        {"new": p2.new, "ponds": p2.ponds, "land": land, "other": lambda: near().fetch("other")}[sys.argv[1]]()
+        {"new": p2.new, "ponds": p2.ponds, "land": land, "other": lambda: near().fetch("other"), "down": lambda: near().fetch("down")}[sys.argv[1]]()
