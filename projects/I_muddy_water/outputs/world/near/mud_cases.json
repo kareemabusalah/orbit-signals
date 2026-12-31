@@ -1,0 +1,74 @@
+[
+ {
+  "campus": 10024,
+  "name": "Microsoft",
+  "cleared": "2019-08",
+  "pond_km": 1.29,
+  "pond_ha": 33.6,
+  "change_percent": 14.4
+ },
+ {
+  "campus": 10087,
+  "name": "Google Datacenter",
+  "cleared": "2024-03",
+  "pond_km": 0.28,
+  "pond_ha": 0.3,
+  "change_percent": 1.0
+ },
+ {
+  "campus": 10120,
+  "name": "Amazon Web Services  DUB62",
+  "cleared": "2020-04",
+  "pond_km": 1.72,
+  "pond_ha": 0.6,
+  "change_percent": -0.4
+ },
+ {
+  "campus": 10121,
+  "name": "각 세종",
+  "cleared": "2020-12",
+  "pond_km": 0.52,
+  "pond_ha": 17.4,
+  "change_percent": -6.7
+ },
+ {
+  "campus": 10271,
+  "name": "CPH01",
+  "cleared": "2022-04",
+  "pond_km": 1.6,
+  "pond_ha": 0.6,
+  "change_percent": -4.0
+ },
+ {
+  "campus": 10277,
+  "name": "综合实验楼",
+  "cleared": "2019-11",
+  "pond_km": 0.52,
+  "pond_ha": 0.5,
+  "change_percent": -9.3
+ },
+ {
+  "campus": 10288,
+  "name": "",
+  "cleared": "2023-10",
+  "pond_km": 0.09,
+  "pond_ha": 4.4,
+  "change_percent": 2.4
+ },
+ {
+  "campus": 10305,
+  "name": "成都超算中心",
+  "cleared": "2019-01",
+  "pond_km": 0.54,
+  "pond_ha": 0.6,
+  "change_percent": 12.0
+ },
+ {
+  "campus": 10402,
+  "name": "Digital Realty PAR12",
+  "cleared": "2019-12",
+  "pond_km": 1.72,
+  "pond_ha": 2.0,
+  "change_percent": -3.9
+ }
+]

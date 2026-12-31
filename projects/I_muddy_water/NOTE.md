@@ -39,6 +39,25 @@ Two of the 16 campuses dropped out: their small ponds had too few clear months (
 
 Weak points: clearing months come from models, storm drains are not on the flow map, and red light also holds haze and algae.
 
+## Second try: ponds within 2 km, new sites
+**Result, 30 December 2026: not decided.** The near ponds above pointed up, so ponds within 2 km were tested again at data centers outside the US that the first test had not used (HI2 in PROTOCOL.md, rules published first). 12 sites were usable, 9 had enough clear months, and 10 were needed.
+
+The 9 ponds changed by +0.3% (95% range -4.1 to 5.5). The rise of 4.9% did not come back. All 14 near ponds together average +2.0%, worked out afterwards. Ponds this few cannot show a rise of 5%, so a small effect stays open. A plain difference in differences gives +3.6%, a support vector machine +1.7%, neither near the 6.5 to 7.7% needed.
+
+| Campus | Name on OpenStreetMap | Cleared (model) | Pond, km down | Pond, ha | Change |
+|---|---|---|---|---|---|
+| 10288 | no name on the map | 2023-10 | 0.09 | 4.4 | +2.4% |
+| 10087 | Google Datacenter | 2024-03 | 0.28 | 0.3 | +1.0% |
+| 10121 | 각 세종 | 2020-12 | 0.52 | 17.4 | -6.7% |
+| 10277 | 综合实验楼 | 2019-11 | 0.52 | 0.5 | -9.3% |
+| 10305 | 成都超算中心 | 2019-01 | 0.54 | 0.6 | +12.0% |
+| 10024 | Microsoft | 2019-08 | 1.29 | 33.6 | +14.4% |
+| 10271 | CPH01 | 2022-04 | 1.6 | 0.6 | -4.0% |
+| 10120 | Amazon Web Services  DUB62 | 2020-04 | 1.72 | 0.6 | -0.4% |
+| 10402 | Digital Realty PAR12 | 2019-12 | 1.72 | 2.0 | -3.9% |
+
+The clearing models learned on US sites and were not checked abroad.
+
 ## Sites
 436 US campuses with 5,000 m2 of roof or more in OpenStreetMap. 86 were mostly not built in summer 2017 and are built in 2025. 43 of them have open water within 5 km down the slope that was already there in summer 2017. Some share a pond: 36 separate groups, 27 if only waters up to 100 ha count. Companies of the data center promise test are left out.
 

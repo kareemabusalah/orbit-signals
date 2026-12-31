@@ -1,0 +1,87 @@
+{
+ "HI2": {
+  "cases": 9,
+  "rise_percent": 0.3,
+  "low": -4.1,
+  "high": 5.5,
+  "comparison_mean": 0.3,
+  "needed": 6.6,
+  "chance": 0.4064,
+  "marks": [
+   false,
+   false
+  ],
+  "verdict": "not decided"
+ },
+ "first pond within 2 km": {
+  "cases": 9,
+  "rise_percent": 0.3,
+  "low": -4.1,
+  "high": 5.5,
+  "comparison_mean": 0.3,
+  "needed": 6.6,
+  "chance": 0.4064,
+  "marks": [
+   false,
+   false
+  ],
+  "verdict": "not decided"
+ },
+ "first pond farther than 2 km": null,
+ "difference in differences": {
+  "cases": 9,
+  "rise_percent": 3.6,
+  "low": 0.1,
+  "high": 7.8,
+  "comparison_mean": 1.3,
+  "needed": 7.7,
+  "chance": 0.1932,
+  "marks": [
+   false,
+   false
+  ],
+  "verdict": "not decided"
+ },
+ "support vector machine": {
+  "cases": 9,
+  "rise_percent": 1.7,
+  "low": -1.9,
+  "high": 6.1,
+  "comparison_mean": 0.3,
+  "needed": 6.5,
+  "chance": 0.2708,
+  "marks": [
+   false,
+   false
+  ],
+  "verdict": "not decided"
+ },
+ "all ponds on the way down": {
+  "cases": 9,
+  "rise_percent": 0.3,
+  "low": -4.1,
+  "high": 5.4,
+  "comparison_mean": 0.3,
+  "needed": 6.6,
+  "chance": 0.4129,
+  "marks": [
+   false,
+   false
+  ],
+  "verdict": "not decided"
+ },
+ "fake date, one year too early": {
+  "cases": 8,
+  "rise_percent": 0.5,
+  "low": -1.9,
+  "high": 3.0,
+  "comparison_mean": 0.9,
+  "needed": 6.2,
+  "chance": 0.575,
+  "marks": [
+   false,
+   false
+  ],
+  "verdict": "not decided"
+ }
+}
