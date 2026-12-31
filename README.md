@@ -255,3 +255,16 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/I_muddy_water/outputs/campuses.geojson | `013bacea44f7ee0136fcb350d27fe6d51d0ceff24b1457734b2722e53187b5ce` |
 | projects/I_muddy_water/outputs/clearing_dates.json | `e2a903a12c387b768f307353a45675bec81fc04a1aa05332ecf0f5c94b6fa31f` |
 | projects/I_muddy_water/outputs/green_fakes.json | `faa6d31adc4a239826a24f1eb8a4ad7565d4e1e84d0ade3a1fb5b048af3c8951` |
+
+30 December 2026, 03:45 UTC, ponds within 2 km at new sites (HI2), before their colour was looked at:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `94c20e20b95d5c94df6a0ebad181a82ec9ab6f26d0e99f33b753229594ac5b79` |
+| projects/I_muddy_water/02_ponds.py | `454835ced49b388198178d099a1eafadaa21cd2539003ca510b1d3e590b421c2` |
+| projects/I_muddy_water/03_clearing.py | `c9a270a02c84b7056b6724e0b6f5330056311dd6efac3adec40ae550e2d1060b` |
+| projects/I_muddy_water/06_pond_colour.py | `500c3aac8c9a5c2b4090399e5b94401aca3d8baffbc78812e1eed744cd54e281` |
+| projects/I_muddy_water/07_world.py | `4527480ce220f141f6900aade97164618e4cee9aa5fd4259337fa3eb6e09b689` |
+| projects/I_muddy_water/outputs/world/near/ponds.json | `95afc9ffc44782206a1073006fcd75e59d29c67078f699a9228a93597d179c7e` |
+| projects/I_muddy_water/outputs/world/near/clearing_dates.json | `ccf22842e595e28dbcb96e406144052d106c3187395255392a0aa19fd75cf396` |
+| projects/I_muddy_water/outputs/world/near/pond_noise.json | `695e385fbec73a58eb1ee02d23d7951050e0c3fff6cb731abbfc9100452531f5` |
