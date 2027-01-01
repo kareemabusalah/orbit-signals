@@ -293,3 +293,10 @@ Same day, after widening the search area because the first bay held too few plac
 |---|---|
 | projects/G_data_centers/outputs/hg2_reader1.csv | `bb4fa834059160533d9e84578162fb049902879dd17e99f5c7da09e1c55b4710` |
 | projects/G_data_centers/outputs/hg2_reader2.csv | `8207aec3b4b9569974fe5b19308ff135358ae1893442fd61f9a4a04a28547b93` |
+
+1 January 2027, 05:17 UTC, rules for the live predictions (HG3), before their pictures were ordered:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `0afc1e902b83082e9b4732b286b5c5cb13b743f4ceffde8829816491e1403701` |
+| projects/G_data_centers/15_live.py | `2ae9193eb96799c07db2481285f9c87253dacb5201e5caf933ef32512b62e958` |
