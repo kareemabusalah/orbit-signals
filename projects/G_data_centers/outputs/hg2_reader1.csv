@@ -1,0 +1,45 @@
+picture,answer,why
+01,not_on,Snowy graded ground with no building edges
+02,not_on,Separate patches with bare ground between
+03,not_on,Only the northwest strip is covered
+04,not_on,Pale pad with scattered marks and no shadow
+05,on,Even white surface with sharp straight edges
+06,not_on,Bare field with track crossing the outline
+07,not_on,Snowy disturbed ground with no building visible
+08,on,Complete white roof strips with machine rows
+09,not_on,Small dirt clearing with no building
+10,on,Even bright rectangle with sharp edges
+11,not_on,Bare soil and vegetation inside outline
+12,on,Even white roof with equipment rows beside
+13,on,Bright roof with regular units and shadow
+14,on,Complete roof strips with machine rows between
+15,on,White roof with sharp edges on clear days
+16,not_on,Bare red soil and vegetation only
+17,on,Bright surface covers the whole outline
+18,on,Even white roof with machine rows alongside
+20,not_on,Only northern half covered; rest is ground
+21,on,Even dusty roofs with sharp edges throughout
+22,not_on,Thin faint strips; one building still missing
+23,not_on,Thin incomplete strips with ground between them
+24,on,Continuous white roof with equipment yards beside
+25,not_on,Graded earth with tracks and no building
+26,on,Even white roof visible on two days
+27,on,Even white roof with sharp straight edges
+28,on,White roof with clear shadow along side
+29,not_on,Western part still brown and not covered
+30,on,Dusty even roofs with sharp edges throughout
+31,on,Even grey roof with rows of units
+32,on,Finished bright building with regular machine rows
+33,not_on,Bare dirt lot with trees at edge
+34,on,White roofing advancing over even grey deck
+35,not_on,Bare graded soil with trees beside
+36,not_on,Pale pad with scattered marks and equipment
+37,on,Even bright roof with sharp straight edges
+38,on,Even white roof visible on two days
+39,on,Dark deck and membrane with long shadow
+40,not_on,Dark foundation patches and ground beside finished buildings
+41,on,Roof with regular machine rows across building
+42,not_on,Wide pale pad does not match outline
+43,not_on,Small separate objects and ground inside outline
+44,on,Complete white roof strips with machine rows
+45,on,Complete white roof strips with machine rows

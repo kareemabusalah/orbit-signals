@@ -1,0 +1,45 @@
+picture,answer,why
+01,not_on,Snowy ground with tracks and dark patch
+02,not_on,Separate patches with bare ground between
+03,not_on,Only northwest strip covered; rest bare ground
+04,not_on,Pale concrete pad with scattered dark spots
+05,on,Even white roof with sharp edges
+06,not_on,Open field crossed by a green line
+07,not_on,Snowy uneven ground with tracks; no building
+08,on,Complete white roof strips with machines beside
+09,not_on,Small dirt clearing; no building visible
+10,on,Even white rectangle with sharp straight edges
+11,not_on,Bare soil and vegetation; nothing built
+12,on,Even white roof with machine rows beside
+13,on,Bright roof with regular strips and shadow
+14,on,Complete roof strips with machine rows beside
+15,on,White roof with sharp edges on clear days
+16,not_on,Bare red soil and vegetation
+17,on,Bright roof covers whole outline
+18,on,Even white roof with machine rows alongside
+20,not_on,Only northern half covered; south still ground
+21,on,Dusty even roofs with sharp edges throughout
+22,not_on,Thin slab strips on bare graded ground
+23,not_on,Partial strips with bare ground between
+24,on,Even white roof along whole building
+25,not_on,Graded earth with tracks and soil piles
+26,on,Even white roof with sharp edges
+27,on,Long even white roof with sharp edges
+28,on,White roof with clear shadow alongside
+29,not_on,Patchwork covering; western part still brown
+30,on,Dusty even roofs with sharp edges throughout
+31,on,Even grey surface with sharp edges and machines
+32,on,White roof strips with central machine rows
+33,not_on,Flat bare dirt lot beside trees
+34,not_on,Eastern end still grey and uncovered
+35,not_on,Bare graded soil beside tree patch
+36,not_on,Pale pad with marks inside dark excavation
+37,on,Even bright roof with sharp edges
+38,on,Even white roof on two clear days
+39,not_on,Dark uncovered middle section between roofed parts
+40,not_on,Dark foundation patches on bare ground
+41,on,Roof with regular machine rows and edges
+42,not_on,Pale pad crosses outline; ends are ground
+43,cant_tell,Tiny blurred outline crossing small white objects
+44,on,Complete white roof strips with machines beside
+45,on,Complete white roof strips with machines beside
