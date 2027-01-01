@@ -1,0 +1,150 @@
+{
+ "april_2020": {
+  "Kohl's": {
+   "z": -2.04,
+   "drop_db": -0.34,
+   "month_sd": 0.167,
+   "stores": 75
+  },
+  "Macy's": {
+   "z": -4.08,
+   "drop_db": -1.722,
+   "month_sd": 0.423,
+   "stores": 24
+  },
+  "Best Buy": {
+   "z": -3.1,
+   "drop_db": -0.591,
+   "month_sd": 0.191,
+   "stores": 45
+  },
+  "J.C. Penney": {
+   "z": -1.54,
+   "drop_db": -0.597,
+   "month_sd": 0.388,
+   "stores": 38
+  }
+ },
+ "april_2020_roofs": {
+  "Kohl's": {
+   "z": 0.16,
+   "drop_db": 0.022,
+   "month_sd": 0.138,
+   "stores": 75
+  },
+  "Macy's": {
+   "z": -0.01,
+   "drop_db": -0.001,
+   "month_sd": 0.217,
+   "stores": 24
+  },
+  "Best Buy": {
+   "z": 1.08,
+   "drop_db": 0.181,
+   "month_sd": 0.167,
+   "stores": 45
+  },
+  "J.C. Penney": {
+   "z": 1.13,
+   "drop_db": 0.304,
+   "month_sd": 0.269,
+   "stores": 38
+  }
+ },
+ "sunday": {
+  "Costco": {
+   "db": -1.821,
+   "p": 0.001,
+   "stores": 32,
+   "sundays": 905
+  },
+  "Hobby Lobby": {
+   "db": -0.793,
+   "p": 0.001,
+   "stores": 31,
+   "sundays": 929
+  }
+ },
+ "sunday_roofs": {
+  "Costco": {
+   "db": -0.037,
+   "p": 0.2807,
+   "stores": 32,
+   "sundays": 905
+  },
+  "Hobby Lobby": {
+   "db": 0.006,
+   "p": 0.5175,
+   "stores": 31,
+   "sundays": 929
+  }
+ },
+ "holiday": {
+  "lot": [
+   0.491,
+   0.391
+  ],
+  "lot_minus_roof": [
+   0.573,
+   0.445
+  ]
+ },
+ "closed_for_good": {
+  "stores": 55,
+  "darker": 0.509,
+  "median_db": -0.056
+ },
+ "closed_control": {
+  "stores": 552,
+  "darker": 0.491,
+  "median_db": 0.011
+ },
+ "closed_roofs": {
+  "stores": 55,
+  "darker": 0.4,
+  "median_db": 0.074
+ },
+ "precision": {
+  "Kohl's": {
+   "stores": 75,
+   "noise_db": 0.175
+  },
+  "Macy's": {
+   "stores": 24,
+   "noise_db": 0.268
+  },
+  "Best Buy": {
+   "stores": 45,
+   "noise_db": 0.342
+  },
+  "J.C. Penney": {
+   "stores": 38,
+   "noise_db": 0.258
+  },
+  "Target": {
+   "stores": 142,
+   "noise_db": 0.188
+  },
+  "Home Depot": {
+   "stores": 166,
+   "noise_db": 0.173
+  },
+  "Lowe's": {
+   "stores": 160,
+   "noise_db": 0.148
+  },
+  "Costco": {
+   "stores": 84,
+   "noise_db": 0.162
+  }
+ },
+ "met": {
+  "a": true,
+  "b": true,
+  "c": true,
+  "d": false,
+  "e": false
+ },
+ "passed": false,
+ "pilot_stores_left_out": 36
+}
