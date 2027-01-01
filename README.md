@@ -286,3 +286,10 @@ Same day, after widening the search area because the first bay held too few plac
 | File | SHA-256 |
 |---|---|
 | PROTOCOL.md | `cf9c7a34412c7c39aa1b731857f204ef3ce0e8defa61b4af426e13c4588928f1` |
+
+1 January 2027, 01:59 UTC, answers of the two blind readers for HG2, before they were joined with the places or outcomes:
+
+| File | SHA-256 |
+|---|---|
+| projects/G_data_centers/outputs/hg2_reader1.csv | `bb4fa834059160533d9e84578162fb049902879dd17e99f5c7da09e1c55b4710` |
+| projects/G_data_centers/outputs/hg2_reader2.csv | `8207aec3b4b9569974fe5b19308ff135358ae1893442fd61f9a4a04a28547b93` |
