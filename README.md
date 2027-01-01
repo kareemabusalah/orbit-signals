@@ -268,3 +268,15 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/I_muddy_water/outputs/world/near/ponds.json | `95afc9ffc44782206a1073006fcd75e59d29c67078f699a9228a93597d179c7e` |
 | projects/I_muddy_water/outputs/world/near/clearing_dates.json | `ccf22842e595e28dbcb96e406144052d106c3187395255392a0aa19fd75cf396` |
 | projects/I_muddy_water/outputs/world/near/pond_noise.json | `695e385fbec73a58eb1ee02d23d7951050e0c3fff6cb731abbfc9100452531f5` |
+
+1 January 2027, 01:04 UTC, last rules for the data center promises (HG2), before any picture of a deciding date:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `5e12d0a4237f8a94960a435e54b44ced1634a54926504ce17a1b428cd00ed8be` |
+| projects/G_data_centers/07_planet.py | `1f385ec9a7d23710e41326575e40c7752a241e6f410cf953964c56f9efbfe536` |
+| projects/G_data_centers/13_eye.py | `9490352cda901a16bd3acb5d325d9f519e663a5f6454c3a45d1b3a3b2d10e87e` |
+| projects/G_data_centers/14_hg2.py | `20e5d074afc33c0af13bc4d749883fe8724aa53fd961f9b88c9b6aa92e1a73fc` |
+| projects/G_data_centers/EYE_GUIDE.md | `3e27e5c113b1e986b45924c19dc0eccce110818790645288eb9f96d651d364bd` |
+| projects/G_data_centers/outputs/outlines.geojson | `14678ad9700c89107a9ce05d71626900919268b5c13fa5a50dff7bd5df63dc13` |
+| projects/G_data_centers/outputs/outlines_drawn.geojson | `442e438abba118c53aa28f9cb6e4fcaaadbb6beb14cc5bf959bb27cffaaf494e` |
