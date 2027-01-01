@@ -18,7 +18,9 @@ SITES = {"Childress": (-100.0495, 34.3885, 1.6), "Harwood": (-96.9020, 47.0000, 
          # second look: the first Harwood picture cut the site off, and Dalton 4 is about 2 km from Dalton 1
          "Harwood2": (-96.8507, 46.9729, 1.8), "Dalton4": (-84.9513, 34.7000, 2.4),
          # Jamestown: substation between 26th and 27th Street SE, where 2671 Highway 20 SE must be. Lake Mariner: only to check the outlines of CB-1 and CB-2
-         "Jamestown": (-98.6804, 47.0260, 1.2), "LakeMariner": (-78.6010, 43.3580, 0.9)}
+         "Jamestown": (-98.6804, 47.0260, 1.2), "LakeMariner": (-78.6010, 43.3580, 0.9),
+         # six parcels at Tyndall and Randolph Road, city notice PLN2025-0092. Wenatchee above already covers 624 Urban Industrial Way
+         "MosesLake": (-119.2937, 47.1970, 0.6)}
 
 
 def square(x, y, k):
