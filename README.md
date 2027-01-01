@@ -13,7 +13,7 @@ Each project has its own page with the result on top: click its name. The rules,
 | **[Clouds over oil hubs](https://github.com/kareemabusalah/clouds-over-oil-hubs)** | Are cloudier weeks over oil storage followed by lower oil prices? | Tested once on 2022 to 2026: did not pass. [Result](projects/F_clouds_oil/NOTE.md) |
 | **[Muddy water near data centers](https://github.com/kareemabusalah/greenery-around-data-centers)** | Does clearing land for a data center muddy the pond downstream? | Tested on 14 ponds: did not pass. Again on ponds within 2 km at new sites: not decided, too few. [Result](projects/I_muddy_water/NOTE.md) |
 | **[Greenery around data centers](https://github.com/kareemabusalah/greenery-around-data-centers)** | How far around a new data center does greenery fall? | Passed: the loss reaches 500 to 1,000 m from the roofs, at 57 places. Who caused it is not known. [Result](projects/I_muddy_water/NOTE_GREEN.md) |
-| **Pixel position** | How far off are raw satellite frames, and how much does a corrected camera model help? | Started: camera model and tests on made-up data |
+| **[Pixel position](https://github.com/kareemabusalah/pixel-position-from-lidar)** | How far off are raw satellite frames, and how much does a corrected camera model help? | About one pixel: 3.5 to 4.0 m. One plain shift brings it to 1.8 to 2.5 m, a more flexible correction made it worse. [Result](projects/H_geometry/NOTE.md) |
 
 **First results (December 2026)**
 
