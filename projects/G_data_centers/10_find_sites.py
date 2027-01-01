@@ -16,7 +16,9 @@ DIR = f"{P.CACHE}/sites"
 SITES = {"Childress": (-100.0495, 34.3885, 1.6), "Harwood": (-96.9020, 47.0000, 3.5), "PantherCreek": (-75.8780, 40.8555, 1.5),
          "Wenatchee": (-120.2160, 47.4181, 1.0), "Dalton": (-84.9513, 34.7131, 0.8),
          # second look: the first Harwood picture cut the site off, and Dalton 4 is about 2 km from Dalton 1
-         "Harwood2": (-96.8507, 46.9729, 1.8), "Dalton4": (-84.9513, 34.7000, 2.4)}
+         "Harwood2": (-96.8507, 46.9729, 1.8), "Dalton4": (-84.9513, 34.7000, 2.4),
+         # Jamestown: substation between 26th and 27th Street SE, where 2671 Highway 20 SE must be. Lake Mariner: only to check the outlines of CB-1 and CB-2
+         "Jamestown": (-98.6804, 47.0260, 1.2), "LakeMariner": (-78.6010, 43.3580, 0.9)}
 
 
 def square(x, y, k):
