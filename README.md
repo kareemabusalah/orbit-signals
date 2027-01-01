@@ -300,3 +300,14 @@ Same day, after widening the search area because the first bay held too few plac
 |---|---|
 | PROTOCOL.md | `0afc1e902b83082e9b4732b286b5c5cb13b743f4ceffde8829816491e1403701` |
 | projects/G_data_centers/15_live.py | `2ae9193eb96799c07db2481285f9c87253dacb5201e5caf933ef32512b62e958` |
+
+1 January 2027, 05:26 UTC, rules for the parking lot gate GC1, before any radar value of these stores was read:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `8b6869b299c6dfa902c9c9033c77a93a6925bc44dab9a16983b782a3b948ba24` |
+| projects/C_parking_lots/02_sites.py | `6a6ea295aa197ebff1ef5ef60ee8ec55d20589650caed73c98d01cdf2d8e46b3` |
+| projects/C_parking_lots/03_radar.py | `8baa2b49ce282ac3f18de85bf9f71c4dbc2d0cfe463549eaecbbe82205dd62d5` |
+| projects/C_parking_lots/04_gate.py | `795f8239b9171ad1affc41baee4c6dc0a5d4463993b7a517853dcebddd0a9561` |
+| projects/C_parking_lots/outputs/lots.geojson | `da8d9af4d1db856d0659fc863406accff6d325fa1b77407a5c962a27a099694b` |
+| projects/C_parking_lots/outputs/pilot_stores.json | `b2ade50fa20d90d8143ffdf68b8afa1e4037481c37efd3c0cb2c773a8de0c78a` |
