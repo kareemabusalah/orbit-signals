@@ -311,3 +311,13 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/C_parking_lots/04_gate.py | `795f8239b9171ad1affc41baee4c6dc0a5d4463993b7a517853dcebddd0a9561` |
 | projects/C_parking_lots/outputs/lots.geojson | `da8d9af4d1db856d0659fc863406accff6d325fa1b77407a5c962a27a099694b` |
 | projects/C_parking_lots/outputs/pilot_stores.json | `b2ade50fa20d90d8143ffdf68b8afa1e4037481c37efd3c0cb2c773a8de0c78a` |
+
+1 January 2027, 05:28 UTC, rules for the pixel position test, before its three frames were downloaded:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `81d84a8de18d05b66c54757a5546b9baee108c5cfde9241cd7a6ee7458dacb70` |
+| projects/H_geometry/camera.py | `728b4cdcee311b39a256e4aefeeac8e6fe60af422f8ab5fb1a40eb9c4f3877ac` |
+| projects/H_geometry/01_frames.py | `6a80261d1b42b08148a232619479be652390c303f3c822929f1047ad168acd57` |
+| projects/H_geometry/02_match.py | `b2e1e6b761bdcfe720403ba478e59dbca6dda416b4812569a325026ce84715fd` |
+| projects/H_geometry/03_correct.py | `82fa53a1f70356fc59849c82b5d2e0f6b3d9ffbe72fcf73ca2930bba8a445dae` |
