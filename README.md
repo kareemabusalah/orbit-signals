@@ -2,15 +2,17 @@
 
 What can free satellite data see, and does it tell markets anything before the official numbers do?
 
+Each project has its own page with the result on top: click its name. The rules, the history and the [ledger](https://github.com/kareemabusalah/orbit-signals/tree/ledger) of predictions are kept here.
+
 | Project | Question | Status |
 |---|---|---|
-| **Heat ladder** | Which industrial sites show their heat from orbit, from blast furnaces down to ordinary factories? Do furnace shutdowns show up before companies announce them? | Long stops can be seen: 17 of 21 look cold, against 12% of ordinary periods. How fast a stop shows up is not tested |
-| **Reservoir shadows** | Can the shadow a canyon wall casts on a lake give the water level? | Eleven winters at Lake Powell: level changes to within 1 m |
-| **Parking lots, ten years later** | Funds have counted cars at stores since about 2011. Is anything left in that signal, and when does it reach the price? | Radar sees a lot empty out, but did not pass its check: too noisy to compare two chains. No prices used. [Result](projects/C_parking_lots/NOTE.md) |
-| **Data center promises** | Do images show that a data center will be late before its due date? | Roof check passed on free images: 27 of 30 roofs found, no false alarms on 30 unfinished buildings. Main test: pictures read, score waits for one company's outcome. Nine [live predictions](projects/G_data_centers/NOTE.md) for 2027 are on the ledger |
-| **Clouds over oil hubs** | Are cloudier weeks over oil storage followed by lower oil prices? | Tested once on 2022 to 2026: did not pass. [Result](projects/F_clouds_oil/NOTE.md) |
-| **Muddy water near data centers** | Does clearing land for a data center muddy the pond downstream? | Tested on 14 ponds: did not pass. Again on ponds within 2 km at new sites: not decided, too few. [Result](projects/I_muddy_water/NOTE.md) |
-| **Greenery around data centers** | How far around a new data center does greenery fall? | Passed: the loss reaches 500 to 1,000 m from the roofs, at 57 places. Who caused it is not known. [Result](projects/I_muddy_water/NOTE_GREEN.md) |
+| **[Heat ladder](https://github.com/kareemabusalah/furnace-stops-from-orbit)** | Which industrial sites show their heat from orbit, from blast furnaces down to ordinary factories? Do furnace shutdowns show up before companies announce them? | Long stops can be seen: 17 of 21 look cold, against 12% of ordinary periods. How fast a stop shows up is not tested |
+| **[Reservoir shadows](https://github.com/kareemabusalah/lake-level-from-shadows)** | Can the shadow a canyon wall casts on a lake give the water level? | Eleven winters at Lake Powell: level changes to within 1 m |
+| **[Parking lots, ten years later](https://github.com/kareemabusalah/parking-lots-from-radar)** | Funds have counted cars at stores since about 2011. Is anything left in that signal, and when does it reach the price? | Radar sees a lot empty out, but did not pass its check: too noisy to compare two chains. No prices used. [Result](projects/C_parking_lots/NOTE.md) |
+| **[Data center promises](https://github.com/kareemabusalah/data-center-promises)** | Do images show that a data center will be late before its due date? | Roof check passed on free images: 27 of 30 roofs found, no false alarms on 30 unfinished buildings. Main test: pictures read, score waits for one company's outcome. Nine [live predictions](projects/G_data_centers/NOTE.md) for 2027 are on the ledger |
+| **[Clouds over oil hubs](https://github.com/kareemabusalah/clouds-over-oil-hubs)** | Are cloudier weeks over oil storage followed by lower oil prices? | Tested once on 2022 to 2026: did not pass. [Result](projects/F_clouds_oil/NOTE.md) |
+| **[Muddy water near data centers](https://github.com/kareemabusalah/greenery-around-data-centers)** | Does clearing land for a data center muddy the pond downstream? | Tested on 14 ponds: did not pass. Again on ponds within 2 km at new sites: not decided, too few. [Result](projects/I_muddy_water/NOTE.md) |
+| **[Greenery around data centers](https://github.com/kareemabusalah/greenery-around-data-centers)** | How far around a new data center does greenery fall? | Passed: the loss reaches 500 to 1,000 m from the roofs, at 57 places. Who caused it is not known. [Result](projects/I_muddy_water/NOTE_GREEN.md) |
 | **Pixel position** | How far off are raw satellite frames, and how much does a corrected camera model help? | Started: camera model and tests on made-up data |
 
 **First results (December 2026)**
