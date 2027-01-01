@@ -282,3 +282,14 @@ GC1 is the sensor check: a clear drop in April 2020 at chains that closed, empty
   - **Pass = (a), (d) and (e), and (b) or (c).** As before. If it fails, no sales figure and no price is loaded for project C, and the detection limit is published.
   - **Control:** roofs, which carry no cars, are put through (a), (b) and (d). They have no mark and are reported.
   - **What it can show.** The pilot saw 1.85 dB between open and closed at Costco. In (a) a fall of about 0.2 to 0.3 dB should be visible. (e) is the weak spot: the pilot points to 0.10 dB with 100 lots, and three chains have fewer. Claude's guess: (a) 85%, (b) 90%, (c) 50%, (d) 65%, (e) 35%, so the whole gate about 25%. The 80% given on 24 December was too high for this many lots.
+- 1 January 2027, 05:28 UTC, project H, before the three test frames were downloaded. **Rules for the pixel position test.** Code: `projects/H_geometry/01_frames.py`, `02_match.py`, `03_correct.py`.
+  - **Question.** How far off are raw PlanetScope frames when placed with their own camera file, and what does a correction bring at places it never saw?
+  - **Frames.** Organ Mountains, New Mexico, November 2026, four satellites. Practice: 20261123_174930_83_256e. Test: 20261127_183053_75_253b, 20261127_184823_17_250a, 20261104_184046_23_251d, looking 0.8, 7.2 and 10 degrees to the side.
+  - **Truth.** USGS lidar of 2018, shaded with the sun of each frame, at 74 steep places. Its report states 0.25 m horizontal accuracy (95%). Shifted from NAD83(2011) and NAVD88 to the satellite's system: 1.34 m west, 0.36 m north, heights 24.36 m down.
+  - **Match.** Best shift between frame and shaded terrain within 36 m. It counts if the correlation is 0.5 or more and 0.1 better than the next best place.
+  - **Corrections,** each learned on four fifths of the places and judged on the last fifth: none; one plain shift; the usual six-number adjustment in the image; the frame camera of `camera.py`.
+  - **HP1:** after a plain shift the miss at held-out places is 3.0 m or less (root mean square, both directions together; a pixel is about 3.8 m) in all three frames. Guess: 75%.
+  - **HP2:** the six-number adjustment is better than the plain shift in at least two of three frames, with the whole 95% range above zero. Guess: 30%.
+  - **Needed for a verdict:** 40 good matches per frame. **Control:** with the sun on the wrong side, 5% or fewer of the places may match.
+  - **Seen on the practice frame:** 65 of 74 places match, 0 with the wrong sun. The frame lies 2.3 m to the north; miss 2.7 m as supplied, 1.5 m after a shift, 1.5 m with six numbers, 1.6 m with the camera. One frame camera repeats the supplied camera file only to 17 pixels, because these frames are stitched from strips. So it is used only for small changes.
+  - One place and one month. Not a statement about all frames.

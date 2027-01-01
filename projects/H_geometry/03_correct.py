@@ -1,5 +1,5 @@
 """How far off are raw frames, and how much does a correction help at places it never saw?   Usage: 03_correct.py check | practice | test
-Compared: nothing, one plain shift, and the frame camera of camera.py moved and turned to fit. Each fifth of the area is predicted from the other four."""
+Compared: nothing, one plain shift, a six-number adjustment in the image (the usual fix for such camera files), and the frame camera of camera.py moved and turned to fit. Each fifth of the area is predicted from the other four."""
 import importlib.util
 import json
 import sys
@@ -25,7 +25,7 @@ def local(x, y, z, x0, y0):
 
 
 def copy(where, x0, y0, rows, cols):
-    """The frame camera that best repeats the supplied camera file. Returns it and how well it repeats it, in pixels."""
+    """The frame camera, about 500 km up, that best repeats the supplied camera file. Returns it and how well it repeats it, in pixels."""
     g = np.linspace(-9000, 9000, 9)
     X, Y, Z = (a.ravel() for a in np.meshgrid(x0 + g, y0 + g, [1200., 1800., 2400.]))
     r, c = where(X, Y, Z)
@@ -40,8 +40,9 @@ def copy(where, x0, y0, rows, cols):
     for k in np.linspace(-np.pi, np.pi, 24, endpoint=False):
         b = start.copy()
         b[5] = k
-        b[3:5] = 0
-        q = least_squares(lambda u: (project(b + scale * u, G) - I).ravel(), np.zeros(7), method="lm", max_nfev=400)
+        b[3:6] = least_squares(lambda u: (project(np.r_[b[:3], b[3:6] + u, b[6]], G) - I).ravel() / 1e3, np.zeros(3), method="lm").x + b[3:6]      # first aim at the scene
+        # the satellite stays within about 30 km of 500 km up: without that, the best fit to a stitched frame is a nonsense camera 81 km up
+        q = least_squares(lambda u: np.r_[(project(b + scale * u, G) - I).ravel(), np.array([.5, .5, .33]) * u[:3] * len(G) ** .5], np.zeros(7), method="lm", max_nfev=400)
         if best is None or q.cost < best[0]:
             best = q.cost, b + scale * q.x
     return best[1], float(np.sqrt((((project(best[1], G) - I)) ** 2).sum(1).mean()))
@@ -61,14 +62,16 @@ def compare(where, rows, cols, A):
     G = local(x, y, z, x0, y0)
     pix = lambda a, b: np.column_stack(where(a, b, z))[:, ::-1]                        # column, row by the supplied camera file
     here, seen = pix(x, y), pix(x + e, y + n)                                          # where the place should be, and where the frame shows it
-    k, out = folds(x, y), {"none": np.column_stack([e, n]), "shift": np.zeros((len(x), 2)), "camera": np.zeros((len(x), 2))}
+    k, out = folds(x, y), {"none": np.column_stack([e, n]), "shift": np.zeros((len(x), 2)), "six": np.zeros((len(x), 2)), "camera": np.zeros((len(x), 2))}
     for f in range(5):
         a, b = k != f, k == f
         out["shift"][b] = np.column_stack([e, n])[b] - [np.median(e[a]), np.median(n[a])]
+        D = np.column_stack([np.ones(len(x)), here / 1e3])
+        six = np.linalg.lstsq(D[a], (seen - here)[a], rcond=None)[0]
         new, _ = fit(G[a], project(cam, G[a]) + seen[a] - here[a], cam, SIGMA, .7)     # only the change of the camera is used, so its repeat error drops out
-        left = seen[b] - here[b] - (project(new, G[b]) - project(cam, G[b]))
         J = np.stack([(pix(x + 10, y) - here)[b], (pix(x, y + 10) - here)[b]], 2) / 10
-        out["camera"][b] = np.linalg.solve(J, left[..., None])[..., 0]
+        for name, moved in (("six", D[b] @ six), ("camera", project(new, G[b]) - project(cam, G[b]))):
+            out[name][b] = np.linalg.solve(J, ((seen - here)[b] - moved)[..., None])[..., 0]
     return out, repeat
 
 
@@ -85,12 +88,13 @@ def run(scene):
         rows, cols = d.shape
     out, repeat = compare(look.where, rows, cols, A[good(A)][:, :5])
     r = np.random.default_rng(1)
-    gain = []
+    gain = {"six": [], "camera": []}
     for _ in range(2000):
         i = r.integers(0, len(out["shift"]), len(out["shift"]))
-        gain.append(rms(out["shift"][i]) - rms(out["camera"][i]))
+        for g in gain:
+            gain[g].append(rms(out["shift"][i]) - rms(out[g][i]))
     return dict(chips=len(A), good=int(good(A).sum()), good_wrong_sun=int(good(W).sum()), median_east=round(float(np.median(out["none"][:, 0])), 2), median_north=round(float(np.median(out["none"][:, 1])), 2),
-                rms_m={k: round(rms(v), 2) for k, v in out.items()}, camera_better_than_shift_m=[round(float(v), 2) for v in np.quantile(gain, [.025, .5, .975])], camera_repeats_file_px=round(repeat, 2))
+                rms_m={k: round(rms(v), 2) for k, v in out.items()}, better_than_shift_m={g: [round(float(v), 2) for v in np.quantile(gain[g], [.025, .5, .975])] for g in gain}, camera_repeats_file_px=round(repeat, 2))
 
 
 def check():
@@ -108,6 +112,7 @@ def check():
     move = np.linalg.solve(J, (project(wrong, G) - project(true, G))[..., None])[..., 0] + r.normal(0, .3, (60, 2))
     out, repeat = compare(where, 5304, 8880, np.column_stack([x, y, z, move]))
     print("made-up frame:", {k: round(rms(v), 2) for k, v in out.items()}, "repeat", round(repeat, 3))
+    assert abs(copy(where, 0, 0, 5304, 8880)[0][2] / true[2] - 1) < .02      # the height comes out right too
     assert repeat < .05 and rms(out["camera"]) < .8 and rms(out["shift"]) > 1.5
 
 

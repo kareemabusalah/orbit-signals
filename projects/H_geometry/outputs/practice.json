@@ -1,0 +1,28 @@
+{
+ "20261123_174930_83_256e": {
+  "chips": 74,
+  "good": 65,
+  "good_wrong_sun": 0,
+  "median_east": 0.04,
+  "median_north": 2.32,
+  "rms_m": {
+   "none": 2.73,
+   "shift": 1.54,
+   "six": 1.51,
+   "camera": 1.6
+  },
+  "better_than_shift_m": {
+   "six": [
+    -0.09,
+    0.03,
+    0.15
+   ],
+   "camera": [
+    -0.12,
+    -0.06,
+    0.01
+   ]
+  },
+  "camera_repeats_file_px": 17.5
+ }
+}
