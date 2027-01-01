@@ -81,4 +81,31 @@ By the marks set for the agents (85% in each group), his reading would not pass.
 
 **What it means.** The agents' good score does not show that the pictures are easy. Telling a finished pad from a roof is the hard part, and one person with a one-page guide often got it wrong. If a pad is read as a roof, a late building looks on schedule. He used a shortened guide, and this is one person, so it says little about trained readers.
 
+## The main test (HG2): read, not scored yet, 1 January 2027
+
+Two blind readers judged pictures from about six months before the due dates of 17 past promises, mixed with 24 known buildings. Their answers are public: `outputs/hg2_reader1.csv`, `hg2_reader2.csv`.
+
+- Known buildings: both right on 23 of 24. The miss is Meta Prometheus 20 again.
+- Promise pictures: they agree on 17 of 20. Which buildings the other three are was not looked at.
+- **Not scored,** because IREN has not said whether Horizons 2 to 4 were delivered in 2026. The rule was published before any picture was opened.
+- It may end without a verdict: 11 late cases are left and 10 readable ones are needed.
+
+## Live predictions (HG3), 1 January 2027
+
+Nine buildings with a standing promise for the first half of 2027. Two blind readers, all 12 known buildings right. The chance of "late" follows from the roof by a rule set beforehand. The simple guess is 60% for every building. Rows G-01 to G-09 on the `ledger` branch.
+
+| Building | Promise | Roof | Chance of late |
+|---|---|---|---|
+| IREN Childress Horizon 2, 3 and 4 | end of February | on | 45% each |
+| Cipher Barber Lake Phase I, all halls | end of March | on | 45% |
+| TeraWulf Lake Mariner CB-5 | end of March | readers disagree | 60% |
+| Core Scientific Pecos | end of June | on | 45% |
+| Galaxy Helios Phase II | end of June | not finished | 80% |
+| Hut 8 River Bend | end of June | not finished | 80% |
+| Cipher Stingray | end of June | not finished | 80% |
+
+- At the last three, most of the building is covered and one end is still open. By the guide that counts as not finished. So 80% may be too high there.
+- A late building here is one that misses the newest date the company gave, in the company's own words. It is not a judgement about the company.
+- Nine cases at seven places prove little.
+
 Imagery used for the measurements: Planet Team (2026). Planet Application Program Interface: In Space for Life on Earth. San Francisco, CA. https://api.planet.com. No Planet image is in this repository.
