@@ -20,7 +20,10 @@ SITES = {"Childress": (-100.0495, 34.3885, 1.6), "Harwood": (-96.9020, 47.0000, 
          # Jamestown: substation between 26th and 27th Street SE, where 2671 Highway 20 SE must be. Lake Mariner: only to check the outlines of CB-1 and CB-2
          "Jamestown": (-98.6804, 47.0260, 1.2), "LakeMariner": (-78.6010, 43.3580, 0.9),
          # six parcels at Tyndall and Randolph Road, city notice PLN2025-0092. Wenatchee above already covers 624 Urban Industrial Way
-         "MosesLake": (-119.2937, 47.1970, 0.6)}
+         "MosesLake": (-119.2937, 47.1970, 0.6),
+         # buildings with a standing date in the first half of 2027 (HG3): company site data (River Bend), permit registers and a directory (the rest), so wide boxes
+         "Helios": (-100.8715, 33.7780, 3.0), "RiverBend": (-91.2995, 30.7279, 2.2), "Pecos": (-103.8008, 31.5335, 2.0),
+         "BlackPearl": (-103.0726, 31.6895, 2.5), "Stingray": (-102.9889, 32.3676, 2.0)}
 
 
 def square(x, y, k):
