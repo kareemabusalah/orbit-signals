@@ -280,3 +280,9 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/G_data_centers/EYE_GUIDE.md | `3e27e5c113b1e986b45924c19dc0eccce110818790645288eb9f96d651d364bd` |
 | projects/G_data_centers/outputs/outlines.geojson | `14678ad9700c89107a9ce05d71626900919268b5c13fa5a50dff7bd5df63dc13` |
 | projects/G_data_centers/outputs/outlines_drawn.geojson | `442e438abba118c53aa28f9cb6e4fcaaadbb6beb14cc5bf959bb27cffaaf494e` |
+
+1 January 2027, 01:08 UTC, additions to the last rules for HG2, before any picture of a deciding date was opened:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `cf9c7a34412c7c39aa1b731857f204ef3ce0e8defa61b4af426e13c4588928f1` |
