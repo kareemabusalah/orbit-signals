@@ -49,7 +49,7 @@ Abilene: 1 of 4 roofs found. The free rule found 2 of 4. The free rule was run o
 ## Step HG1-E: the same check with Planet pictures read by eye. Passed, 30 December 2026
 
 Rules and code public before a picture was ordered (fingerprint on the ledger branch), answers public before scoring. Scored once.
-The 60 buildings of HG1, never seen in a Planet picture before. Two Claude agents read numbered pictures. An answer counts only if both agree.
+The 60 buildings of HG1, never seen in a Planet picture before. Two AI readers judged numbered pictures. An answer counts only if both agree.
 
 | Group | Both agree and right | Needed | Reader 1 | Reader 2 | Free-image rule, same buildings |
 |---|---|---|---|---|---|
@@ -65,21 +65,21 @@ The 60 buildings of HG1, never seen in a Planet picture before. Two Claude agent
 
 ### A person reads the same 60 pictures, 30 December 2026
 
-Kareem read them after the scoring, knowing the totals but not which pictures were missed. His answers were committed before they were compared. This is an extra check. It does not change the result above.
+I read them after the scoring. I knew the totals but not which pictures were missed, and I committed my answers before comparing them. This is an extra check. It does not change the result above.
 
-| Group | Kareem right | Both agents agree and right |
+| Group | I was right | Both AI readers agree and right |
 |---|---|---|
 | Roof on, 30 | 29 (97%) | 29 |
 | No roof yet, 30 | **17 (57%)** | 28 |
 
-By the marks set for the agents (85% in each group), his reading would not pass. He gave the agents' joint answer on 46 of 60.
+By the marks set for the AI readers (85% in each group), my reading would not pass. I gave their joint answer on 46 of 60.
 
-- **Eight pictures without a roof read as "on".** Seven are flat pads or foundations. On the eighth, part of the building is covered. A smooth pale pad with straight edges looks much like a roof at 3 m. The agents named the missing shadow as their reason on several of these.
-- **Three "can't tell" and two left blank** (11 and 52) count as wrong. Picture 54 had no button pressed; his note, written before the comparison, says "no roof", and it is counted as "not on". Without it he has 16.
-- **Picture 40** (Meta Prometheus 20) was read as "not on" by him and by both agents. Epoch AI says the roof is complete. Only one of its three days is clear. Not settled.
-- **Picture 52 has the wrong outline, as he noticed.** Epoch AI's outline for Microsoft Fairwater Wisconsin 3 does not fit the pad in the picture of September 2025. Epoch AI says that part of the site was redesigned in 2026, so the outline is probably the newer plan. No roof is seen either way. The score stays; without this building the agents have 27 of 29.
+- **Eight pictures without a roof read as "on".** Seven are flat pads or foundations. On the eighth, part of the building is covered. A smooth pale pad with straight edges looks much like a roof at 3 m. The AI readers named the missing shadow as their reason on several of these.
+- **Three "can't tell" and two left blank** (11 and 52) count as wrong. Picture 54 had no button pressed; my note, written before the comparison, says "no roof", so I count it as "not on". Without it I have 16.
+- **Picture 40** (Meta Prometheus 20) was read as "not on" by me and by both AI readers. Epoch AI says the roof is complete. Only one of its three days is clear. Not settled.
+- **Picture 52 has the wrong outline, as I noticed.** Epoch AI's outline for Microsoft Fairwater Wisconsin 3 does not fit the pad in the picture of September 2025. Epoch AI says that part of the site was redesigned in 2026, so the outline is probably the newer plan. No roof is seen either way. The score stays; without this building the AI readers have 27 of 29.
 
-**What it means.** The agents' good score does not show that the pictures are easy. Telling a finished pad from a roof is the hard part, and one person with a one-page guide often got it wrong. If a pad is read as a roof, a late building looks on schedule. He used a shortened guide, and this is one person, so it says little about trained readers.
+**What it means.** The good AI score does not show that the pictures are easy. Telling a finished pad from a roof is the hard part, and one person with a one-page guide often got it wrong. If a pad is read as a roof, a late building looks on schedule. I used a shortened guide, and I am one person, so it says little about trained readers.
 
 ## The main test (HG2): read, not scored yet, 1 January 2027
 

@@ -1,6 +1,6 @@
 # Long furnace stops, seen from orbit (HA12)
 
-Run once on 30 December 2026. The rules were in `PROTOCOL.md` and on the ledger before any heat image of these plants was opened.
+I ran this once, on 30 December 2026. The rules were in `PROTOCOL.md` and on the ledger before I opened any heat image of these plants.
 
 **Question.** When documents say a blast furnace stopped for 90 days or more, does its heat go away in free satellite images?
 
@@ -24,8 +24,8 @@ Run once on 30 December 2026. The rules were in `PROTOCOL.md` and on the ledger 
 
 ## The four misses
 
-- **Granite City A, 2020:** heat in 18 of 33 images. Its outline is 4 m from furnace B, which kept running. Most of these images have only one or two hot pixels, so spill-over from B is likely. It was not tested.
-- **Indiana Harbor 3, from Dec 2019:** 4 of 16. Heat on 22 December, twice in early January and once on 15 March. The cause is not known.
+- **Granite City A, 2020:** heat in 18 of 33 images. Its outline is 4 m from furnace B, which kept running. Most of these images have only one or two hot pixels, so spill-over from B is likely. I have not tested that.
+- **Indiana Harbor 3, from Dec 2019:** 4 of 16. Heat on 22 December, twice in early January and once on 15 March. I do not know why.
 - **Port Talbot 5, 2018:** 2 of 7. The outline is a box on a map point and could not be checked on a photo.
 - **Gent B, 2020:** 1 of 8. With so few images, one is enough to miss.
 
@@ -34,10 +34,10 @@ Run once on 30 December 2026. The rules were in `PROTOCOL.md` and on the ledger 
 - **Two of the 17 say nothing.** IJmuiden 6 and Kure 2 hardly ever show heat, running or not. They count as found, and their other years count against the test. Without them: 15 of 19 found, 3% of the other years called cold (worked out after the result).
 - **A cold furnace is not proof of a stop.** Running furnaces show heat in anything from 1% to 94% of clear images. In Cleveland a few cold images in a row mean something. At Chiba or IJmuiden they do not.
 - **These are known, long, reported stops.** The test does not say how fast a stop could be noticed, nor how many false alarms a live watch would give.
-- **The test was written by Claude, who knew the stop dates.** The outlines were drawn by agents that were not given them, but some saw stop dates by accident in search results.
+- **The stop dates were known when the test was written.** The outlines were drawn without them, but some dates turned up by accident in search results.
 - **Some places are inferred.** Dunkirk's numbers come from a photo caption and from size. Great Lakes B2, Kokura 2 and Kure 2 are each read as two places together. Port Talbot and Dabrowa are boxes on OpenStreetMap points. Without all of these: 10 of 13 found, 12% called cold, gap 65 points (worked out after the result).
 - **9 of 30 documented stops were left out** because the furnace could not be placed: Hamilton, Taranto, Krakow, Dunaujvaros, Monclova.
-- Not every page behind a stop date was opened by the main session.
+- Not every page behind a stop date was opened a second time.
 
 ## Files
 

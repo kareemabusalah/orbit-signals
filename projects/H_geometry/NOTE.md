@@ -21,16 +21,16 @@ Misses are root mean square, east and north together, at places the correction d
 | HP2, six numbers better than a shift | in two of three | in none; worse in all three | **no** |
 | Control, sun on the wrong side | 5% or fewer match | 0 of 74 in every frame | yes |
 
-- All four frames lie north of the lidar, by 2.3 to 3.6 m. East to west they are within 0.6 m. The cause is not known. If the two sides count pixels from the corner and from the middle, half a pixel (1.9 m) of it would be bookkeeping; this was not settled.
+- All four frames lie north of the lidar, by 2.3 to 3.6 m. East to west they are within 0.6 m. I do not know why. If the two sides count pixels from the corner and from the middle, half a pixel (1.9 m) of it would be bookkeeping. I have not settled this.
 - No clear link with the side look: the frame at 10° is no worse than the one at 0.8°. Three frames cannot show more.
 - The frame camera repeats Planet's own camera file only to 10 to 17 pixels, because these frames are stitched from strips. It was used for small changes only.
 
-**Looked at after the result.** In the 7.2° frame the offset to the north goes 3.8, 4.1, 0.9, 1.6, 2.7, 4.3 m from top to bottom. It jumps by 3 m and then grows again. A smooth correction cannot follow a jump. That could be a seam between strips, which was not tested.
+**Looked at after the result.** In the 7.2° frame the offset to the north goes 3.8, 4.1, 0.9, 1.6, 2.7, 4.3 m from top to bottom. It jumps by 3 m and then grows again. A smooth correction cannot follow a jump. That could be a seam between strips. I have not tested it.
 
 **Limits**
 - One mountain range, one month, four frames.
 - The miss includes the error of the matching itself and of the lidar (0.25 m). So the frames may be a little better than these numbers.
 - Steep places only. Flat ground gives the matching nothing to hold on to.
-- These are raw (basic) frames placed with their supplied camera file. Planet's finished map products were not tested.
+- These are raw (basic) frames placed with their supplied camera file. I did not test Planet's finished map products.
 
 **Steps:** `01_frames.py`, `02_match.py`, `03_correct.py`, `04_figure.py`. Lidar: USGS 3DEP. Image © Planet Labs PBC 2026, used through its education and research program; no image is shared here.

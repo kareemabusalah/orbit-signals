@@ -2,13 +2,13 @@
 
 **Question.** Can the shadow of a canyon wall on the water tell how much a lake has risen or fallen, without looking at the gauge?
 
-**Answer.** Yes, at Lake Powell in winter. The change in level between two images was off by **0.98 m** (root mean square) over a range of 30 m. The mark set beforehand was 2.0 m. All three tests passed, after one rule had to be added on the way (below).
+**Answer.** Yes, at Lake Powell in winter. The change in level between two images was off by **0.98 m** (root mean square) over a range of 30 m. I had set the mark at 2.0 m. All three tests passed, after I added one rule on the way (below).
 
 ![Eleven winters of shadow levels](outputs/series.png)
 
 ## Score
 
-Rules in `PROTOCOL.md`. The levels were published with fingerprints before they were compared with the gauge, and scored once. The 40 images not seen before decide.
+Rules in `PROTOCOL.md`. I published the levels with fingerprints before I compared them with the gauge, and scored them once. The 40 images not seen before decide.
 
 | Test | Needed | 40 unseen images | All 43 |
 |---|---|---|---|
@@ -29,10 +29,10 @@ The series first stopped at its own alignment check: two ways of lining up the i
 
 ## What is wrong with it
 
-- **The level itself is too low by 2.4 m.** Changes are good, absolute heights are not. The cause is not known. Without a gauge reading to correct it, the method gives changes only.
+- **The level itself is too low by 2.4 m.** You can use the changes but not the absolute heights. I do not know the cause. Without a gauge reading to correct it, the method gives changes only.
 - **Changes come out about 4% too large.** The slope against the gauge is 1.043, with a standard error of 0.011. Over 30 m that is a little more than 1 m. The view angle of the satellite could explain part of it (up to about 0.4 m, a planning estimate). It was not corrected.
 - **Eight images could not be used.** Four had snow. In four the shadow was too faint: 13, 18 and 23 December 2020 and 28 December 2023.
-- **One lake, one season.** Only places with a tall wall over wide water work, and only with a low winter sun. Nothing here says it works elsewhere.
+- **One lake, one season.** Only places with a tall wall over wide water work, and only with a low winter sun. I have not shown that it works elsewhere.
 - **Images from the same winter are not independent.** There are 11 winters, so the sample is smaller than 32 sounds.
 
 ## Checks

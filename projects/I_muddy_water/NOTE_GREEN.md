@@ -1,6 +1,6 @@
 # How far around a new data center does the greenery go?
 
-**Result, 30 December 2026: passed.** Rules were published first (GR1 in PROTOCOL.md) and the land was scored once.
+**Result, 30 December 2026: passed.** I published the rules first (GR1 in PROTOCOL.md) and scored the land once.
 
 Between 500 and 1,000 m from the roofs, summer NDVI fell by 0.030 more than on land that looked the same far from any data center (57 cases, 86 US campuses, 95% range -0.040 to -0.021). The mark was -0.02, and lower than 95% of draws with fake data centers (-0.006). From 2013-14 to 2015-16, before any was built, the same ring did not change (-0.001).
 
@@ -49,7 +49,7 @@ Within 1 km, 55 ha more per case than at the rate 3 to 6 km away (44 to 66). 55%
 Ten small US sites that were not part of this (GR4) lost less: 12 ha extra (2 to 28), 4 in the middle. The campuses above were found on a map by their large roofs, so they lean towards big projects. This counts all clearing, whoever did it.
 
 ## Compared with places where a data center was planned and dropped (2 January 2027)
-**Passed.** The same ring, 500 to 1,000 m out, around 139 places where a project was cancelled or suspended (132 cases): **-0.001, against -0.030 around built data centers.** Gap -0.029 (95% range -0.039 to -0.018). Rules were published first (GR2 in PROTOCOL.md).
+**Passed.** The same ring, 500 to 1,000 m out, around 139 places where a project was cancelled or suspended (132 cases): **-0.001, against -0.030 around built data centers.** Gap -0.029 (95% range -0.039 to -0.018). I published the rules first (GR2 in PROTOCOL.md).
 
 | Land already developed in 2016, within 2 km | Built | Dropped |
 |---|---|---|
@@ -60,10 +60,10 @@ Ten small US sites that were not part of this (GR4) lost less: 12 ha extra (2 to
 
 Before anything was built, the two groups did not differ (-0.002, range -0.008 to 0.005).
 
-So the loss comes with the data center and not only with the kind of place. It still does not say that each plot was cleared because of one. Most dropped projects date from 2024 on, and a place that could be offered then had to be still empty, so the gap may be somewhat too large.
+So the kind of place alone does not explain the loss. I still cannot say that each plot was cleared because of a data center. Most dropped projects date from 2024 on, and a place that could be offered then had to be still empty, so the gap may be somewhat too large.
 
 ## What stands there now?
-77 plots in this ring that lost their green, drawn by area, looked at in photos and in summer 2026 (one reader, Claude, not blind):
+77 plots in this ring that lost their green, drawn by area, looked at in photos and in summer 2026 (one AI reader, not blind):
 
 | Now | Share of the land |
 |---|---|
