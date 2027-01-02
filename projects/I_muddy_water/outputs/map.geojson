@@ -1,0 +1,1525 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.44548,
+     38.99667
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "STACK NVA01A",
+    "Roof, ha": 48.9,
+    "Open land before, ha within 1 km": 160,
+    "Gone by 2026, ha": 99,
+    "More than land 3 to 6 km away, ha": 77,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.75888,
+     40.06073
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "NAO 1/NAO 2",
+    "Roof, ha": 39.0,
+    "Open land before, ha within 1 km": 313,
+    "Gone by 2026, ha": 195,
+    "More than land 3 to 6 km away, ha": 165,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.24421,
+     37.483
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Meta Henrico Data Center",
+    "Roof, ha": 35.7,
+    "Open land before, ha within 1 km": 287,
+    "Gone by 2026, ha": 162,
+    "More than land 3 to 6 km away, ha": 156,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.88696,
+     44.29872
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Meta",
+    "Roof, ha": 25.8,
+    "Open land before, ha within 1 km": 259,
+    "Gone by 2026, ha": 129,
+    "More than land 3 to 6 km away, ha": 122,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.93549,
+     45.55526
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "NTT RagingWire DC - Hillsboro",
+    "Roof, ha": 23.5,
+    "Open land before, ha within 1 km": 243,
+    "Gone by 2026, ha": 131,
+    "More than land 3 to 6 km away, ha": 124,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.74904,
+     40.09831
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services  CMH50",
+    "Roof, ha": 16.8,
+    "Open land before, ha within 1 km": 267,
+    "Gone by 2026, ha": 144,
+    "More than land 3 to 6 km away, ha": 113,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.52503,
+     38.94514
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon IAD-62",
+    "Roof, ha": 14.1,
+    "Open land before, ha within 1 km": 248,
+    "Gone by 2026, ha": 126,
+    "More than land 3 to 6 km away, ha": 84,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.46934,
+     41.69005
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 13.7,
+    "Open land before, ha within 1 km": 288,
+    "Gone by 2026, ha": 134,
+    "More than land 3 to 6 km away, ha": 131,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56123,
+     39.07258
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Microsoft Leesburg Building 1",
+    "Roof, ha": 12.7,
+    "Open land before, ha within 1 km": 273,
+    "Gone by 2026, ha": 63,
+    "More than land 3 to 6 km away, ha": 47,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.61844,
+     33.72965
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Douglasville 1",
+    "Roof, ha": 12.3,
+    "Open land before, ha within 1 km": 294,
+    "Gone by 2026, ha": 95,
+    "More than land 3 to 6 km away, ha": 59,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.42126,
+     38.98178
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Centersquare IAD2-A",
+    "Roof, ha": 12.2,
+    "Open land before, ha within 1 km": 160,
+    "Gone by 2026, ha": 47,
+    "More than land 3 to 6 km away, ha": 26,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.5555,
+     38.9492
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon IAD-125",
+    "Roof, ha": 12.1,
+    "Open land before, ha within 1 km": 251,
+    "Gone by 2026, ha": 103,
+    "More than land 3 to 6 km away, ha": 69,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.53466,
+     38.74537
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "COPT DC-6",
+    "Roof, ha": 11.3,
+    "Open land before, ha within 1 km": 226,
+    "Gone by 2026, ha": 98,
+    "More than land 3 to 6 km away, ha": 77,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.51486,
+     38.75707
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "QTS Manassas DC5",
+    "Roof, ha": 10.8,
+    "Open land before, ha within 1 km": 249,
+    "Gone by 2026, ha": 117,
+    "More than land 3 to 6 km away, ha": 90,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.54137,
+     39.05338
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Google Leesburg Building 1",
+    "Roof, ha": 10.2,
+    "Open land before, ha within 1 km": 286,
+    "Gone by 2026, ha": 74,
+    "More than land 3 to 6 km away, ha": 53,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.14995,
+     41.13563
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Google",
+    "Roof, ha": 9.7,
+    "Open land before, ha within 1 km": 278,
+    "Gone by 2026, ha": 169,
+    "More than land 3 to 6 km away, ha": 124,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.36407,
+     45.79845
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services",
+    "Roof, ha": 8.3,
+    "Open land before, ha within 1 km": 258,
+    "Gone by 2026, ha": 81,
+    "More than land 3 to 6 km away, ha": 78,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.32042,
+     45.90328
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services",
+    "Roof, ha": 8.2,
+    "Open land before, ha within 1 km": 295,
+    "Gone by 2026, ha": 78,
+    "More than land 3 to 6 km away, ha": 57,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.60632,
+     45.8467
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services",
+    "Roof, ha": 8.1,
+    "Open land before, ha within 1 km": 313,
+    "Gone by 2026, ha": 93,
+    "More than land 3 to 6 km away, ha": 86,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.22937,
+     45.92058
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services",
+    "Roof, ha": 8.1,
+    "Open land before, ha within 1 km": 264,
+    "Gone by 2026, ha": 38,
+    "More than land 3 to 6 km away, ha": 34,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58483,
+     38.77661
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Google Mango Farm Building 1",
+    "Roof, ha": 8.1,
+    "Open land before, ha within 1 km": 269,
+    "Gone by 2026, ha": 80,
+    "More than land 3 to 6 km away, ha": 55,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.60512,
+     45.86048
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services",
+    "Roof, ha": 8.0,
+    "Open land before, ha within 1 km": 304,
+    "Gone by 2026, ha": 67,
+    "More than land 3 to 6 km away, ha": 61,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.69135,
+     45.83704
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services",
+    "Roof, ha": 7.9,
+    "Open land before, ha within 1 km": 221,
+    "Gone by 2026, ha": 54,
+    "More than land 3 to 6 km away, ha": 47,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.26864,
+     45.81001
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services",
+    "Roof, ha": 7.9,
+    "Open land before, ha within 1 km": 258,
+    "Gone by 2026, ha": 117,
+    "More than land 3 to 6 km away, ha": 110,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.63416,
+     45.81932
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services",
+    "Roof, ha": 7.9,
+    "Open land before, ha within 1 km": 308,
+    "Gone by 2026, ha": 49,
+    "More than land 3 to 6 km away, ha": 31,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.50074,
+     38.95755
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon IAD-120",
+    "Roof, ha": 7.9,
+    "Open land before, ha within 1 km": 241,
+    "Gone by 2026, ha": 111,
+    "More than land 3 to 6 km away, ha": 72,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.51899,
+     38.74728
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon IAD-105",
+    "Roof, ha": 7.9,
+    "Open land before, ha within 1 km": 250,
+    "Gone by 2026, ha": 113,
+    "More than land 3 to 6 km away, ha": 92,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.12494,
+     40.01977
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services",
+    "Roof, ha": 7.6,
+    "Open land before, ha within 1 km": 124,
+    "Gone by 2026, ha": 49,
+    "More than land 3 to 6 km away, ha": 27,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.60453,
+     33.76151
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Atlanta III",
+    "Roof, ha": 7.1,
+    "Open land before, ha within 1 km": 257,
+    "Gone by 2026, ha": 173,
+    "More than land 3 to 6 km away, ha": 155,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.20971,
+     47.41825
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Microsoft EAT02",
+    "Roof, ha": 6.7,
+    "Open land before, ha within 1 km": 295,
+    "Gone by 2026, ha": 139,
+    "More than land 3 to 6 km away, ha": 127,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -116.27033,
+     43.46326
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 6.4,
+    "Open land before, ha within 1 km": 313,
+    "Gone by 2026, ha": 113,
+    "More than land 3 to 6 km away, ha": 102,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.42589,
+     38.92352
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Menlo Digital MD-VA1",
+    "Roof, ha": 6.2,
+    "Open land before, ha within 1 km": 164,
+    "Gone by 2026, ha": 23,
+    "More than land 3 to 6 km away, ha": 14,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.34099,
+     45.88153
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services",
+    "Roof, ha": 6.1,
+    "Open land before, ha within 1 km": 310,
+    "Gone by 2026, ha": 79,
+    "More than land 3 to 6 km away, ha": 58,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.13289,
+     41.12357
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Meta Sarpy Data center",
+    "Roof, ha": 5.8,
+    "Open land before, ha within 1 km": 308,
+    "Gone by 2026, ha": 32,
+    "More than land 3 to 6 km away, ha": -2,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.22646,
+     37.47785
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Meta Henrico Data Center",
+    "Roof, ha": 5.6,
+    "Open land before, ha within 1 km": 291,
+    "Gone by 2026, ha": 38,
+    "More than land 3 to 6 km away, ha": 34,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.06323,
+     44.73465
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 5.6,
+    "Open land before, ha within 1 km": 294,
+    "Gone by 2026, ha": 57,
+    "More than land 3 to 6 km away, ha": 40,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.21436,
+     40.13452
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services",
+    "Roof, ha": 5.5,
+    "Open land before, ha within 1 km": 274,
+    "Gone by 2026, ha": 72,
+    "More than land 3 to 6 km away, ha": 48,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.68934,
+     39.72405
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Google",
+    "Roof, ha": 5.4,
+    "Open land before, ha within 1 km": 298,
+    "Gone by 2026, ha": 53,
+    "More than land 3 to 6 km away, ha": 47,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.20754,
+     45.62397
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Google",
+    "Roof, ha": 5.3,
+    "Open land before, ha within 1 km": 109,
+    "Gone by 2026, ha": 13,
+    "More than land 3 to 6 km away, ha": 12,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.91842,
+     45.56823
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Digital Realty PDX11 Data Center",
+    "Roof, ha": 5.3,
+    "Open land before, ha within 1 km": 221,
+    "Gone by 2026, ha": 35,
+    "More than land 3 to 6 km away, ha": 26,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.52323,
+     33.4499
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "QTS",
+    "Roof, ha": 5.3,
+    "Open land before, ha within 1 km": 283,
+    "Gone by 2026, ha": 77,
+    "More than land 3 to 6 km away, ha": 67,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58232,
+     38.80045
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Corscale Gainesville - Building 2",
+    "Roof, ha": 5.1,
+    "Open land before, ha within 1 km": 296,
+    "Gone by 2026, ha": 79,
+    "More than land 3 to 6 km away, ha": 57,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.52581,
+     33.46289
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "QTS",
+    "Roof, ha": 5.0,
+    "Open land before, ha within 1 km": 311,
+    "Gone by 2026, ha": 84,
+    "More than land 3 to 6 km away, ha": 71,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.621,
+     38.80154
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon IAD-195",
+    "Roof, ha": 4.6,
+    "Open land before, ha within 1 km": 180,
+    "Gone by 2026, ha": 58,
+    "More than land 3 to 6 km away, ha": 46,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.61022,
+     38.8001
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "NTT VA10",
+    "Roof, ha": 4.3,
+    "Open land before, ha within 1 km": 141,
+    "Gone by 2026, ha": 60,
+    "More than land 3 to 6 km away, ha": 50,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.53903,
+     39.04355
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "42310 THUNDERBALL DR",
+    "Roof, ha": 4.0,
+    "Open land before, ha within 1 km": 293,
+    "Gone by 2026, ha": 55,
+    "More than land 3 to 6 km away, ha": 32,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.0068,
+     41.9883
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "NTT Chicago CH1",
+    "Roof, ha": 3.8,
+    "Open land before, ha within 1 km": 101,
+    "Gone by 2026, ha": 23,
+    "More than land 3 to 6 km away, ha": 17,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.4287,
+     39.03056
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon IAD-163",
+    "Roof, ha": 3.7,
+    "Open land before, ha within 1 km": 203,
+    "Gone by 2026, ha": 46,
+    "More than land 3 to 6 km away, ha": 19,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.49514,
+     38.74785
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "AWS",
+    "Roof, ha": 3.4,
+    "Open land before, ha within 1 km": 155,
+    "Gone by 2026, ha": 38,
+    "More than land 3 to 6 km away, ha": 24,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.49901,
+     38.72318
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "CloudHQ MCC2",
+    "Roof, ha": 3.3,
+    "Open land before, ha within 1 km": 234,
+    "Gone by 2026, ha": 25,
+    "More than land 3 to 6 km away, ha": 7,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.48816,
+     39.52777
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 2.9,
+    "Open land before, ha within 1 km": 221,
+    "Gone by 2026, ha": 147,
+    "More than land 3 to 6 km away, ha": 135,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.45025,
+     39.03589
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon IAD-114",
+    "Roof, ha": 2.7,
+    "Open land before, ha within 1 km": 212,
+    "Gone by 2026, ha": 43,
+    "More than land 3 to 6 km away, ha": 15,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.09367,
+     41.34547
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Google",
+    "Roof, ha": 2.7,
+    "Open land before, ha within 1 km": 290,
+    "Gone by 2026, ha": 136,
+    "More than land 3 to 6 km away, ha": 124,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.89684,
+     42.6733
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 2.7,
+    "Open land before, ha within 1 km": 302,
+    "Gone by 2026, ha": 84,
+    "More than land 3 to 6 km away, ha": 64,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.74669,
+     34.91368
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Google",
+    "Roof, ha": 2.7,
+    "Open land before, ha within 1 km": 309,
+    "Gone by 2026, ha": 42,
+    "More than land 3 to 6 km away, ha": 41,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.50522,
+     39.0775
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Vantage VA3",
+    "Roof, ha": 2.5,
+    "Open land before, ha within 1 km": 245,
+    "Gone by 2026, ha": 71,
+    "More than land 3 to 6 km away, ha": 52,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.14351,
+     41.08399
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon AWS PHL",
+    "Roof, ha": 2.5,
+    "Open land before, ha within 1 km": 266,
+    "Gone by 2026, ha": 72,
+    "More than land 3 to 6 km away, ha": 71,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58084,
+     38.78941
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "AWS IAD110",
+    "Roof, ha": 2.5,
+    "Open land before, ha within 1 km": 247,
+    "Gone by 2026, ha": 46,
+    "More than land 3 to 6 km away, ha": 26,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.51702,
+     33.63926
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Microsoft",
+    "Roof, ha": 2.3,
+    "Open land before, ha within 1 km": 246,
+    "Gone by 2026, ha": 58,
+    "More than land 3 to 6 km away, ha": 37,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.68263,
+     33.09554
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Evoque Allen DA1",
+    "Roof, ha": 2.2,
+    "Open land before, ha within 1 km": 70,
+    "Gone by 2026, ha": 26,
+    "More than land 3 to 6 km away, ha": 6,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.37706,
+     33.43947
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 2.1,
+    "Open land before, ha within 1 km": 146,
+    "Gone by 2026, ha": 139,
+    "More than land 3 to 6 km away, ha": 87,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.89516,
+     47.2371
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 2.0,
+    "Open land before, ha within 1 km": 244,
+    "Gone by 2026, ha": 23,
+    "More than land 3 to 6 km away, ha": 18,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.27825,
+     45.81121
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon Web Services",
+    "Roof, ha": 2.0,
+    "Open land before, ha within 1 km": 259,
+    "Gone by 2026, ha": 115,
+    "More than land 3 to 6 km away, ha": 109,
+    "marker-color": "#b3261e",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.23012,
+     40.9055
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 1.8,
+    "Open land before, ha within 1 km": 126,
+    "Gone by 2026, ha": 14,
+    "More than land 3 to 6 km away, ha": 8,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.0207,
+     39.98909
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "JPMorgan Chase",
+    "Roof, ha": 1.7,
+    "Open land before, ha within 1 km": 206,
+    "Gone by 2026, ha": 69,
+    "More than land 3 to 6 km away, ha": 36,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.53865,
+     38.76814
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Iron Mountain VA-6",
+    "Roof, ha": 1.7,
+    "Open land before, ha within 1 km": 254,
+    "Gone by 2026, ha": 85,
+    "More than land 3 to 6 km away, ha": 56,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.82596,
+     38.73786
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 1.5,
+    "Open land before, ha within 1 km": 290,
+    "Gone by 2026, ha": 14,
+    "More than land 3 to 6 km away, ha": 9,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.94931,
+     45.55406
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Aligned DC - PDX-01",
+    "Roof, ha": 1.4,
+    "Open land before, ha within 1 km": 277,
+    "Gone by 2026, ha": 82,
+    "More than land 3 to 6 km away, ha": 72,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.53926,
+     38.76197
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 1.3,
+    "Open land before, ha within 1 km": 252,
+    "Gone by 2026, ha": 68,
+    "More than land 3 to 6 km away, ha": 38,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.49424,
+     38.98113
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Amazon IAD-180",
+    "Roof, ha": 1.2,
+    "Open land before, ha within 1 km": 216,
+    "Gone by 2026, ha": 61,
+    "More than land 3 to 6 km away, ha": 22,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.87791,
+     41.2121
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 1.1,
+    "Open land before, ha within 1 km": 244,
+    "Gone by 2026, ha": 24,
+    "More than land 3 to 6 km away, ha": 15,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.52019,
+     41.70742
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "Digital Crossroad",
+    "Roof, ha": 1.1,
+    "Open land before, ha within 1 km": 63,
+    "Gone by 2026, ha": 4,
+    "More than land 3 to 6 km away, ha": -1,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.38713,
+     45.14371
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "DataBank",
+    "Roof, ha": 1.1,
+    "Open land before, ha within 1 km": 264,
+    "Gone by 2026, ha": 71,
+    "More than land 3 to 6 km away, ha": 56,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.61955,
+     33.34413
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "EdgeCore",
+    "Roof, ha": 1.0,
+    "Open land before, ha within 1 km": 176,
+    "Gone by 2026, ha": 104,
+    "More than land 3 to 6 km away, ha": 45,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.51242,
+     35.56813
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 1.0,
+    "Open land before, ha within 1 km": 309,
+    "Gone by 2026, ha": 13,
+    "More than land 3 to 6 km away, ha": 12,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.85141,
+     39.13368
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 1.0,
+    "Open land before, ha within 1 km": 207,
+    "Gone by 2026, ha": 9,
+    "More than land 3 to 6 km away, ha": 1,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.21397,
+     47.40724
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 0.9,
+    "Open land before, ha within 1 km": 184,
+    "Gone by 2026, ha": 61,
+    "More than land 3 to 6 km away, ha": 55,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.9437,
+     33.67458
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "DC BLOX Myrtle Beach Cable Landing Station",
+    "Roof, ha": 0.9,
+    "Open land before, ha within 1 km": 205,
+    "Gone by 2026, ha": 33,
+    "More than land 3 to 6 km away, ha": -7,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.12742,
+     40.05267
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 0.8,
+    "Open land before, ha within 1 km": 120,
+    "Gone by 2026, ha": 52,
+    "More than land 3 to 6 km away, ha": 35,
+    "marker-color": "#eb6834",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.15289,
+     38.73496
+    ]
+   },
+   "properties": {
+    "Name on OpenStreetMap": "no name on the map",
+    "Roof, ha": 0.6,
+    "Open land before, ha within 1 km": 285,
+    "Gone by 2026, ha": 5,
+    "More than land 3 to 6 km away, ha": -1,
+    "marker-color": "#f2b58c",
+    "marker-size": "small"
+   }
+  }
+ ]
+}
