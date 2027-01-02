@@ -1,0 +1,96 @@
+{
+ "left_out": 2,
+ "global south": {
+  "sites": 41,
+  "cases": 35,
+  "miss_ha": {
+   "formula": 38.709739379639224,
+   "always the median": 36.31178571428571,
+   "a fixed share of the open land": 33.22482361466737,
+   "a fixed multiple of the roof": 59.567009145071566
+  },
+  "smaller_by_ha": {
+   "always the median": [
+    -2.397953665353512,
+    -13.78394821229777,
+    10.072077879557078
+   ],
+   "a fixed share of the open land": [
+    -5.4849157649718485,
+    -14.501522948331408,
+    4.6164464252952095
+   ],
+   "a fixed multiple of the roof": [
+    20.857269765432342,
+    14.191505432046261,
+    29.12719008755629
+   ]
+  },
+  "inside_range": 0.5452380952380952,
+  "cleared_median": 63.449999999999996,
+  "elsewhere_median": 18.632753636041148,
+  "verdict": "fail"
+ },
+ "high income": {
+  "sites": 69,
+  "cases": 63,
+  "miss_ha": {
+   "formula": 19.08681062092911,
+   "always the median": 40.78119047619047,
+   "a fixed share of the open land": 32.27202151472696,
+   "a fixed multiple of the roof": 19.067231985049663
+  },
+  "smaller_by_ha": {
+   "always the median": [
+    21.69437985526136,
+    15.708460333289391,
+    27.42300010281164
+   ],
+   "a fixed share of the open land": [
+    13.185210893797843,
+    8.318851494910835,
+    17.992594850003123
+   ],
+   "a fixed multiple of the roof": [
+    -0.019578635879452033,
+    -3.6222414880536307,
+    3.63524846933292
+   ]
+  },
+  "inside_range": 0.7486772486772487,
+  "cleared_median": 24.119999999999997,
+  "elsewhere_median": 6.384092121527551,
+  "verdict": "fail"
+ },
+ "all": {
+  "sites": 110,
+  "cases": 98,
+  "miss_ha": {
+   "formula": 26.094999463325586,
+   "always the median": 39.184974489795906,
+   "a fixed share of the open land": 32.61230797899139,
+   "a fixed multiple of the roof": 33.53143811362892
+  },
+  "smaller_by_ha": {
+   "always the median": [
+    13.089975026470333,
+    7.181252294031581,
+    19.137759890592907
+   ],
+   "a fixed share of the open land": [
+    6.51730851566581,
+    1.5729661955431307,
+    11.433816347545523
+   ],
+   "a fixed multiple of the roof": [
+    7.436438650303334,
+    3.5099113325711295,
+    11.692792885762927
+   ]
+  },
+  "inside_range": 0.6760204081632653,
+  "cleared_median": 34.11,
+  "elsewhere_median": 9.106532756710388,
+  "verdict": "pass"
+ }
+}

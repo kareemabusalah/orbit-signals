@@ -1,7 +1,7 @@
 """How much land will a data center clear? Learned on US campuses, tested once on campuses in other countries.
 
 Nothing about the land of the sites abroad is read until the rules are in PROTOCOL.md.
-    python projects/I_muddy_water/15_predict.py fetch us|world
+    python projects/I_muddy_water/15_predict.py fetch us|world|planned
     python projects/I_muddy_water/15_predict.py learn       formula from the US campuses, and what a test abroad can show -> outputs/predict_model.json
     python projects/I_muddy_water/15_predict.py score       once, needs outputs/cache/LOCK_PREDICT -> outputs/predict_result.json
 
@@ -34,6 +34,9 @@ def sites(where):
     if where == "us":
         g = gpd.read_file(m.OUT / "campuses.geojson")
         return g[g.id.isin(m.new_ids())].reset_index(drop=True)
+    if where == "planned":                                       # proposed US sites with a known floor area
+        g = gpd.read_file(m.OUT / "planned.geojson")
+        return g[(g.group == "proposed") & (pd.to_numeric(g.facility_size_sqft, errors="coerce") > 0)].reset_index(drop=True)
     g, b = gpd.read_file(WORLD / "campuses.geojson"), pd.read_csv(WORLD / "built.csv").set_index("id")
     new = b.index[(b.built2017 < 0.3) & (b.built2025 > 0.45)]    # the same rule as for the US list
     return g[g.id.isin(new)].reset_index(drop=True)

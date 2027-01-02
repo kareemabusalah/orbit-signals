@@ -55,6 +55,22 @@ At least 9% lies on a data center listed on public maps, which miss some. **So "
 
 Dropped projects: FracTracker Alliance, National Data Centers Tracker, non-commercial use.
 
+## How much land will a new one clear? (2 January 2027)
+**In the US, about 67 ha within 1 km of the middle of the site** (80 campuses). Land 3 to 6 km away changed at a rate that would give about 11 ha.
+
+Rule of thumb, learned on US campuses: hectares = exp(0.197 + 0.372 ln(roof in ha) + 0.626 ln(open land within 1 km in ha)) - 5. Example: 5 ha of roof and 250 ha of open land give about 65 ha, range 29 to 130.
+
+Tested once on 110 new sites outside the US (GR3 in PROTOCOL.md):
+
+| Sites | Formula misses by | Always say 67 ha | 27% of the open land | 11.4 times the roof | In the stated range (80% meant) | Result |
+|---|---|---|---|---|---|---|
+| All, 98 cases | **26 ha** | 39 | 33 | 34 | 68% | **Passed** (65% needed) |
+| Global South, 35 cases | 39 ha | 36 | **33** | 60 | 55% | **Failed** |
+
+**Do not use it in the Global South.** 85% of the sites there lost more land than it says. The likely reason, seen afterwards: land there changes faster anyway (10% of the open land 3 to 6 km away, 3.5% in high income countries).
+
+It counts all clearing near the site, whoever did it. It answers "if it is built". The roof is the one on the map today, not the one on a permit.
+
 ## Does the green come back?
 Not under the roofs. In the first 100 m the loss was 0.26 one year after the clearing and 0.19 to 0.24 in years 3 to 7. That is little, and later years hold fewer campuses.
 
