@@ -24,6 +24,37 @@ Boosted trees said what each place would have done without a data center. The pl
 
 Where the clearing date is known (30 campuses), the tested ring was already 0.006 to 0.010 below expectation in the five years before the clearing, and 0.008 to 0.026 below in the five years after. So at those campuses only part of the loss came with the data center.
 
+## Compared with places where a data center was planned and dropped (2 January 2027)
+**Passed.** The same ring, 500 to 1,000 m out, around 139 places where a project was cancelled or suspended (132 cases): **-0.001, against -0.030 around built data centers.** Gap -0.029 (95% range -0.039 to -0.018). Rules were published first (GR2 in PROTOCOL.md).
+
+| Land already developed in 2016, within 2 km | Built | Dropped |
+|---|---|---|
+| Under 10% | -0.027 (9 places) | +0.011 (29) |
+| 10 to 25% | -0.039 (22) | -0.003 (49) |
+| 25 to 50% | -0.047 (21) | -0.007 (32) |
+| Over 50% | -0.019 (34) | +0.002 (27) |
+
+Before anything was built, the two groups did not differ (-0.002, range -0.008 to 0.005).
+
+So the loss comes with the data center and not only with the kind of place. It still does not say that each plot was cleared because of one. Most dropped projects date from 2024 on, and a place that could be offered then had to be still empty, so the gap may be somewhat too large.
+
+## What stands there now?
+77 plots in this ring that lost their green, drawn by area, looked at in photos and in summer 2026 (one reader, Claude, not blind):
+
+| Now | Share of the land |
+|---|---|
+| Big buildings: data center halls or warehouses, which look alike | 28% (16 to 42) |
+| **Still farmland: only the crop or the harvest changed** | **28%** (10 to 49) |
+| Cleared, not built yet | 24% (11 to 39) |
+| Houses | 7% |
+| Shops and offices | 4% |
+| Substations | 4% |
+| Roads, other | 4% |
+
+At least 9% lies on a data center listed on public maps, which miss some. **So "cleared" was too strong a word for about a quarter of these plots.** The comparison with dropped places holds the same kind of farmland and still shows the gap.
+
+Dropped projects: FracTracker Alliance, National Data Centers Tracker, non-commercial use.
+
 ## Does the green come back?
 Not under the roofs. In the first 100 m the loss was 0.26 one year after the clearing and 0.19 to 0.24 in years 3 to 7. That is little, and later years hold fewer campuses.
 

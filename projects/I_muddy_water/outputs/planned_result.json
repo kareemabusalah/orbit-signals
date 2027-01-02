@@ -1,0 +1,68 @@
+{
+ "GR2": {
+  "built": -0.0298,
+  "dropped": -0.0013,
+  "dropped_plain": -0.0002,
+  "gap": -0.0286,
+  "low": -0.0391,
+  "high": -0.0183,
+  "built_cases": 57,
+  "dropped_cases": 132,
+  "spread": 0.0233
+ },
+ "verdict": "pass",
+ "before anything was built": {
+  "built": -0.0006,
+  "dropped": 0.0012,
+  "dropped_plain": 0.0025,
+  "gap": -0.0019,
+  "low": -0.008,
+  "high": 0.0045,
+  "built_cases": 57,
+  "dropped_cases": 132,
+  "spread": 0.0174
+ },
+ "without the planned site itself": {
+  "built": -0.0298,
+  "dropped": 0.0005,
+  "dropped_plain": -0.0004,
+  "gap": -0.0303,
+  "low": -0.0413,
+  "high": -0.0197,
+  "built_cases": 57,
+  "dropped_cases": 72,
+  "spread": 0.0246
+ },
+ "developed 0 to 0.1": {
+  "built": -0.0274,
+  "places": 9,
+  "dropped": 0.0114,
+  "dropped_places": 29
+ },
+ "developed 0.1 to 0.25": {
+  "built": -0.0389,
+  "places": 22,
+  "dropped": -0.0028,
+  "dropped_places": 49
+ },
+ "developed 0.25 to 0.5": {
+  "built": -0.047,
+  "places": 21,
+  "dropped": -0.007,
+  "dropped_places": 32
+ },
+ "developed 0.5 to 1.01": {
+  "built": -0.019,
+  "places": 34,
+  "dropped": 0.0017,
+  "dropped_places": 27
+ },
+ "dropped, every ring": [
+  0.0032,
+  0.004,
+  0.0007,
+  0.0009,
+  0.0001,
+  -0.0012
+ ]
+}
