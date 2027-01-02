@@ -331,3 +331,13 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/I_muddy_water/12_planned.py | `b106ed32c45806b473e35cbda345cd0f5864c6175633ec5edda08eff808a02c9` |
 | projects/I_muddy_water/13_compare.py | `fb560537663fcdbba8a6042560a3df0020c70237ed482b3b81188ba1f1386cf4` |
 | projects/I_muddy_water/outputs/planned.geojson | `80434988ff95c923bda9e435c0b67dbb7ef0a90a2cda640aeadedfce4cb087e6` |
+
+2 January 2027, 05:51 UTC, rules and formula for predicting cleared land abroad (GR3), before those land maps were read:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `f18c91c4e416265d7b39cc6593a4ce4d9f626efb75eaacdcb231f92b1cce3340` |
+| projects/I_muddy_water/15_predict.py | `5fe9a1b7b5bb6123c0dceaa0ecfdafc44dbe27041140bb3b3bf046c8156be65e` |
+| projects/I_muddy_water/outputs/predict_model.json | `49f2d1577e43e8aa18a69f353bf972ca7edaa3c25d9706beb74195bad57d2a21` |
+| projects/I_muddy_water/outputs/world/campuses.geojson | `1d9e4b3c30ed01908770ab7834528ebb129d63b5b53259d537b3502de99a1910` |
+| projects/I_muddy_water/outputs/world/built.csv | `ea0be5e3dd2c8683b0ddd45ac1dca234430be078341831d9e8977e7d2c016816` |
