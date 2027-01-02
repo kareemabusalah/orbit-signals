@@ -2,9 +2,15 @@
 
 Nothing about the land of the sites abroad is read until the rules are in PROTOCOL.md.
     python projects/I_muddy_water/15_predict.py fetch us|world
+    python projects/I_muddy_water/15_predict.py learn       formula from the US campuses, and what a test abroad can show -> outputs/predict_model.json
+    python projects/I_muddy_water/15_predict.py score       once, needs outputs/cache/LOCK_PREDICT -> outputs/predict_result.json
+
+Cleared = built or bare land (Dynamic World) up by more than 20 points, on land that was neither built, bare nor water before.
+On the 77 plots labelled by eye this finds 81% of the cleared ones and 2 of 15 farm fields; the 20 was chosen on those same plots.
 """
 import importlib.util
 import io
+import json
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -77,7 +83,164 @@ def fetch(where):
     print(where, len(s), "sites,", sum((CACHE / f"{i}.npz").exists() for i in s.id), "fetched")
 
 
+NEAR, FAR, MORE, FIVE = 1000, (3000, 6000), 20, 5              # metres from the middle of the site; points; ha added before the logarithm
+SOUTH_NOT = ("1. High income: OECD", "2. High income: nonOECD")
+
+
+def cases(g, m=4000):
+    c = g.to_crs(4326).geometry.centroid
+    lon, lat = np.radians(c.x.values), np.radians(c.y.values)
+    s = np.sin((lat[:, None] - lat) / 2) ** 2 + np.cos(lat[:, None]) * np.cos(lat) * np.sin((lon[:, None] - lon) / 2) ** 2
+    near, lab, k = 2 * 6371000 * np.arcsin(np.sqrt(s)) < m, np.full(len(g), -1), 0
+    for i in range(len(g)):
+        todo = [i] if lab[i] < 0 else []
+        k += bool(todo)
+        while todo:
+            j = todo.pop()
+            if lab[j] < 0:
+                lab[j] = k - 1
+                todo += list(np.nonzero(near[j] & (lab < 0))[0])
+    return lab
+
+
+def land(a):
+    """Hectares of open land before, hectares cleared since, within NEAR; and the share cleared further out."""
+    k = len(LAND)
+    b, f = a[:k + 1].astype(float), a[k + 1:].astype(float)
+    yy, xx = np.indices(b[0].shape)
+    d = np.hypot(xx - b.shape[2] / 2 + 0.5, yy - b.shape[1] / 2 + 0.5) * PX
+    ok = (b[0] != 255) & (f[0] != 255)
+    free = ok & (b[0] + b[1] < 50) & (b[6] < 50)
+    gone = free & (f[0] + f[1] - b[0] - b[1] > MORE)
+    near, far = d < NEAR, (d > FAR[0]) & (d < FAR[1])
+    ha = PX ** 2 / 1e4
+    return dict(seen=ok[near].mean(), free=free[near].sum() * ha, cleared=gone[near].sum() * ha, elsewhere=gone[far].sum() / max(1, free[far].sum()))
+
+
+def table(where):
+    g = sites(where)
+    g["case"] = cases(g)
+    t = pd.DataFrame([land(np.load(CACHE / f"{i}.npz")["a"]) for i in g.id])
+    t["id"], t["case"], t["roof"] = g.id, g.case, g.roof_m2 / 1e4
+    if where == "world":
+        w = gpd.read_file(f"zip://{HERE.parents[1] / 'data/greenery/ne_countries.zip'}").to_crs(6933)
+        q = gpd.GeoDataFrame(geometry=g.geometry.centroid, crs=4326).to_crs(6933)
+        j = gpd.sjoin_nearest(q, w[["ADMIN", "INCOME_GRP", "geometry"]]).groupby(level=0).first()
+        t["country"], t["south"] = j.ADMIN, ~j.INCOME_GRP.isin(SOUTH_NOT)
+    return t
+
+
+def usable(t):
+    return t[(t.seen > 0.8) & (t.free >= 50)].reset_index(drop=True)   # deserts and full cities have no open land to lose
+
+
+def weight(t):
+    return 1 / t.groupby("case").case.transform("count").to_numpy()
+
+
+def middle(v, w):
+    o = np.argsort(v)
+    return v[o][np.searchsorted(np.cumsum(w[o]), w.sum() / 2)]
+
+
+def learn_on(t):
+    y, w = np.log(t.cleared + FIVE).to_numpy(), weight(t)
+    X = np.c_[np.ones(len(t)), np.log(t.roof), np.log(t.free)]
+    b = np.linalg.lstsq(X * np.sqrt(w)[:, None], y * np.sqrt(w), rcond=None)[0]
+    return dict(formula=b.tolist(), median=float(middle(t.cleared.to_numpy(), w)), share=float(middle((t.cleared / t.free).to_numpy(), w)),
+                times=float(middle((t.cleared / t.roof).to_numpy(), w)))
+
+
+def guesses(M, t):
+    b = M["formula"]
+    f = np.exp(b[0] + b[1] * np.log(t.roof) + b[2] * np.log(t.free)) - FIVE
+    return {"formula": np.clip(f, 0, t.free).to_numpy(), "always the median": np.full(len(t), M["median"]), "a fixed share of the open land": (M["share"] * t.free).to_numpy(),
+            "a fixed multiple of the roof": np.minimum(M["times"] * t.roof, t.free).to_numpy()}
+
+
+def held_out(t, folds=8, rep=20):
+    out = {}
+    for s in range(rep):
+        f = (np.random.default_rng(s).permutation(t.case.max() + 1) % folds)[t.case]
+        for h in range(folds):
+            for k, v in guesses(learn_on(t[f != h]), t[f == h]).items():
+                out.setdefault(k, np.zeros(len(t)))[f == h] += v / rep
+    return out
+
+
+def compare(t, G, draws=4000):
+    """Mean miss in ha, each case counting once; how much smaller the formula's miss is, drawing whole cases."""
+    w, miss = weight(t), {k: np.abs(v - t.cleared.to_numpy()) for k, v in G.items()}
+    out = {"sites": len(t), "cases": int(t.case.nunique()), "miss_ha": {k: float(np.average(v, weights=w)) for k, v in miss.items()}}
+    rng, gain = np.random.default_rng(0), {}
+    for k in list(G)[1:]:
+        d = pd.Series(miss[k] - miss["formula"]).groupby(t.case.to_numpy()).mean().to_numpy()
+        s = d[rng.integers(0, len(d), (draws, len(d)))].mean(1)
+        gain[k] = [float(d.mean()), *np.quantile(s, [0.025, 0.975]).tolist()]
+    return {**out, "smaller_by_ha": gain}
+
+
+def learn():
+    t = usable(table("us"))
+    M, G = learn_on(t), held_out(t)
+    r = np.log(t.cleared + FIVE) - np.log(G["formula"] + FIVE)
+    M["low"], M["high"] = np.quantile(r, [0.1, 0.9]).tolist()
+    M.update(us=compare(t, G), cleared_median=float(middle(t.cleared.to_numpy(), weight(t))), elsewhere_median=float(middle((t.elsewhere * t.free).to_numpy(), weight(t))))
+    g = sites("world")
+    n = len(set(cases(g)))
+    rng = np.random.default_rng(0)
+    for k in list(G)[1:]:
+        d = pd.Series(np.abs(G[k] - t.cleared) - np.abs(G["formula"] - t.cleared)).groupby(t.case).mean().to_numpy()
+        for c in (25, 35, 50, n):
+            s = d[rng.integers(0, len(d), (4000, c))]
+            print(f"if it is as good abroad: {c} cases, beats '{k}' in {np.mean(s.mean(1) > 0):.0%} of draws, with a range above zero in {np.mean(s.mean(1) > 1.96 * s.std(1) / c ** .5):.0%}")
+    (m.OUT / "predict_model.json").write_text(json.dumps(M, indent=1))
+    print(json.dumps(M, indent=1))
+
+
+def verdict(r):
+    if r["cases"] < 20:
+        return "not decided"
+    return "pass" if min(v[0] for v in r["smaller_by_ha"].values()) > 0 and r["smaller_by_ha"]["always the median"][1] > 0 and r["inside_range"] >= 0.65 else "fail"
+
+
+def score():
+    assert (CACHE.parent / "LOCK_PREDICT").exists(), "rules first"
+    assert not (m.OUT / "predict_result.json").exists(), "scored already"
+    M, a = json.loads((m.OUT / "predict_model.json").read_text()), table("world")
+    t = usable(a)
+    G = guesses(M, t)
+    for k, v in G.items():
+        t[k] = v
+    t["low"], t["high"] = [np.clip((t.formula + FIVE) * np.exp(M[k]) - FIVE, 0, t.free) for k in ("low", "high")]
+    inside = (t.cleared >= t.low) & (t.cleared <= t.high)
+    R = {"left_out": len(a) - len(t)}
+    for name, k in (("global south", t.south), ("high income", ~t.south), ("all", t.south | True)):
+        s = t[k].reset_index(drop=True)
+        R[name] = {**compare(s, {q: s[q].to_numpy() for q in G}), "inside_range": float(np.average(inside[k], weights=weight(s))),
+                   "cleared_median": float(middle(s.cleared.to_numpy(), weight(s))), "elsewhere_median": float(middle((s.elsewhere * s.free).to_numpy(), weight(s)))}
+        R[name]["verdict"] = verdict(R[name])
+    (m.OUT / "predict_result.json").write_text(json.dumps(R, indent=1))
+    t.round(3).to_csv(m.OUT / "predict_sites.csv", index=False)
+    print(json.dumps(R, indent=1))
+
+
+def check():
+    a = np.zeros((2 * len(LAND) + 2, 400, 400), np.uint8)
+    a[len(LAND) + 1, 190:210, 190:210] = 90                      # 20 x 20 pixels built up in the middle: 36 ha
+    r = land(a)
+    assert abs(r["cleared"] - 36) < 1e-6 and r["elsewhere"] == 0 and abs(r["free"] - np.pi * 100) < 2, r
+    rng = np.random.default_rng(0)
+    t = pd.DataFrame(dict(case=range(300), roof=rng.uniform(1, 30, 300), free=rng.uniform(60, 300, 300)))
+    t["cleared"] = np.exp(0.2 + 0.3 * np.log(t.roof) + 0.6 * np.log(t.free)) - FIVE
+    assert np.allclose(learn_on(t)["formula"], [0.2, 0.3, 0.6])
+
+
 if __name__ == "__main__":
-    import common
-    common.start()
-    {"fetch": fetch}[sys.argv[1]](sys.argv[2])
+    check()
+    if sys.argv[1] == "fetch":
+        import common
+        common.start()
+        fetch(sys.argv[2])
+    else:
+        {"learn": learn, "score": score}[sys.argv[1]]()
