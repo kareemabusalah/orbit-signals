@@ -1,0 +1,33 @@
+{
+ "sites": 10,
+ "cases": 10,
+ "miss_ha": {
+  "formula": 13.296355305395,
+  "always the median": 43.31699999999999,
+  "a fixed share of the open land": 23.930321271559013,
+  "a fixed multiple of the roof": 16.507736697152573
+ },
+ "smaller_by_ha": {
+  "always the median": [
+   30.020644694604993,
+   15.946200597225895,
+   42.11778575852391
+  ],
+  "a fixed share of the open land": [
+   10.63396596616401,
+   -0.007341353020772607,
+   20.092429119604965
+  ],
+  "a fixed multiple of the roof": [
+   3.2113813917575724,
+   -5.24503067654391,
+   11.267376942558663
+  ]
+ },
+ "listed": 52,
+ "new": 11,
+ "inside_range": 0.8,
+ "cleared_median": 12.959999999999999,
+ "elsewhere_median": 7.706050353372156,
+ "verdict": "not decided"
+}

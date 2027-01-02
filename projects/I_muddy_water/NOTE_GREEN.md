@@ -24,6 +24,30 @@ Boosted trees said what each place would have done without a data center. The pl
 
 Where the clearing date is known (30 campuses), the tested ring was already 0.006 to 0.010 below expectation in the five years before the clearing, and 0.008 to 0.026 below in the five years after. So at those campuses only part of the loss came with the data center.
 
+## How much green land goes? US, 2016 and 2017 to 2025 and 2026
+80 new campuses in 51 cases. Share of the open land that was built on or cleared, by distance from the middle of the site (`16_impact.py`, described afterwards, not a test):
+
+| Distance | Gone | 95% range |
+|---|---|---|
+| Under 500 m, mostly the site itself | **50%** | 44 to 55 |
+| 500 m to 1 km | **23%** | 17 to 28 |
+| 1 to 2 km | 14% | 10 to 18 |
+| 2 to 3 km | 10% | 7 to 13 |
+| 3 to 6 km | 8% | 6 to 10 |
+
+Within 1 km, 55 ha more per case than at the rate 3 to 6 km away (44 to 66). 55% of what went was farmland, 28% trees, 17% shrubs and grass.
+
+**Size decides:**
+
+| Roof | Extra land gone within 1 km |
+|---|---|
+| Under 2 ha | 30 ha (16 to 46) |
+| 2 to 5 ha | 51 ha (33 to 71) |
+| 5 to 10 ha | 62 ha (48 to 78) |
+| Over 10 ha | 103 ha (80 to 126) |
+
+Ten small US sites that were not part of this (GR4) lost less: 12 ha extra (2 to 28), 4 in the middle. The campuses above were found on a map by their large roofs, so they lean towards big projects. This counts all clearing, whoever did it.
+
 ## Compared with places where a data center was planned and dropped (2 January 2027)
 **Passed.** The same ring, 500 to 1,000 m out, around 139 places where a project was cancelled or suspended (132 cases): **-0.001, against -0.030 around built data centers.** Gap -0.029 (95% range -0.039 to -0.018). Rules were published first (GR2 in PROTOCOL.md).
 
@@ -68,6 +92,8 @@ Tested once on 110 new sites outside the US (GR3 in PROTOCOL.md):
 | Global South, 35 cases | 39 ha | 36 | **33** | 60 | 55% | **Failed** |
 
 **Do not use it in the Global South.** 85% of the sites there lost more land than it says. The likely reason, seen afterwards: land there changes faster anyway (10% of the open land 3 to 6 km away, 3.5% in high income countries).
+
+In the US a test on sites it never saw is **not decided**: 10 usable new sites, 20 needed (GR4). Its miss there was 13 ha, the best simple guess 17.
 
 It counts all clearing near the site, whoever did it. It answers "if it is built". The roof is the one on the map today, not the one on a permit.
 

@@ -6,6 +6,7 @@ Nothing about the land of the sites abroad is read until the rules are in PROTOC
     python projects/I_muddy_water/15_predict.py score       once, needs outputs/cache/LOCK_PREDICT -> outputs/predict_result.json
     python projects/I_muddy_water/15_predict.py floors      floor area against roof, and the range for floor area -> outputs/predict_floor.json
     python projects/I_muddy_water/15_predict.py score_us    once, needs outputs/cache/LOCK_PREDICT_US -> outputs/predict_us_result.json
+    python projects/I_muddy_water/15_predict.py list        hectares for each proposed US site -> outputs/proposed_sites.csv
 
 Cleared = built or bare land (Dynamic World) up by more than 20 points, on land that was neither built, bare nor water before.
 On the 77 plots labelled by eye this finds 81% of the cleared ones and 2 of 15 farm fields; the 20 was chosen on those same plots.
@@ -300,6 +301,29 @@ def score_us():
     print(json.dumps(R, indent=1))
 
 
+def list_():
+    """Open land as it is now, floor area as announced. Outside what the formula learned from: no number."""
+    M, F = [json.loads((m.OUT / f).read_text()) for f in ("predict_model.json", "predict_floor.json")]
+    g, k = sites("planned"), len(LAND) + 1
+    t = pd.DataFrame([land(a[np.r_[k:2 * k, k:2 * k]]) for a in (np.load(CACHE / f"{i}.npz")["a"] for i in g.id)])
+    past = [land(np.load(CACHE / f"{i}.npz")["a"])["elsewhere"] for i in g.id]
+    t["roof"] = pd.to_numeric(g.facility_size_sqft) * 0.092903 / 1e4
+    f = guesses(M, t)["formula"]
+    o = pd.DataFrame(dict(id=g.id, name=g.facility_name, city=g.city, state=g.state, status=g.status, place=g.location_confidence.str.lower(),
+                          floor_ha=t.roof.round(1), open_ha=t.free.round(), cleared_ha=np.round(f), low_ha=np.round(np.clip((f + FIVE) * np.exp(F["low"]) - FIVE, 0, t.free)),
+                          high_ha=np.round(np.clip((f + FIVE) * np.exp(F["high"]) - FIVE, 0, t.free)), at_the_rate_nearby_ha=np.round(past * t.free)))
+    why = np.select([t.seen <= 0.8, t.free < 50, t.roof < 0.5, t.roof > 49, g.site_m > NEAR],
+                    ["no map", "under 50 ha of open land", "smaller than any learned from", "larger than any learned from", "site is wider than the 1 km circle: expect more"], "")
+    o["note"] = why
+    o.loc[np.isin(why, ["no map", "under 50 ha of open land", "smaller than any learned from", "larger than any learned from"]), ["cleared_ha", "low_ha", "high_ha"]] = np.nan
+    o = o.sort_values("cleared_ha", ascending=False)
+    o.to_csv(m.OUT / "proposed_sites.csv", index=False)
+    s = o.dropna(subset="cleared_ha")
+    print(len(o), "sites,", len(s), "with a number;", o.note.value_counts().to_dict())
+    print(s[["floor_ha", "open_ha", "cleared_ha", "low_ha", "high_ha", "at_the_rate_nearby_ha"]].describe().round(0).to_string())
+    print(s.head(12).to_string(), "\n", s.groupby("state").cleared_ha.agg(["size", "sum"]).sort_values("sum", ascending=False).head(8).to_string())
+
+
 def check():
     a = np.zeros((2 * len(LAND) + 2, 400, 400), np.uint8)
     a[len(LAND) + 1, 190:210, 190:210] = 90                      # 20 x 20 pixels built up in the middle: 36 ha
@@ -319,4 +343,4 @@ if __name__ == "__main__":
         common.start()
         fetch(sys.argv[2])
     else:
-        {"learn": learn, "score": score, "floors": floors, "score_us": score_us}[sys.argv[1]]()
+        {"learn": learn, "score": score, "floors": floors, "score_us": score_us, "list": list_}[sys.argv[1]]()
