@@ -341,3 +341,13 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/I_muddy_water/outputs/predict_model.json | `49f2d1577e43e8aa18a69f353bf972ca7edaa3c25d9706beb74195bad57d2a21` |
 | projects/I_muddy_water/outputs/world/campuses.geojson | `1d9e4b3c30ed01908770ab7834528ebb129d63b5b53259d537b3502de99a1910` |
 | projects/I_muddy_water/outputs/world/built.csv | `ea0be5e3dd2c8683b0ddd45ac1dca234430be078341831d9e8977e7d2c016816` |
+
+2 January 2027, 05:56 UTC, rules for the test on unseen US sites (GR4), before those land maps were opened:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `12d3ae719eced3e269813c8c2498e2d73b4567e8b5f433c5378d5b1e336564f6` |
+| projects/I_muddy_water/15_predict.py | `8cd8a53abc44003b44a0f848e538bbc95b4040011cf5fe18bd0240b873c4e0a6` |
+| projects/I_muddy_water/outputs/predict_model.json | `49f2d1577e43e8aa18a69f353bf972ca7edaa3c25d9706beb74195bad57d2a21` |
+| projects/I_muddy_water/outputs/predict_floor.json | `b3a7bec6f349450f589061cd1343ccc8ad50a1e72e8c0140b62c03340ffa05dc` |
+| projects/I_muddy_water/outputs/unseen.geojson | `b131c98fc95568565669165b238000f83137f2934c6fcfb650f840459825f4c7` |
