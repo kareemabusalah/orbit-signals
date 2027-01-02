@@ -321,3 +321,13 @@ Same day, after widening the search area because the first bay held too few plac
 | projects/H_geometry/01_frames.py | `6a80261d1b42b08148a232619479be652390c303f3c822929f1047ad168acd57` |
 | projects/H_geometry/02_match.py | `b2e1e6b761bdcfe720403ba478e59dbca6dda416b4812569a325026ce84715fd` |
 | projects/H_geometry/03_correct.py | `82fa53a1f70356fc59849c82b5d2e0f6b3d9ffbe72fcf73ca2930bba8a445dae` |
+
+2 January 2027, 05:18 UTC, rules for the comparison with dropped data centers (GR2), before any land near them was looked at:
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL.md | `3b227817cf760638e524a7270fb1523d58f0d8635bf688f6c87df97fb3b55240` |
+| projects/I_muddy_water/08_green.py | `fe1ba05c2b9379d5f5749f60dceaa2cc93ebc2ba19b065420fb69048a919b07f` |
+| projects/I_muddy_water/12_planned.py | `b106ed32c45806b473e35cbda345cd0f5864c6175633ec5edda08eff808a02c9` |
+| projects/I_muddy_water/13_compare.py | `fb560537663fcdbba8a6042560a3df0020c70237ed482b3b81188ba1f1386cf4` |
+| projects/I_muddy_water/outputs/planned.geojson | `80434988ff95c923bda9e435c0b67dbb7ef0a90a2cda640aeadedfce4cb087e6` |
