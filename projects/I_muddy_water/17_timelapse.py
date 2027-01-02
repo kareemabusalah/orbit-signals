@@ -15,7 +15,7 @@ HERE = Path(__file__).resolve().parent
 spec = importlib.util.spec_from_file_location("predict", HERE / "15_predict.py")
 P = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(P)
-CACHE, HALF, YEARS = P.m.OUT / "cache" / "timelapse", 1900, range(2017, 2027)       # 2016 has too few clear days in Ohio
+CACHE, HALF, YEARS = P.m.OUT / "cache" / "timelapse", 6200, range(2017, 2027)       # 2016 has too few clear days in Ohio
 SITE, NAME = 2, "New Albany, Ohio"
 
 
@@ -40,7 +40,7 @@ def fetch():
     CACHE.mkdir(parents=True, exist_ok=True)
     pt = P.sites("us").set_index("id").geometry[SITE].centroid
     with ThreadPoolExecutor(5) as ex:
-        list(ex.map(lambda y: np.save(CACHE / f"{SITE}_{y}.npy", picture(pt, y)), [y for y in YEARS if not (CACHE / f"{SITE}_{y}.npy").exists()]))
+        list(ex.map(lambda y: np.save(CACHE / f"{SITE}_{HALF}_{y}.npy", picture(pt, y)), [y for y in YEARS if not (CACHE / f"{SITE}_{HALF}_{y}.npy").exists()]))
 
 
 def greenness():
@@ -71,8 +71,8 @@ def draw():
     import matplotlib.pyplot as plt
     from PIL import Image, ImageDraw
     S, GAP, TOP, LOW = 480, 20, 64, 52
-    ink, soft, orange = "#0b0b0b", "#52514e", "#eb6834"
-    a = np.stack([np.load(CACHE / f"{SITE}_{y}.npy").astype(float) for y in YEARS])
+    ink, soft, red = "#0b0b0b", "#52514e", "#e5342b"
+    a = np.stack([np.load(CACHE / f"{SITE}_{HALF}_{y}.npy").astype(float) for y in YEARS])
     lo = np.percentile(a, 1, (0, 1, 2))
     a = np.clip((a - lo) / (np.percentile(a, 97, (0, 1, 2)) * 1.05 - lo), 0, 1) ** 0.7 * 255
     q, frames = greenness(), []
@@ -80,7 +80,7 @@ def draw():
 
     def graph(now):
         fig, ax = plt.subplots(figsize=(S / 100, S / 100), dpi=100, facecolor="white")
-        for k, c, w, name in (("far", "#8b8a85", 2, "3 to 6 km away"), ("near", orange, 3, "Within 1 km")):
+        for k, c, w, name in (("far", "#8b8a85", 2, "3 to 6 km away"), ("near", red, 3, "Within 1 km")):
             z = {y: x for y, x in q[k].items() if y <= now}
             ax.plot(list(z), list(z.values()), color=c, lw=w, marker="o", ms=5 if k == "far" else 7, zorder=3)
             y = max(z)
@@ -101,16 +101,19 @@ def draw():
         f = Image.new("RGB", (w, TOP + S + LOW), "white")
         d = ImageDraw.Draw(f)
         f.paste(Image.fromarray(a[k].astype(np.uint8)).resize((S, S), Image.LANCZOS), (0, TOP)), f.paste(graph(y), (S + GAP, TOP))
-        for x, title, place in ((0, "A data center campus is built", NAME), (S + GAP, "The land loses its green", "Greenness in summer (NDVI, higher is greener)")):
+        for x, title, place in ((0, "A data center campus is built", NAME + ". Red circle: 1 km around the data center"), (S + GAP, "The land loses its green", "Greenness in summer (NDVI, higher is greener)")):
             d.text((x, 3), title, font=font(21, True), fill=ink)
             d.text((x, 31), place, font=font(15), fill=soft)
-        d.rectangle([14, TOP + S - 26, 14 + S * 1000 / (2 * HALF), TOP + S - 21], fill="white")
-        d.text((14, TOP + S - 48), "1 km", font=font(15, True), fill="white", stroke_width=2, stroke_fill="black")
+        big, r, m = Image.new("L", (4 * S, 4 * S), 0), 4 * S * 1000 / (2 * HALF), 2 * S
+        ImageDraw.Draw(big).ellipse([m - r, m - r, m + r, m + r], outline=255, width=14)
+        f.paste(red, (0, TOP), big.resize((S, S), Image.LANCZOS))
+        d.rectangle([14, TOP + S - 26, 14 + S * 2000 / (2 * HALF), TOP + S - 21], fill="white")
+        d.text((14, TOP + S - 48), "2 km", font=font(15, True), fill="white", stroke_width=2, stroke_fill="black")
         d.rectangle([0, TOP + S + 24, w - 90, TOP + S + 30], fill="#e8e7e3")
         d.rectangle([0, TOP + S + 24, (w - 90) * (k + 1) / len(YEARS), TOP + S + 30], fill=soft)
         d.text((w, TOP + S + 10), str(y), font=font(26, True), fill=ink, anchor="ra")
         frames.append(f)
-    mix = Image.new("RGB", (480, 300 * len(frames[::2]) + 120), orange)   # one palette for all frames, with room for the line colour
+    mix = Image.new("RGB", (480, 300 * len(frames[::2]) + 120), red)   # one palette for all frames, with room for the line colour
     for k, f in enumerate(frames[::2]):
         mix.paste(f.resize((480, 300)), (0, 300 * k))
     pal = mix.quantize(220)
