@@ -1,6 +1,6 @@
-"""Summer pictures 2017 to 2026 of one built and one dropped site, for the front page.  python projects/I_muddy_water/17_timelapse.py fetch|draw
+"""Summer pictures 2017 to 2026 of one site beside its greenness by year, for the front page.  python projects/I_muddy_water/17_timelapse.py fetch|draw
 
-Chosen by eye: the built one is the campus that lost the most open land, the dropped one is large and cloud-free. They illustrate, they prove nothing.
+The campus that lost the most open land of all in the study. It illustrates, it proves nothing.
 """
 import io
 import importlib.util
@@ -16,7 +16,7 @@ spec = importlib.util.spec_from_file_location("predict", HERE / "15_predict.py")
 P = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(P)
 CACHE, HALF, YEARS = P.m.OUT / "cache" / "timelapse", 1900, range(2017, 2027)       # 2016 has too few clear days in Ohio
-SITES = {2: ("Data center built", "New Albany, Ohio"), 20119: ("Planned, not built", "Archbald, Pennsylvania")}
+SITE, NAME = 2, "New Albany, Ohio"
 
 
 def picture(pt, year):
@@ -38,12 +38,24 @@ def fetch():
     import common
     common.start()
     CACHE.mkdir(parents=True, exist_ok=True)
-    g = {2: P.sites("us"), 20119: gpd.read_file(P.m.OUT / "planned.geojson")}
-    jobs = [(i, y) for i in SITES for y in YEARS if not (CACHE / f"{i}_{y}.npy").exists()]
+    pt = P.sites("us").set_index("id").geometry[SITE].centroid
     with ThreadPoolExecutor(5) as ex:
-        list(ex.map(lambda j: np.save(CACHE / f"{j[0]}_{j[1]}.npy", picture(g[j[0]].set_index("id").geometry[j[0]].centroid, j[1])), jobs))
-    for i in SITES:
-        print(i, {y: round(float((np.load(CACHE / f"{i}_{y}.npy")[..., 0] == 0).mean()), 2) for y in YEARS}, "share without a clear view")
+        list(ex.map(lambda y: np.save(CACHE / f"{SITE}_{y}.npy", picture(pt, y)), [y for y in YEARS if not (CACHE / f"{SITE}_{y}.npy").exists()]))
+
+
+def greenness():
+    """Mean summer NDVI (Landsat, 30 m) within 1 km of the middle of the site and 3 to 6 km away; a summer seen on under half of the land is left out."""
+    m = P.m
+    v = m.load(SITE, *m.roofs())[0]
+    g = P.sites("us")
+    crs, T, _ = m.grid(g.geometry[g.id == SITE].iloc[0])
+    c = gpd.GeoSeries([g.geometry[g.id == SITE].iloc[0].centroid], crs=4326).to_crs(crs).iloc[0]
+    yy, xx = np.indices(v[0].shape)
+    d = np.hypot(T.c + (xx + 0.5) * m.PX - c.x, T.f - (yy + 0.5) * m.PX - c.y)
+    out = {}
+    for k, where in (("near", d < 1000), ("far", (d > 3000) & (d < 6000))):
+        out[k] = {y: float(np.nanmean(v[y - m.YEARS[0]][where])) for y in YEARS if np.isfinite(v[y - m.YEARS[0]][d < 1000]).mean() > 0.5}
+    return out
 
 
 def font(size, bold=False):
@@ -53,43 +65,57 @@ def font(size, bold=False):
 
 
 def draw():
-    """One animation for the top of the page. Every year of a site gets the same brightness."""
+    """One animation for the top of the page: the picture and the graph move together. Same brightness in every year."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
     from PIL import Image, ImageDraw
-    S, GAP, TOP, LOW = 480, 16, 64, 52
-    ink, soft, colour = "#0b0b0b", "#52514e", {2: "#eb6834", 20119: "#257de0"}
-    look = {}
-    for i in SITES:
-        a = np.stack([np.load(CACHE / f"{i}_{y}.npy").astype(float) for y in YEARS])
-        lo = np.percentile(a, 1, (0, 1, 2))
-        hi = np.percentile(a, 97, (0, 1, 2)) * 1.05
-        a = np.clip((a - lo) / (hi - lo), 0, 1) ** 0.7 * 255
-        look[i] = [Image.fromarray(f.astype(np.uint8)).resize((S, S), Image.LANCZOS) for f in a]
-    frames = []
+    S, GAP, TOP, LOW = 480, 20, 64, 52
+    ink, soft, orange = "#0b0b0b", "#52514e", "#eb6834"
+    a = np.stack([np.load(CACHE / f"{SITE}_{y}.npy").astype(float) for y in YEARS])
+    lo = np.percentile(a, 1, (0, 1, 2))
+    a = np.clip((a - lo) / (np.percentile(a, 97, (0, 1, 2)) * 1.05 - lo), 0, 1) ** 0.7 * 255
+    q, frames = greenness(), []
+    print({k: {y: round(x, 2) for y, x in z.items()} for k, z in q.items()})
+
+    def graph(now):
+        fig, ax = plt.subplots(figsize=(S / 100, S / 100), dpi=100, facecolor="white")
+        for k, c, w, name in (("far", "#8b8a85", 2, "3 to 6 km away"), ("near", orange, 3, "Within 1 km")):
+            z = {y: x for y, x in q[k].items() if y <= now}
+            ax.plot(list(z), list(z.values()), color=c, lw=w, marker="o", ms=5 if k == "far" else 7, zorder=3)
+            y = max(z)
+            ax.text(y + 0.35, z[y] + (0.028 if k == "far" else -0.03 if now == YEARS[0] else 0), name + "\n" + f"{z[y]:.2f}", color=ink, fontsize=10.5, weight="bold" if k == "near" else "normal", va="bottom" if k == "far" else "top" if now == YEARS[0] else "center")
+        ax.set_xlim(YEARS[0] - 0.3, YEARS[-1] + 4.4), ax.set_ylim(0.17, 0.9)
+        ax.set_xticks([2017, 2020, 2023, 2026]), ax.set_yticks([0.2, 0.4, 0.6, 0.8])
+        ax.tick_params(length=0, colors=soft, labelsize=11), ax.grid(axis="y", color="#e8e7e3", lw=0.8)
+        for s in ax.spines.values():
+            s.set_visible(False)
+        fig.subplots_adjust(0.09, 0.08, 1, 0.99)
+        fig.canvas.draw()
+        im = Image.fromarray(np.asarray(fig.canvas.buffer_rgba())[..., :3].copy())
+        plt.close(fig)
+        return im
+
     for k, y in enumerate(YEARS):
-        f = Image.new("RGB", (2 * S + GAP, TOP + S + LOW), "white")
-        d = ImageDraw.Draw(f)
-        for j, (i, (title, place)) in enumerate(SITES.items()):
-            x = j * (S + GAP)
-            f.paste(look[i][k], (x, TOP))
-            d.rectangle([x, 6, x + 8, 50], fill=colour[i])
-            d.text((x + 18, 3), title, font=font(21, True), fill=ink)
-            d.text((x + 18, 31), place, font=font(15), fill=soft)
-            d.rectangle([x + 14, TOP + S - 26, x + 14 + S * 1000 / (2 * HALF), TOP + S - 21], fill="white")
-            d.text((x + 14, TOP + S - 48), "1 km", font=font(15, True), fill="white", stroke_width=2, stroke_fill="black")
         w = 2 * S + GAP
+        f = Image.new("RGB", (w, TOP + S + LOW), "white")
+        d = ImageDraw.Draw(f)
+        f.paste(Image.fromarray(a[k].astype(np.uint8)).resize((S, S), Image.LANCZOS), (0, TOP)), f.paste(graph(y), (S + GAP, TOP))
+        for x, title, place in ((0, "A data center campus is built", NAME), (S + GAP, "The land loses its green", "Greenness in summer (NDVI, higher is greener)")):
+            d.text((x, 3), title, font=font(21, True), fill=ink)
+            d.text((x, 31), place, font=font(15), fill=soft)
+        d.rectangle([14, TOP + S - 26, 14 + S * 1000 / (2 * HALF), TOP + S - 21], fill="white")
+        d.text((14, TOP + S - 48), "1 km", font=font(15, True), fill="white", stroke_width=2, stroke_fill="black")
         d.rectangle([0, TOP + S + 24, w - 90, TOP + S + 30], fill="#e8e7e3")
         d.rectangle([0, TOP + S + 24, (w - 90) * (k + 1) / len(YEARS), TOP + S + 30], fill=soft)
         d.text((w, TOP + S + 10), str(y), font=font(26, True), fill=ink, anchor="ra")
         frames.append(f)
-    mix = Image.new("RGB", (480, 300 * len(frames[::2]) + 120))   # one palette for all frames, with room for the two label colours
+    mix = Image.new("RGB", (480, 300 * len(frames[::2]) + 120), orange)   # one palette for all frames, with room for the line colour
     for k, f in enumerate(frames[::2]):
         mix.paste(f.resize((480, 300)), (0, 300 * k))
-    for k, c in enumerate(colour.values()):
-        mix.paste(c, (240 * k, mix.height - 120, 240 * k + 240, mix.height))
-    pal = mix.quantize(200)
-    q = [f.quantize(palette=pal, dither=Image.Dither.NONE) for f in frames]
-    q[0].save(P.m.OUT / "timelapse.gif", save_all=True, append_images=q[1:], duration=[1200] + [450] * (len(q) - 2) + [2600], loop=0, optimize=True)
-    frames[-1].save(CACHE / "last.png"), frames[0].save(CACHE / "first.png")
+    pal = mix.quantize(220)
+    z = [f.quantize(palette=pal, dither=Image.Dither.NONE) for f in frames]
+    z[0].save(P.m.OUT / "timelapse.gif", save_all=True, append_images=z[1:], duration=[1400] + [650] * (len(z) - 2) + [3500], loop=0, optimize=True)
     print((P.m.OUT / "timelapse.gif").stat().st_size // 1024, "KB")
 
 
