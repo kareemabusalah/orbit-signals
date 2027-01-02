@@ -1,9 +1,11 @@
 """How much land will a data center clear? Learned on US campuses, tested once on campuses in other countries.
 
 Nothing about the land of the sites abroad is read until the rules are in PROTOCOL.md.
-    python projects/I_muddy_water/15_predict.py fetch us|world|planned
+    python projects/I_muddy_water/15_predict.py fetch us|world|planned|unseen
     python projects/I_muddy_water/15_predict.py learn       formula from the US campuses, and what a test abroad can show -> outputs/predict_model.json
     python projects/I_muddy_water/15_predict.py score       once, needs outputs/cache/LOCK_PREDICT -> outputs/predict_result.json
+    python projects/I_muddy_water/15_predict.py floors      floor area against roof, and the range for floor area -> outputs/predict_floor.json
+    python projects/I_muddy_water/15_predict.py score_us    once, needs outputs/cache/LOCK_PREDICT_US -> outputs/predict_us_result.json
 
 Cleared = built or bare land (Dynamic World) up by more than 20 points, on land that was neither built, bare nor water before.
 On the 77 plots labelled by eye this finds 81% of the cleared ones and 2 of 15 farm fields; the 20 was chosen on those same plots.
@@ -37,9 +39,35 @@ def sites(where):
     if where == "planned":                                       # proposed US sites with a known floor area
         g = gpd.read_file(m.OUT / "planned.geojson")
         return g[(g.group == "proposed") & (pd.to_numeric(g.facility_size_sqft, errors="coerce") > 0)].reset_index(drop=True)
+    if where == "unseen":
+        return gpd.read_file(m.OUT / "unseen.geojson") if (m.OUT / "unseen.geojson").exists() else unseen()
     g, b = gpd.read_file(WORLD / "campuses.geojson"), pd.read_csv(WORLD / "built.csv").set_index("id")
     new = b.index[(b.built2017 < 0.3) & (b.built2025 > 0.45)]    # the same rule as for the US list
     return g[g.id.isin(new)].reset_index(drop=True)
+
+
+def tracker():
+    t = pd.DataFrame([f["properties"] for f in json.loads((HERE.parents[1] / "data/greenery/tracker/all.json").read_text())])
+    t = t[t.delete_dup.fillna("") == ""]
+    t["floor_m2"] = pd.to_numeric(t.facility_size_sqft, errors="coerce") * 0.092903
+    return gpd.GeoDataFrame(t, geometry=gpd.points_from_xy(t.long.astype(float), t.lat.astype(float)), crs=4326).to_crs(5070)
+
+
+def unseen():
+    """US data centers that stand, 3 km or more from every campus the formula learned from and from the promise test. Maps only.
+    Floor area 0.5 ha or more, the smallest roof the formula learned from."""
+    import shapely
+    t, (g, avoid, _) = tracker(), m.roofs()
+    text = (t.facility_name.fillna("") + " " + t.operator_name.fillna("") + " " + t.tenant.fillna("")).str.lower().str.replace("-", " ")
+    promise = text.apply(lambda s: any(w in s.split() or (" " in w and w in s) for w in m.p2.PROMISE))
+    far = lambda x: t.distance(shapely.union_all(shapely.make_valid(np.array(list(x.to_crs(5070).geometry))))) >= 3000
+    all_campuses = gpd.read_file(m.OUT / "campuses.geojson")
+    k = t.status.isin(["Operating", "Expanding"]) & (t.floor_m2 >= 5000) & (t.location_confidence.str.lower() == "high") & ~promise & far(all_campuses) & far(avoid)
+    q = t[k].sort_values("facility_id").reset_index(drop=True)
+    q["id"], q["roof_m2"] = q.index + 30000, q.floor_m2           # the floor area stands in for the roof
+    q = q[["id", "facility_name", "state", "status", "expected_date_online", "roof_m2", "geometry"]].to_crs(4326)
+    q.to_file(m.OUT / "unseen.geojson", driver="GeoJSON")
+    return q
 
 
 def season(lat, y):
@@ -228,11 +256,56 @@ def score():
     print(json.dumps(R, indent=1))
 
 
+def floors():
+    """At campuses that stand and hold one listed facility: roof on the map against floor area in the tracker."""
+    o = gpd.read_file(m.OUT / "campuses.geojson").to_crs(5070)
+    t = tracker()
+    j = t[(t.status == "Operating") & (t.floor_m2 > 0)].sjoin_nearest(o[["id", "roof_m2", "geometry"]], max_distance=150)
+    j = j[~j.id.duplicated(keep=False)]
+    s = np.log(j.roof_m2 / j.floor_m2).to_numpy()
+    M, u = json.loads((m.OUT / "predict_model.json").read_text()), usable(table("us"))
+    r = (np.log(u.cleared + FIVE) - np.log(held_out(u)["formula"] + FIVE)).to_numpy()
+    low, high = np.quantile(r[:, None] + M["formula"][1] * s[None], [0.1, 0.9])
+    F = dict(sites=len(j), roof_per_floor=np.exp(np.quantile(s, [0.1, 0.5, 0.9])).tolist(), low=float(low), high=float(high))
+    (m.OUT / "predict_floor.json").write_text(json.dumps(F, indent=1))
+    print(F, "range: times", np.exp([low, high]).round(2))
+
+
+def fresh(a):
+    """Hectares within 300 m that were not built before and are built now. The point on the map can be the gate and not the roof."""
+    k = len(LAND) + 1
+    yy, xx = np.indices(a[0].shape)
+    near = np.hypot(xx - a.shape[2] / 2 + 0.5, yy - a.shape[1] / 2 + 0.5) * PX < 300
+    return float((near & (a[0] < 30) & (a[k] > 45) & (a[k] != 255)).sum() * PX ** 2 / 1e4)
+
+
+def score_us():
+    assert (CACHE.parent / "LOCK_PREDICT_US").exists(), "rules first"
+    assert not (m.OUT / "predict_us_result.json").exists(), "scored already"
+    M, F = [json.loads((m.OUT / f).read_text()) for f in ("predict_model.json", "predict_floor.json")]
+    g, a = sites("unseen"), table("unseen")
+    a["new_ha"] = [fresh(np.load(CACHE / f"{i}.npz")["a"]) for i in a.id]
+    new = a[a.new_ha >= np.clip(a.roof / 2, 0.5, 5)]
+    t = usable(new)
+    G = guesses(M, t)
+    for k, v in G.items():
+        t[k] = v
+    t["low"], t["high"] = [np.clip((t.formula + FIVE) * np.exp(F[k]) - FIVE, 0, t.free) for k in ("low", "high")]
+    R = compare(t, G)
+    R.update(listed=len(a), new=len(new), inside_range=float(np.average((t.cleared >= t.low) & (t.cleared <= t.high), weights=weight(t))),
+             cleared_median=float(middle(t.cleared.to_numpy(), weight(t))), elsewhere_median=float(middle((t.elsewhere * t.free).to_numpy(), weight(t))))
+    R["verdict"] = verdict(R)
+    (m.OUT / "predict_us_result.json").write_text(json.dumps(R, indent=1))
+    t.merge(g[["id", "facility_name", "state"]], on="id").round(3).to_csv(m.OUT / "predict_us_sites.csv", index=False)
+    print(json.dumps(R, indent=1))
+
+
 def check():
     a = np.zeros((2 * len(LAND) + 2, 400, 400), np.uint8)
     a[len(LAND) + 1, 190:210, 190:210] = 90                      # 20 x 20 pixels built up in the middle: 36 ha
     r = land(a)
     assert abs(r["cleared"] - 36) < 1e-6 and r["elsewhere"] == 0 and abs(r["free"] - np.pi * 100) < 2, r
+    assert 20 < fresh(a) < 29                                    # the circle holds 28 ha, the square fills most of it
     rng = np.random.default_rng(0)
     t = pd.DataFrame(dict(case=range(300), roof=rng.uniform(1, 30, 300), free=rng.uniform(60, 300, 300)))
     t["cleared"] = np.exp(0.2 + 0.3 * np.log(t.roof) + 0.6 * np.log(t.free)) - FIVE
@@ -246,4 +319,4 @@ if __name__ == "__main__":
         common.start()
         fetch(sys.argv[2])
     else:
-        {"learn": learn, "score": score}[sys.argv[1]]()
+        {"learn": learn, "score": score, "floors": floors, "score_us": score_us}[sys.argv[1]]()
