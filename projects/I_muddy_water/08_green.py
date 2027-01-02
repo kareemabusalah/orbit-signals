@@ -40,7 +40,7 @@ def grid(g):
     return crs, rasterio.transform.from_origin(round((p.x - HALF) / PX) * PX, round((p.y + HALF) / PX) * PX, PX, PX), 2 * HALF // PX
 
 
-def picture(crs, T, n):
+def picture(crs, T, n, years=YEARS):
     """Bands: NDVI of each summer (100 + 100 x NDVI, 0 = no value), then land cover class and sealed share of 2016."""
     import ee
 
@@ -52,7 +52,7 @@ def picture(crs, T, n):
 
     box = ee.Geometry.Rectangle([T.c, T.f - n * PX, T.c + n * PX, T.f], str(crs), False)
     col = ee.ImageCollection("LANDSAT/LC08/C02/T1_L2").merge(ee.ImageCollection("LANDSAT/LC09/C02/T1_L2")).filterBounds(box)
-    ims = [col.filterDate(f"{y}-06-01", f"{y}-09-16").map(ndvi).median().multiply(100).add(100).round().unmask(0).toUint8().rename(f"y{y}") for y in YEARS]
+    ims = [col.filterDate(f"{y}-06-01", f"{y}-09-16").map(ndvi).median().multiply(100).add(100).round().unmask(0).toUint8().rename(f"y{y}") for y in years]
     lc = ee.ImageCollection("USGS/NLCD_RELEASES/2019_REL/NLCD").filter(ee.Filter.eq("system:index", "2016")).first()
     im = ee.Image.cat([*ims, lc.select("landcover").unmask(0).toUint8(), lc.select("impervious").unmask(0).toUint8()])
     ask = {"expression": im, "fileFormat": "GEO_TIFF", "grid": {"dimensions": {"width": n, "height": n}, "crsCode": str(crs),
