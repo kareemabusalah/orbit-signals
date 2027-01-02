@@ -48,7 +48,7 @@ q = [b[f"boosted trees, {x}"] for x in names]
 bx.axhline(0, color=SOFT, lw=1, zorder=1)
 bx.vlines(np.arange(5), [x["low"] for x in q], [x["high"] for x in q], color=ORANGE, lw=2, zorder=2)
 bx.scatter(range(5), [x["change"] for x in q], s=64, color=ORANGE, edgecolor="#ffffff", lw=1.5, zorder=3, label="Data center built (57 places)")
-bx.scatter(range(5), n[1:], s=64, marker="s", color=BLUE, edgecolor="#ffffff", lw=1.5, zorder=3, label="Planned, then dropped (132 places)")
+bx.scatter(range(5), n[1:], s=64, marker="s", color=BLUE, edgecolor="#ffffff", lw=1.5, zorder=3, label="Proposed, never built (132 places)")
 for x, y in enumerate(q):
     bx.text(x + 0.13, y["change"], f"{y['change']:.2f}".replace("-", "\u2212"), va="center", color=INK, fontsize=10)
 bx.set_xticks(range(5), ["1 to\n100 m", "100 to\n250 m", "250 to\n500 m", "500 m\nto 1 km", "1 to\n2 km"])
