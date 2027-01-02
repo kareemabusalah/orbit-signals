@@ -25,3 +25,41 @@ def line(name, e, c):
 for lo, hi in ((0, 2), (2, 5), (5, 10), (10, 99)):
     q = (t.roof >= lo) & (t.roof < hi); line(f'roof {lo} to {hi} ha', e[q], t.case[q])
 n = pd.read_csv(P.m.OUT / 'predict_us_sites.csv'); line('the 10 new ones of GR4', n.cleared - n.elsewhere * n.free, n.case)
+
+import json
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+INK, SOFT, BLUE, ORANGE = "#0b0b0b", "#52514e", "#257de0", "#eb6834"
+fig, (ax, bx) = plt.subplots(1, 2, figsize=(11.5, 4.9), facecolor="#ffffff", gridspec_kw=dict(width_ratios=[1, 1.15], wspace=0.28))
+v, lo, hi = M.mean(0) * 100, *np.quantile(B, [.025, .975], 0) * 100
+ax.bar(range(5), v, 0.55, color=ORANGE, zorder=2)
+ax.vlines(range(5), lo, hi, color=INK, lw=1.2, zorder=3)
+for x, y, h in zip(range(5), v, hi):
+    ax.text(x, h + 1.2, f"{y:.0f}%", ha="center", color=INK, fontsize=11)
+ax.set_xticks(range(5), ["Under\n500 m", "500 m\nto 1 km", "1 to\n2 km", "2 to\n3 km", "3 to\n6 km"])
+ax.set_ylim(0, 62); ax.set_yticks([0, 20, 40, 60], ["0", "20", "40", "60%"])
+ax.set_xlabel("Distance from the middle of the site", color=SOFT)
+ax.set_title("Open land built on or cleared, 2016 to 2026\n", loc="left", color=INK, fontsize=12)
+ax.text(0, 1.03, "80 new US campuses in 51 places", transform=ax.transAxes, color=SOFT, fontsize=9.5)
+b, n = json.loads((P.m.OUT / "green_result.json").read_text()), json.loads((P.m.OUT / "planned_result.json").read_text())["dropped, every ring"]
+names = ["1 to 100 m", "100 to 250 m", "250 to 500 m", "500 to 1000 m", "1000 to 2000 m"]
+q = [b[f"boosted trees, {x}"] for x in names]
+bx.axhline(0, color=SOFT, lw=1, zorder=1)
+bx.vlines(np.arange(5), [x["low"] for x in q], [x["high"] for x in q], color=ORANGE, lw=2, zorder=2)
+bx.scatter(range(5), [x["change"] for x in q], s=64, color=ORANGE, edgecolor="#ffffff", lw=1.5, zorder=3, label="Data center built (57 places)")
+bx.scatter(range(5), n[1:], s=64, marker="s", color=BLUE, edgecolor="#ffffff", lw=1.5, zorder=3, label="Planned, then dropped (132 places)")
+for x, y in enumerate(q):
+    bx.text(x + 0.13, y["change"], f"{y['change']:.2f}".replace("-", "\u2212"), va="center", color=INK, fontsize=10)
+bx.set_xticks(range(5), ["1 to\n100 m", "100 to\n250 m", "250 to\n500 m", "500 m\nto 1 km", "1 to\n2 km"])
+bx.set_xlim(-0.4, 4.7); bx.set_ylim(-0.31, 0.03)
+bx.set_xlabel("Distance from the roofs", color=SOFT)
+bx.set_title("Greenness fell only where the data center was built\n", loc="left", color=INK, fontsize=12)
+bx.text(0, 1.03, "Change in NDVI beyond similar land far away", transform=bx.transAxes, color=SOFT, fontsize=9.5)
+bx.legend(loc="lower right", frameon=False, labelcolor=INK)
+for a in (ax, bx):
+    a.tick_params(length=0, colors=SOFT); a.grid(axis="y", color="#e8e7e3", lw=0.8); a.set_axisbelow(True)
+    for s in a.spines.values():
+        s.set_visible(False)
+fig.text(0.125, -0.05, "Lines: 95% range. Counts all clearing, whoever did it.", color=SOFT, fontsize=8.5)
+fig.savefig(P.m.OUT / "impact.png", dpi=160, bbox_inches="tight")
